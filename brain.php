@@ -102,13 +102,13 @@ function brain_facts(): array {
     $yday = date('Y-m-d', strtotime('-1 day'));
     $d7 = date('Y-m-d', strtotime('-7 days'));
     $d3 = date('Y-m-d', strtotime('-3 days'));
-    $from = $pdo->query('SELECT MIN(day) FROM ad_daily WHERE follows >= 20')->fetchColumn() ?: null; // first day Meta credited follows to ads
+    $from = follows_reported_from(); // first day Meta credited follows to ads
 
     // Account.
-    $st = $pdo->prepare('SELECT COALESCE(SUM(spend),0) FROM ad_daily WHERE day BETWEEN ? AND ?');
-    $st->execute([PLAN['start'], PLAN['end']]);
-    $spent = (float)$st->fetchColumn();
-    $daysLeft = max(1, (int)floor((strtotime(PLAN['end']) - strtotime($today)) / 86400) + 1);
+    // This month's plan: target, budget and days left. It rolls over on the 1st of every month.
+    $mp = month_plan($today);
+    $spent = (float)$mp['spent'];
+    $daysLeft = max(1, (int)$mp['days_left']);
     $folNow = (int)($pdo->query('SELECT followers FROM ig_followers ORDER BY day DESC LIMIT 1')->fetchColumn() ?: 0);
     $counts = [];
     foreach ($pdo->query('SELECT day, followers FROM ig_followers') as $r) $counts[$r['day']] = (int)$r['followers'];
@@ -122,8 +122,10 @@ function brain_facts(): array {
         $growth = $igNew[$r['day']] ?? ((isset($counts[$r['day']], $counts[$prev])) ? $counts[$r['day']] - $counts[$prev] : null);
         $daily[] = ['date' => $r['day'], 'spend' => r2($r['spend']), 'follows_credited_to_ads' => (int)$r['follows'], 'page_growth_all_sources' => $growth, 'is_today_so_far' => $r['day'] === $today];
     }
-    $toGo = max(0, FOLLOWER_GOAL - $folNow);
-    $left = max(0, PLAN['budget'] - $spent);
+    $goal = $mp['target'];
+    $toGo = $goal !== null ? max(0, $goal - $folNow) : null;
+    // A month with no budget decided yet has no "left". The engine is told so, and must not judge spend against a plan.
+    $left = $mp['budget'] !== null ? max(0, $mp['budget'] - $spent) : null;
 
     // Ad sets, with budget changes read from the budget saved at every pull.
     $changes = [];
@@ -263,10 +265,12 @@ function brain_facts(): array {
     return [
         'now' => date('Y-m-d H:i') . ' IST', 'today' => $today,
         'account' => [
-            'month_budget' => PLAN['budget'], 'spent_this_month' => r2($spent), 'budget_left' => r2($left), 'days_left_including_today' => $daysLeft,
-            'budget_per_day_to_spend_it_all' => (int)round($left / $daysLeft), 'live_daily_budgets_total' => (int)$liveBudget,
-            'followers_now' => $folNow, 'follower_goal' => FOLLOWER_GOAL, 'followers_to_go' => $toGo,
-            'cost_per_follower_if_ads_did_it_all' => $toGo > 0 ? round($left / $toGo, 2) : null,
+            'month' => $mp['label'] . ' ' . substr($mp['month'], 0, 4), 'month_budget' => $mp['budget'], 'month_budget_is_set' => $mp['budget'] !== null,
+            'spent_this_month' => r2($spent), 'budget_left' => $left === null ? null : r2($left), 'days_left_including_today' => $daysLeft,
+            'budget_per_day_to_spend_it_all' => $left === null ? null : (int)round($left / $daysLeft), 'live_daily_budgets_total' => (int)$liveBudget,
+            'followers_now' => $folNow, 'followers_at_start_of_month' => $mp['opening'], 'follower_goal' => $goal, 'follower_goal_by' => $mp['end'], 'followers_to_go' => $toGo,
+            'followers_needed_per_day' => $toGo === null ? null : (int)ceil($toGo / $daysLeft),
+            'cost_per_follower_if_ads_did_it_all' => ($left !== null && $toGo > 0) ? round($left / $toGo, 2) : null,
             'meta_started_crediting_follows_on' => $from, 'last_days' => $daily,
         ],
         'ad_sets' => $setFacts, 'live_ads' => $live, 'ads_stopped_in_last_7_days' => $stopped, 'organic_posts' => $posts, 'team_decision_log' => $log,
@@ -314,6 +318,8 @@ function brain_system(): string {
         '- action is one of scale, hold, cut, stop, wait. Use wait only when there is too little data to judge, and say what you are waiting for.',
         '- adset_daily_budget_after is the daily budget you propose for that ad\'s ad set, in whole rupees. Use 0 when you propose no budget change or the action is stop. Ads in the same ad set must carry the same number.',
         '- Keep the plan inside the money. Compare the total of live daily budgets after your changes with budget_per_day_to_spend_it_all and say in summary if it is over or under.',
+        '- If month_budget_is_set is false, no budget has been decided for this month. Say that in the summary in one short sentence, and do not call the plan over or under.',
+        '- follower_goal is the follower count to reach by follower_goal_by. It is a new target every month. followers_needed_per_day is what that takes from today.',
         '- reasons are 2 to 4 short plain sentences. Lead with cost per follower. Mention the trend across days.',
         '- today_so_far is a part day. Do not judge an ad on it alone.',
         '- Meta\'s follower credit can run higher than real page growth. Compare follows_credited_to_ads with page_growth_all_sources and add a warning when the gap is large or when one ad\'s numbers look unusual.',
@@ -559,7 +565,8 @@ function brain_guard(array $out, array $facts): array {
         'content_learnings' => array_values(array_filter(array_map('strval', (array)($out['content_learnings'] ?? [])))),
         'post_tags' => $tags, 'stopped_ad_tags' => $adTags,
         'money' => ['budget_now' => $acc['live_daily_budgets_total'], 'budget_after' => (int)$after, 'per_day_to_spend_it_all' => $acc['budget_per_day_to_spend_it_all'],
-            'budget_left' => $acc['budget_left'], 'days_left' => $acc['days_left_including_today'], 'followers_now' => $acc['followers_now'], 'followers_to_go' => $acc['followers_to_go']],
+            'budget_left' => $acc['budget_left'], 'days_left' => $acc['days_left_including_today'], 'followers_now' => $acc['followers_now'], 'followers_to_go' => $acc['followers_to_go'],
+            'month' => $acc['month'] ?? null, 'budget_is_set' => $acc['month_budget_is_set'] ?? true, 'follower_goal' => $acc['follower_goal'] ?? null, 'follower_goal_by' => $acc['follower_goal_by'] ?? null, 'needed_per_day' => $acc['followers_needed_per_day'] ?? null],
     ];
 }
 

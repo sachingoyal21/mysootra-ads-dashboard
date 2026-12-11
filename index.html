@@ -32,7 +32,7 @@ a{color:var(--blue)}
 .nav a:hover{color:var(--ink);background:var(--soft)}
 .nav a.on{background:var(--blue-soft);color:var(--blue)}
 .nav svg{width:18px;height:18px;flex:none}
-.count{margin-left:auto;background:var(--blue);color:#fff;font-size:11px;font-weight:600;border-radius:999px;padding:1px 7px}
+.count{margin-left:auto;background:var(--blue);color:#fff;font-size:12px;font-weight:600;border-radius:999px;padding:1px 7px}
 .rail-foot{margin-top:auto;font-size:12px;color:var(--muted);padding:0 8px}
 .btn{font:inherit;font-weight:600;font-size:14px;border:0;border-radius:10px;padding:9px 14px;background:var(--blue);color:#fff;cursor:pointer;white-space:nowrap}
 .btn:disabled{opacity:.75;cursor:default}
@@ -94,7 +94,7 @@ a{color:var(--blue)}
 .legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
 .chart{width:100%;overflow-x:auto}
 .chart svg{display:block;width:100%;height:auto;min-width:440px}
-.chart text{font-family:var(--mono);font-size:11px;fill:var(--muted)}
+.chart text{font-family:var(--mono);font-size:12px;fill:var(--muted)}
 .chart .gl{stroke:var(--line)}
 .chart{position:relative}
 .tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;border-radius:10px;padding:8px 10px;font-size:12px;line-height:1.5;white-space:nowrap;z-index:3;box-shadow:0 6px 18px rgba(23,24,28,.18)}
@@ -108,7 +108,7 @@ a{color:var(--blue)}
 .btn.ghost{background:var(--panel);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);font-weight:500}
 th.sortable{cursor:pointer;user-select:none}
 th.sortable:hover{color:var(--ink)}
-th .ord{font-family:var(--mono);font-size:10px;color:var(--blue);margin-left:4px}
+th .ord{font-family:var(--mono);font-size:12px;color:var(--blue);margin-left:4px}
 .split{display:flex;height:10px;border-radius:999px;overflow:hidden;background:var(--soft)}
 .split i{display:block;height:100%}
 .rows{display:flex;flex-direction:column;gap:12px}
@@ -147,7 +147,7 @@ td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
 tr:last-child td{border-bottom:0}
 td small{display:block;color:var(--muted)}
 .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.tag{font-family:var(--mono);font-size:11px;border-radius:6px;padding:2px 6px;background:var(--soft);color:var(--muted)}
+.tag{font-family:var(--mono);font-size:12px;border-radius:6px;padding:2px 6px;background:var(--soft);color:var(--muted)}
 .tag.live{background:var(--good-bg);color:var(--good)}
 /* Daily reports */
 .rp-bridge{max-width:560px;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-variant-numeric:tabular-nums}
@@ -189,14 +189,14 @@ a.btn{text-decoration:none;display:inline-block}
 .kpi.now{background:var(--blue-soft)} .kpi.now b{color:var(--blue)} .kpi.good{background:var(--good-bg)} .kpi.good b{color:var(--good)} .kpi.warn{background:var(--warn-bg)} .kpi.warn b{color:var(--warn)}
 .up{color:var(--good);font-weight:500} .dn{color:var(--bad);font-weight:500}
 .legend i.dash{width:16px;height:0;border-top:2px dashed var(--muted);border-radius:0;background:none}
-.chart text.v{font-family:var(--sans);font-size:11.5px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--panel);stroke-width:3px} .chart text.r{font-family:var(--sans);font-size:11.5px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.chart text.v{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--panel);stroke-width:3px} .chart text.r{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
 .ov-days td,.ct-board td{font-variant-numeric:tabular-nums} .ov-days tr.t td{color:var(--muted)} .ov-days .cc,.ct-board .cc{display:inline-block;min-width:54px;padding:4px 8px;text-align:center} table.ov-days{min-width:0} .ov-days th,.ov-days td{padding-left:6px;padding-right:6px;white-space:nowrap} .ov-days tr.t .cc{outline:1.5px dashed #8A8FA0;outline-offset:-1.5px}
 .ct-board tbody tr{cursor:pointer} .ct-board tbody tr:hover td{background:var(--soft)} .ct-board tbody tr:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
 .ct-board td b{font-weight:500;display:block} .ct-board td small{display:block;font-size:12px;color:var(--muted)} .ct-board th button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer} .ct-board th button:hover{color:var(--blue)}
 #ct-body{display:flex;flex-direction:column;gap:16px}
 .pd-cap{white-space:pre-wrap;margin:0;font-size:14px;line-height:1.55} #pd-meta a{color:var(--blue)}
 @media (max-width:1200px){.ov-tiles,.ov-tiles.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.ov-tiles,.ov-tiles.five{grid-template-columns:1fr}}
+@media (max-width:640px){.ov-tiles,.ov-tiles.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* Compare live ads */
 .cmp-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .cmp-tiles .kpi.now{background:var(--blue-soft)} .cmp-tiles .kpi.now b{color:var(--blue)}
@@ -213,7 +213,7 @@ a.btn{text-decoration:none;display:inline-block}
 .cmp tr.off td.ad b{color:var(--muted)}
 .cmp td.c{padding:11px 2px;text-align:center}
 .cc{display:block;border-radius:7px;padding:7px 0;font-size:12.5px;font-weight:500;min-width:50px}
-.cc.g{background:var(--good-bg);color:var(--good)} .cc.m{background:var(--warn-bg);color:var(--warn)} .cc.b{background:var(--bad-bg);color:var(--bad)} .cc.x{background:var(--soft);color:#8A8FA0;font-weight:400}
+.cc.g{background:var(--good-bg);color:var(--good)} .cc.m{background:var(--warn-bg);color:var(--warn)} .cc.b{background:var(--bad-bg);color:var(--bad)} .cc.x{background:var(--soft);color:var(--muted);font-weight:400}
 .cmp .t .cc{outline:1.5px dashed #8A8FA0;outline-offset:-1.5px}
 .cmp td.ad b{font-weight:500;display:block} .cmp small,.cd-tiles small{display:block;font-size:12px;color:var(--muted)}
 .cmp td.avg b{font-size:17px} .lv-g{color:var(--good)} .lv-m{color:var(--warn)} .lv-b{color:var(--bad)}
@@ -227,7 +227,7 @@ a.btn{text-decoration:none;display:inline-block}
 .cmp-key i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-3px;margin-right:5px}
 .sh{padding:10px 0;border-bottom:1px solid var(--line)} .sh:last-child{border:0}
 .shn{font-weight:500;font-size:14px;display:flex;align-items:center;gap:8px;margin-bottom:5px;flex-wrap:wrap}
-.shp{font-size:11.5px;font-weight:500;border-radius:999px;padding:2px 8px} .shp.good{background:var(--good-bg);color:var(--good)} .shp.warn{background:var(--warn-bg);color:var(--warn)} .shp.flat{background:var(--soft);color:var(--muted)} .shd{margin-left:auto;font-size:12.5px;font-weight:400;color:var(--muted);font-variant-numeric:tabular-nums}
+.shp{font-size:12px;font-weight:500;border-radius:999px;padding:2px 8px} .shp.good{background:var(--good-bg);color:var(--good)} .shp.warn{background:var(--warn-bg);color:var(--warn)} .shp.flat{background:var(--soft);color:var(--muted)} .shd{margin-left:auto;font-size:12.5px;font-weight:400;color:var(--muted);font-variant-numeric:tabular-nums}
 .shb{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);height:17px} .shb span{width:62px;flex:none} .shb div{flex:1;display:flex;align-items:center;gap:6px}
 .shb i{display:inline-block;height:9px;border-radius:5px;min-width:2px} .shb i.s{background:#8A8FA0} .shb i.f{background:var(--blue)} .shb em{font-style:normal;color:var(--ink);font-variant-numeric:tabular-nums}
 #cmp-lines text.lb{font-family:var(--sans);font-size:12px;font-weight:500}
@@ -245,7 +245,7 @@ a.btn{text-decoration:none;display:inline-block}
 @media (max-width:900px){.cmp-tiles{grid-template-columns:1fr}.cd-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:900px){
   .app{grid-template-columns:minmax(0,1fr)}
-  .rail{position:static;height:auto;flex-direction:row;align-items:center;padding:10px 12px;gap:10px;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}
+  .rail{position:sticky;top:0;z-index:40;height:auto;flex-direction:row;align-items:center;padding:10px 12px;gap:10px;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}
   .brand small,.rail-foot{display:none}
   .nav{flex-direction:row}
   .nav a{white-space:nowrap;padding:8px 10px}
@@ -257,6 +257,51 @@ a.btn{text-decoration:none;display:inline-block}
   .head h1{font-size:28px}
 }
 @media (max-width:480px){.strip{grid-template-columns:minmax(0,1fr)}.cell{border-right:0;border-bottom:1px solid var(--line)}.row{grid-template-columns:minmax(0,1fr) auto}.row .bar{grid-column:1 / -1;order:3}}
+/* Verdict strip, shared tooltip, phone layout */
+.strip.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.verdict-line{font-size:22px;font-weight:600;letter-spacing:-.01em;margin:0;line-height:1.25;text-wrap:balance}
+.verdict-line.good{color:var(--good)} .verdict-line.warn{color:var(--warn)}
+.verdict-sub{font-size:14px;color:var(--muted);margin:0}
+.prev-line{font-size:13px;color:var(--muted);margin:0;border-top:1px solid var(--line);padding-top:10px}
+.tip.float{position:fixed;white-space:normal;max-width:260px;z-index:90}
+[data-tip]{cursor:help}
+.cmp tbody [data-tip]{cursor:pointer}
+.mk{font-size:12px;margin-right:3px}
+.legend i.grey{background:var(--slate)}
+.lg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;margin-top:6px} .lg span{display:inline-flex;align-items:center;gap:5px} .lg i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.cmp-cards{display:none;flex-direction:column;gap:8px}
+.cmp-card{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;cursor:pointer;color:inherit;width:100%}
+.cmp-card .l1{display:flex;align-items:center;gap:8px;justify-content:space-between} .cmp-card .l1 b{font-weight:600;overflow-wrap:anywhere}
+.cmp-card .l2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;font-variant-numeric:tabular-nums} .cmp-card .l2 span{display:block;font-size:12px;color:var(--muted)} .cmp-card .l2 b{font-size:16px;font-weight:600}
+.growing{font-size:12px;border-radius:999px;padding:1px 7px;background:var(--blue-soft);color:var(--blue);margin-left:6px;white-space:nowrap}
+.fol-bridge td,.fol-bridge th{font-variant-numeric:tabular-nums}
+@media (max-width:900px){
+  .rail{-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent);padding-right:28px;scrollbar-width:none}
+  .rail::-webkit-scrollbar{display:none}
+  .strip.three{grid-template-columns:minmax(0,1fr)} .strip.three .cell{border-right:0;border-bottom:1px solid var(--line)} .strip.three .cell:last-child{border-bottom:0}
+}
+@media (max-width:700px){
+  .cmp-cards{display:flex} #cmp-wrap{display:none}
+  .cmp-key .hint{display:none}
+}
+@media (max-width:640px){
+  .wrap{padding:14px 12px 44px;gap:14px}
+  .head h1{font-size:24px} .head p{font-size:13px}
+  .card{padding:14px}
+  .verdict-line{font-size:19px}
+  .ov-tiles .kpi{padding:10px 11px} .kpi b{font-size:19px}
+  .chart svg{min-width:0}
+  .card h2{font-size:16px}
+  .seg button{padding:6px 10px}
+  .tbl th:first-child,.tbl td:first-child{position:sticky;left:0;background:var(--panel);z-index:1}
+  .rp-table th:first-child,.rp-table td:first-child{min-width:150px}
+  .cmp-drawer{padding:14px}
+  .cd-tiles b{font-size:18px}
+  table{min-width:520px} table.ov-days,.rp-bridge table{min-width:0}
+}
+.ov-days th{white-space:normal;vertical-align:bottom;line-height:1.25}
+.cmp td.ad{min-width:150px} .cmp td.ad,.cmp thead tr:last-child th:first-child{position:sticky;left:0;background:var(--panel);z-index:1} .cmp tbody tr:hover td.ad{background:var(--soft)}
+.kpis.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 </style>
 </head>
 <body>
@@ -270,6 +315,7 @@ a.btn{text-decoration:none;display:inline-block}
     <a href="#content" data-v="content"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="m10 8 6 4-6 4z"/></svg>Content</a>
     <a href="#analyse" data-v="analyse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 15 4-5 3 3 5-7"/></svg>Compare live ads</a>
     <a href="#reports" data-v="reports"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Daily reports</a>
+    <a href="ai-ads-engine/" data-ext="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg>AI ads engine</a>
   </nav>
   <div class="rail-foot">Reads Meta only. Never changes an ad.</div>
 </aside>
@@ -277,7 +323,7 @@ a.btn{text-decoration:none;display:inline-block}
 <main class="wrap">
   <div class="head">
     <div>
-      <div class="eyebrow" id="eyebrow">Launch on 1 December</div>
+      <div class="eyebrow" id="eyebrow">This month’s target</div>
       <h1 id="view-title">Overview</h1>
       <p id="updated">Loading the latest saved data.</p>
     </div>
@@ -290,73 +336,78 @@ a.btn{text-decoration:none;display:inline-block}
   <section class="view" id="v-overview">
     <div class="card">
       <h2 id="ov-title">Are we on track?</h2>
+      <p class="verdict-line" id="ov-verdict"></p>
+      <p class="verdict-sub" id="ov-verdict-sub"></p>
       <div class="ov-tiles" id="ov-tiles"></div>
+      <p class="prev-line" id="ov-prev"></p>
     </div>
     <div class="grid g2">
-      <div class="card"><h2 id="ov-road-t">Road to the goal</h2><div class="legend"><span><i style="background:var(--blue)"></i>Followers</span><span><i class="dash"></i>Path needed</span></div><div class="chart" id="ov-road"></div><p class="note" id="ov-road-n"></p></div>
-      <div class="card"><h2>New followers each day <small>last 14 days</small></h2><div class="chart" id="ov-new"></div><p class="note" id="ov-new-n"></p></div>
+      <div class="card"><h2 id="ov-road-t">Road to the target</h2><div class="legend"><span><i style="background:var(--blue)"></i>Followers on the page</span><span><i class="dash"></i>Straight-line pace</span><span id="ov-road-pl"><i class="grey"></i><span id="ov-road-pt">Last month</span></span></div><div class="chart" id="ov-road"></div><p class="note" id="ov-road-n"></p></div>
+      <div class="card"><h2>New followers on the page <small>last 14 days</small></h2><div class="chart" id="ov-new"></div><p class="note" id="ov-new-n"></p></div>
     </div>
     <div class="grid g2">
-      <div class="card"><h2>Ad spend each day <small>last 14 days</small></h2><div class="chart" id="ov-spend"></div><p class="note">The faded bar is today so far.</p></div>
-      <div class="card"><h2>Spend per new follower <small>last 14 days</small></h2><div class="chart" id="ov-cpf"></div><p class="note">Ad spend divided by all new followers that day, from ads or not. Lower is better. This is not the same number as cost per follower on Compare live ads.</p></div>
-    </div>
-    <div class="grid g2">
-      <div class="card"><h2>November budget used</h2><div class="legend"><span><i style="background:var(--paid)"></i>Spent so far</span><span><i class="dash"></i><span id="ov-bud-l">Even pace</span></span></div><div class="chart" id="ov-bud"></div></div>
-      <div class="card"><h2>Last 7 days in numbers</h2><div class="tbl"><table class="ov-days"><thead><tr><th>Day</th><th class="n">New followers</th><th class="n">From ads</th><th class="n">Spend</th><th class="n">Per follower</th><th class="n">Visits</th></tr></thead><tbody id="ov-days"></tbody></table></div><div class="cmp-key" id="ov-key"></div></div>
+      <div class="card"><h2 id="ov-bud-t">Budget used</h2><div class="legend"><span><i style="background:var(--paid)"></i>Ad spend so far</span><span id="ov-bud-lw"><i class="dash"></i><span id="ov-bud-l">Even pace</span></span></div><div class="chart" id="ov-bud"></div><p class="note" id="ov-bud-n"></p></div>
+      <div class="card"><h2>Day by day <small>last 7 days</small></h2><div class="tbl"><table class="ov-days"><thead><tr><th>Day</th><th class="n">New followers on the page</th><th class="n">Follows credited to ads (Meta)</th><th class="n">Ad spend</th><th class="n">Spend per new page follower</th></tr></thead><tbody id="ov-days"></tbody></table></div><div class="cmp-key" id="ov-key"></div></div>
     </div>
   </section>
 
   <section class="view" id="v-spend" hidden>
     <div class="card">
-      <h2>Spend and what it bought <span class="seg" role="group" aria-label="Period" style="margin-left:auto"><button type="button" data-p="today">Today</button><button type="button" data-p="week" class="on">7 days</button><button type="button" data-p="month">Month</button></span></h2>
+      <h2><span id="sp-title">Spend and what it bought</span> <span class="seg" role="group" aria-label="Period" style="margin-left:auto"><button type="button" data-p="today">Today</button><button type="button" data-p="week" class="on">7 days</button><button type="button" data-p="month">Month</button></span></h2>
       <div class="kpis">
-        <div class="kpi"><span>Spend</span><b id="k-spend">—</b></div>
+        <div class="kpi"><span>Ad spend</span><b id="k-spend">—</b></div>
+        <div class="kpi"><span>Follows credited to ads (Meta)</span><b id="k-follows">—</b></div>
+        <div class="kpi"><span>Cost per ad follow</span><b id="k-cpf">—</b></div>
         <div class="kpi"><span>Profile visits from ads</span><b id="k-visits">—</b></div>
         <div class="kpi"><span>Cost per profile visit</span><b id="k-cpv">—</b></div>
-        <div class="kpi"><span>Follows from ads</span><b id="k-follows">—</b></div>
-        <div class="kpi"><span>Cost per follow</span><b id="k-cpf">—</b></div>
       </div>
       <p class="note" id="cpf-note"></p>
     </div>
     <div class="grid g2">
-      <div class="card"><h2>Spend by day</h2><div class="chart" id="c-spend"></div></div>
-      <div class="card"><h2>Cost per profile visit by day</h2><div class="chart" id="c-cpv"></div><p class="note">The dashed line is the ₹1.00 target for volume ads.</p></div>
+      <div class="card"><h2 id="c-spend-t">Ad spend by day</h2><div class="chart" id="c-spend"></div><p class="note" id="c-spend-n"></p></div>
+      <div class="card"><h2 id="c-cpf-t">Cost per ad follow by day</h2><div class="chart" id="c-cpf"></div><p class="note" id="c-cpf-n"></p></div>
     </div>
-    <div class="card">
-      <h2>Budget plan for November</h2>
-      <div class="kpis">
-        <div class="kpi"><span>Plan</span><b id="b-plan">—</b></div>
-        <div class="kpi"><span>Spent so far</span><b id="b-spent">—</b></div>
-        <div class="kpi"><span>Live daily budgets</span><b id="b-daily">—</b></div>
-        <div class="kpi"><span>Projected by 30 Nov</span><b id="b-proj">—</b></div>
+    <div class="grid g2">
+      <div class="card"><h2>Spend per new page follower <small>last 14 finished days</small></h2><div class="chart" id="ov-cpf"></div><p class="note">All ad spend divided by new followers on the page that day. The weekly check on the ads.</p></div>
+      <div class="card">
+        <h2 id="b-title">Budget</h2>
+        <div class="kpis two">
+          <div class="kpi"><span>Budget</span><b id="b-plan">—</b></div>
+          <div class="kpi"><span>Spent so far</span><b id="b-spent">—</b></div>
+          <div class="kpi"><span>Live daily budgets, a day</span><b id="b-daily">—</b></div>
+          <div class="kpi"><span id="b-proj-l">At today’s budgets</span><b id="b-proj">—</b></div>
+        </div>
+        <div class="track" id="b-track"><i id="b-bar" style="width:0;background:var(--paid)"></i></div>
+        <p class="note" id="b-note"></p>
       </div>
-      <div class="track"><i id="b-bar" style="width:0;background:var(--paid)"></i></div>
-      <p class="note" id="b-note"></p>
     </div>
     <div class="card">
-      <h2>Every ad this month</h2>
-      <div class="tbl"><table><thead><tr><th>Ad</th><th>Status</th><th class="n">Spend</th><th class="n">Profile visits</th><th class="n">Cost per visit</th><th class="n">Follows from ads</th><th class="n">Cost per follow</th><th class="n">Reactions</th><th class="n">Saves</th></tr></thead><tbody id="t-ads"></tbody></table></div>
+      <h2 id="t-ads-t">Every ad this month</h2>
+      <div class="tbl"><table><thead><tr><th>Ad</th><th>Status</th><th class="n">Ad spend</th><th class="n">Follows credited (Meta)</th><th class="n">Cost per ad follow</th><th class="n">Profile visits</th><th class="n">Cost per visit</th><th class="n">Reactions</th><th class="n">Saves</th></tr></thead><tbody id="t-ads"></tbody></table></div>
     </div>
   </section>
 
   <section class="view" id="v-followers" hidden>
-    <div class="strip" id="strip-f"></div>
+    <div class="strip three" id="strip-f"></div>
     <div class="card">
-      <h2>New followers by day <span class="seg" id="fol-seg" role="group" aria-label="Days shown" style="margin-left:auto"><button type="button" data-n="7" class="on">7 days</button><button type="button" data-n="30">30 days</button></span></h2>
-      <div class="legend"><span><i style="background:var(--paid)"></i>From ads</span><span><i style="background:var(--organic)"></i>Not credited to an ad</span><span><i style="background:var(--slate)"></i>Source not split</span></div>
+      <h2><span id="fol-title">New followers on the page by day</span> <span class="seg" id="fol-seg" role="group" aria-label="Days shown" style="margin-left:auto"><button type="button" data-n="7" class="on">7 days</button><button type="button" data-n="30">30 days</button></span></h2>
+      <div class="legend"><span><i style="background:var(--paid)"></i>Follows credited to ads (Meta)</span><span><i style="background:var(--organic)"></i>Not credited to an ad</span><span id="fol-lg-old"><i style="background:var(--slate)"></i>Before Meta reported ad follows</span></div>
       <div class="chart" id="c-fol"></div>
       <p class="note" id="fol-note"></p>
     </div>
+    <div class="card">
+      <h2>Page count against Meta’s ad credit <small>last 7 finished days</small></h2>
+      <div class="tbl"><table class="fol-bridge"><thead><tr><th>Day</th><th class="n">Followers at start</th><th class="n">Follows credited to ads (Meta)</th><th class="n">Other changes</th><th class="n">Followers at end</th><th class="n">Net change on the page</th></tr></thead><tbody id="fol-bridge"></tbody></table></div>
+      <p class="note">Meta credits more follows than the page gains on some days. The reason is not confirmed. Counts are the saved 11:59 pm numbers.</p>
+    </div>
     <div class="grid g2">
-      <div class="card"><h2>Where new followers came from</h2><p class="sub" id="split-sub"></p>
+      <div class="card"><h2>Credited to ads or not</h2><p class="sub" id="split-sub"></p>
         <div class="split"><i id="sp-paid" style="background:var(--paid)"></i><i id="sp-org" style="background:var(--organic)"></i></div>
         <div class="legend"><span><i style="background:var(--paid)"></i><span id="sp-paid-t"></span></span><span><i style="background:var(--organic)"></i><span id="sp-org-t"></span></span></div>
-        <p class="note">Total new followers come from Instagram. Follows from ads are what Meta Ads credits to an ad. The rest is not proven organic. It can include people who saw an ad and followed later.</p>
+        <p class="note">Not credited to an ad does not mean organic. It can include people who saw an ad and followed later.</p>
       </div>
-      <div class="card"><h2>Followers gained by each ad</h2><div class="rows" id="gain-paid"></div></div>
+      <div class="card"><h2 id="gain-paid-t">Follows credited to each ad</h2><div class="rows" id="gain-paid"></div></div>
     </div>
-    <div class="card"><h2>Latest 10 organic posts</h2><p class="sub">Newest first. Bars show reach.</p><div class="rows" id="gain-org"></div>
-      <p class="note">Meta reports followers gained for feed posts and carousels only. It refuses that number for Reels, so Reels show reach, likes, saves and shares.</p></div>
   </section>
 
   <section class="view" id="v-content" hidden>
@@ -368,8 +419,8 @@ a.btn{text-decoration:none;display:inline-block}
     <p class="empty" id="ct-none" hidden>No posts were published in these days.</p>
     <div id="ct-body">
       <div class="grid g2">
-        <div class="card"><h2>Views, post by post <small>in the order posted</small></h2><div class="chart" id="ct-views"></div></div>
-        <div class="card"><h2>Engagement rate, post by post <small>likes, comments, shares and saves per 100 reached</small></h2><div class="chart" id="ct-rate"></div></div>
+        <div class="card"><h2>Views, post by post <small>in the order posted</small></h2><div class="chart" id="ct-views"></div><p class="note" id="ct-views-n"></p></div>
+        <div class="card"><h2>Engagement ÷ reach, post by post <small>likes, comments, shares and saves per 100 people reached</small></h2><div class="chart" id="ct-rate"></div></div>
       </div>
       <div class="grid g2">
         <div class="card"><h2>Average watch time, reel by reel</h2><div class="chart" id="ct-watch"></div></div>
@@ -381,19 +432,24 @@ a.btn{text-decoration:none;display:inline-block}
         <div class="cmp-key" id="ct-key"></div>
       </div>
     </div>
+    <div class="card"><h2>Latest 10 organic posts <small>newest first, bars show reach</small></h2><div class="rows" id="gain-org"></div>
+      <p class="note">Meta gives followers gained for feed posts and carousels only, not for Reels.</p></div>
   </section>
 
   <section class="view" id="v-analyse" hidden>
     <div class="card">
-      <h2>All live ads, side by side, last 7 days</h2>
+      <h2>All live ads, side by side <small>last 7 days</small></h2>
       <p class="empty" id="cmp-none" hidden>No ads are live right now.</p>
       <div class="cmp-tiles" id="cmp-tiles"></div>
       <div class="tbl cmp" id="cmp-wrap"><table id="cmp-table"></table></div>
+      <div class="cmp-cards" id="cmp-cards"></div>
       <div class="cmp-key" id="cmp-key"></div>
+      <p class="note" id="cmp-lines-n"></p>
+      <p class="note" id="cmp-idle" hidden></p>
     </div>
     <div class="grid g2" id="cmp-charts">
-      <div class="card"><h2>Who takes the budget, who brings the followers</h2><div id="cmp-share"></div><p class="note" id="cmp-share-note"></p></div>
-      <div class="card"><h2>Cost per follower, live ads</h2><div class="chart" id="cmp-lines"></div><p class="note">Hollow dots are today so far. Lower is better. The dashed line is the ₹1.20 good line.</p></div>
+      <div class="card"><h2>Share of spend against share of ad follows <small>last 7 days</small></h2><div id="cmp-share"></div><p class="note" id="cmp-share-note"></p></div>
+      <div class="card"><h2>Cost per ad follow, live ads <small>last 7 days</small></h2><div class="chart" id="cmp-lines"></div><div class="lg" id="cmp-lines-lg"></div><p class="note">Hollow dots are today so far. Lower is better.</p></div>
     </div>
   </section>
 
@@ -433,7 +489,7 @@ a.btn{text-decoration:none;display:inline-block}
   <aside class="cmp-drawer" id="pd-drawer" role="dialog" aria-modal="true" aria-labelledby="pd-name" tabindex="-1">
     <div class="cd-top"><div><h2 id="pd-name"></h2><p class="note" id="pd-meta"></p></div><button class="cd-x" type="button" id="pd-close" aria-label="Close">×</button></div>
     <div class="cd-tiles" id="pd-tiles"></div>
-    <div class="card"><h3 class="cd-h" id="pd-cmp-t">Against the typical post</h3><div class="tbl"><table><thead><tr><th>Number</th><th class="n">This post</th><th class="n">Typical post</th><th class="n">Difference</th></tr></thead><tbody id="pd-cmp"></tbody></table></div><p class="note" id="pd-cmp-n"></p></div>
+    <div class="card"><h3 class="cd-h" id="pd-cmp-t">Against the usual post</h3><div class="tbl"><table><thead><tr><th>Number</th><th class="n">This post</th><th class="n">Usual post</th><th class="n">Difference</th></tr></thead><tbody id="pd-cmp"></tbody></table></div><p class="note" id="pd-cmp-n"></p></div>
     <div class="card"><h3 class="cd-h">How the caption starts</h3><p class="pd-cap" id="pd-cap"></p></div>
   </aside>
 </div>
@@ -442,12 +498,14 @@ a.btn{text-decoration:none;display:inline-block}
     <div class="cd-top"><div><h2 id="cd-name"></h2><p class="note" id="cd-meta"></p></div><button class="cd-x" type="button" id="cd-close" aria-label="Close">×</button></div>
     <div class="cd-now" id="cd-now"></div>
     <div class="cd-tiles" id="cd-tiles"></div>
-    <div class="card"><h3 class="cd-h">Cost per follower and followers, last 7 days</h3><div class="chart" id="cd-chart"></div><p class="note">Green line is cost per follower. Blue bars are followers gained. A hollow dot is today so far.</p></div>
-    <div class="card"><h3 class="cd-h">Last 7 days in numbers</h3><div class="tbl"><table><thead><tr><th>Day</th><th class="n">Spend</th><th class="n">Followers</th><th class="n">Cost per follower</th><th class="n">Profile visits</th><th class="n">Cost per visit</th><th class="n">Times shown</th></tr></thead><tbody id="cd-days"></tbody></table></div><p class="note" id="cd-note"></p></div>
+    <div class="card"><h3 class="cd-h">Cost per ad follow and follows credited, last 7 days</h3><div class="chart" id="cd-chart"></div><p class="note">The line is cost per ad follow. Bars are follows Meta credits to this ad. A hollow dot is today so far.</p></div>
+    <div class="card"><h3 class="cd-h">Last 7 days in numbers</h3><div class="tbl"><table><thead><tr><th>Day</th><th class="n">Ad spend</th><th class="n">Follows credited (Meta)</th><th class="n">Cost per ad follow</th><th class="n">Profile visits</th><th class="n">Cost per visit</th><th class="n">Times shown</th></tr></thead><tbody id="cd-days"></tbody></table></div><p class="note" id="cd-note"></p></div>
   </aside>
 </div>
 <script>
-const RULES = {budget: 25000, end: '2026-11-30', volume: {target: 1, stop: 1.5}, quality: {target: 2, stop: 3}, gateDays: 2, gateSpend: 300, gateVisits: 150, step: 0.2, stepSmall: 0.5, smallBudget: 500, newAdBudget: 150, capShare: 0.4, pullWeak: 0.015, pullGood: 0.02, slowDays: 10, provenDays: 7, jump: 2, jumpStopDays: 6, cutShare: 0.5, rankFollows: 100, fTarget: 1.2, fStop: 1.8, minFollows: 30, day3: 3, hardLine: 2, day3Visits: 100, cheapF: 1.5, dearV: 2.5, momentum: 0.8, cheapV: 1, hardStopF: 2.5};
+// One name for each number, used on every tab.
+const N_PAGE = 'Followers on the page', N_NEW = 'New followers on the page', N_ADS = 'Follows credited to ads (Meta)', N_CPAF = 'Cost per ad follow', N_SPNF = 'Spend per new page follower';
+const MARK = {g: '✓ ', m: '', b: '✕ ', x: ''};
 const $ = (id) => document.getElementById(id);
 const nf = new Intl.NumberFormat('en-IN');
 const num = (v) => v == null ? '—' : nf.format(Math.round(v));
@@ -461,18 +519,31 @@ const svgEl = (tag, attrs, text) => { const e = document.createElementNS(NS, tag
 const niceMax = (v) => { if (!(v > 0)) return 1; const p = Math.pow(10, Math.floor(Math.log10(v))); const m = v / p; return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 5 ? 5 : 10) * p; };
 const dayLabel = (d) => { const x = new Date(d + 'T00:00:00Z'); return x.getUTCDate() + ' ' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][x.getUTCMonth()]; };
 let uid = 0;
+const sgn = (v) => v == null ? '—' : (v < 0 ? '−' : '+') + nf.format(Math.abs(Math.round(v)));
+const minW = () => window.innerWidth <= 640 ? 300 : 440;
+const fmtTime = (t) => t ? new Date(String(t).replace(' ', 'T') + '+05:30').toLocaleString('en-IN', {timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit'}) : '';
+const addDays = (d, n) => { const x = new Date(d + 'T00:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+const lakh = (v) => v >= 100000 ? (v / 100000).toFixed(v % 100000 ? 2 : 0) + 'L' : v >= 1000 ? Math.round(v / 1000) + 'k' : nf.format(Math.round(v));
+// One floating box for every element that carries data-tip. Hover with a mouse, tap on a phone.
+const FTIP = el('div', 'tip float'); FTIP.hidden = true;
+function tipShow(t) { FTIP.textContent = t.getAttribute('data-tip'); FTIP.hidden = false; if (!FTIP.parentNode) document.body.appendChild(FTIP); const r = t.getBoundingClientRect(), w = FTIP.offsetWidth, h = FTIP.offsetHeight; FTIP.style.left = Math.max(6, Math.min(window.innerWidth - w - 6, r.left + r.width / 2 - w / 2)) + 'px'; FTIP.style.top = (r.top - h - 8 < 4 ? r.bottom + 8 : r.top - h - 8) + 'px'; }
+document.addEventListener('pointerover', (e) => { if (e.pointerType !== 'mouse') return; const t = e.target.closest && e.target.closest('[data-tip]'); if (t) tipShow(t); else FTIP.hidden = true; });
+document.addEventListener('click', (e) => { const t = e.target.closest && e.target.closest('[data-tip]'); if (t) tipShow(t); else FTIP.hidden = true; });
+document.addEventListener('scroll', () => { FTIP.hidden = true; }, true);
+// On a phone a chart's box stays open after the tap. The next tap somewhere else closes it.
+document.addEventListener('pointerdown', (e) => { if (e.pointerType === 'mouse') return; document.querySelectorAll('.chart .tip').forEach((t) => { if (!(t.parentNode && t.parentNode.contains(e.target))) t.hidden = true; }); }, true);
 
 function chart(host, o) {
   host.replaceChildren();
   if (!o.labels.length) { host.appendChild(el('p', 'empty', 'No data yet.')); return; }
-  const W = Math.max(440, Math.round(host.clientWidth) || 680), H = o.h || 240, m = {t: 12, r: 12, b: 26, l: 52};
+  const W = Math.max(minW(), Math.round(host.clientWidth) || 680), H = o.h || 240, m = {t: 12, r: 12, b: 26, l: 52};
   const totals = o.labels.map((_, i) => o.stack ? sum(o.series.map((s) => s.values[i])) : Math.max(...o.series.map((s) => s.values[i] || 0)));
   const top = niceMax(Math.max(...totals, o.ref || 0));
   const y = (v) => H - m.b - (v / top) * (H - m.t - m.b);
   const bw = (W - m.l - m.r) / o.labels.length;
   const svg = svgEl('svg', {viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': o.label});
   for (let g = 0; g <= 4; g++) { const v = top * g / 4; svg.appendChild(svgEl('line', {class: 'gl', x1: m.l, x2: W - m.r, y1: y(v), y2: y(v)})); svg.appendChild(svgEl('text', {x: m.l - 8, y: y(v) + 4, 'text-anchor': 'end'}, o.fmt(v))); }
-  const every = Math.max(1, Math.ceil(o.labels.length / 9));
+  const every = Math.max(1, Math.ceil(o.labels.length / (W < 420 ? 5 : 9))), lastI = o.labels.length - 1;
   o.labels.forEach((lab, i) => { if (i % every === 0) svg.appendChild(svgEl('text', {x: m.l + bw * i + bw / 2, y: H - 8, 'text-anchor': 'middle'}, lab)); });
   if (o.line) {
     o.series.forEach((s) => {
@@ -484,19 +555,19 @@ function chart(host, o) {
       const d = 'M' + pts.map((p) => p.join(',')).join('L');
       svg.appendChild(svgEl('path', {d: d + 'L' + pts[pts.length - 1][0] + ',' + y(0) + 'L' + pts[0][0] + ',' + y(0) + 'Z', fill: 'url(#' + id + ')'}));
       svg.appendChild(svgEl('path', {d, fill: 'none', stroke: s.color, 'stroke-width': 2, 'stroke-linejoin': 'round'}));
-      s.values.forEach((v, i) => { if (v == null) return; const c = svgEl('circle', {cx: m.l + bw * i + bw / 2, cy: y(v), r: 3, fill: s.color}); c.appendChild(svgEl('title', {}, o.labels[i] + '. ' + o.tip(v))); svg.appendChild(c); });
+      s.values.forEach((v, i) => { if (v == null) return; const c = svgEl('circle', {cx: m.l + bw * i + bw / 2, cy: y(v), r: 3.4, fill: o.hollowLast && i === lastI ? css('--panel') : s.color, stroke: s.color, 'stroke-width': 2}); c.appendChild(svgEl('title', {}, o.labels[i] + '. ' + o.tip(v))); svg.appendChild(c); });
     });
   } else {
     o.labels.forEach((lab, i) => {
       let base = 0;
       o.series.forEach((s) => {
         const v = s.values[i] || 0, w = Math.min(26, bw * .66), x = m.l + bw * i + (bw - w) / 2;
-        if (v > 0) { const r = svgEl('rect', {x, y: y(base + v), width: w, height: Math.max(1, y(base) - y(base + v)), rx: 2, fill: s.color}); r.appendChild(svgEl('title', {}, lab + '. ' + s.name + ' ' + o.tip(v))); svg.appendChild(r); }
+        if (v > 0) { const r = svgEl('rect', {x, y: y(base + v), width: w, height: Math.max(1, y(base) - y(base + v)), rx: 2, fill: s.color, opacity: o.fadeLast && i === lastI ? 0.45 : 1}); r.appendChild(svgEl('title', {}, lab + '. ' + s.name + ' ' + o.tip(v))); svg.appendChild(r); }
         base += v;
       });
     });
   }
-  if (o.ref) svg.appendChild(svgEl('line', {x1: m.l, x2: W - m.r, y1: y(o.ref), y2: y(o.ref), stroke: css('--muted'), 'stroke-dasharray': '5 5'}));
+  if (o.ref) { svg.appendChild(svgEl('line', {x1: m.l, x2: W - m.r, y1: y(o.ref), y2: y(o.ref), stroke: css('--ink'), 'stroke-width': 1.5, 'stroke-dasharray': '5 4'})); if (o.refLabel) svg.appendChild(svgEl('text', {class: 'r', x: m.l + 6, y: y(o.ref) - 6}, o.refLabel)); }
   if (o.totals && o.labels.length <= 10) o.labels.forEach((lab, i) => { const t = o.totals(i); if (t) svg.appendChild(svgEl('text', {x: m.l + bw * i + bw / 2, y: y(totals[i]) - 6, 'text-anchor': 'middle', style: 'fill:var(--ink);font-weight:500'}, t)); });
   host.appendChild(svg);
   // Hover: one invisible column per day shows that day's numbers.
@@ -513,13 +584,14 @@ function chart(host, o) {
       tip.style.left = Math.max(4, Math.min(hw - tip.offsetWidth - 4, left - tip.offsetWidth / 2)) + 'px';
       tip.style.top = Math.max(0, y(totals[i]) * sx - tip.offsetHeight - 10) + 'px';
     });
-    hit.addEventListener('pointerleave', () => { tip.hidden = true; });
+    hit.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') tip.hidden = true; });
     svg.appendChild(hit);
   });
 }
 
-function spark(values, color) {
-  const v = values.map((x) => x || 0), W = 300, H = 70, top = Math.max(...v, 1), id = 'g' + (++uid);
+function spark(values, color, rel) {
+  // rel draws the line from its own lowest point, for a running total that never comes near zero.
+  const raw = values.map((x) => x || 0), low = rel ? Math.min(...raw) : 0, v = raw.map((x) => x - low), W = 300, H = 70, top = Math.max(...v, 1), id = 'g' + (++uid);
   const pts = v.map((x, i) => [(i / Math.max(1, v.length - 1)) * W, H - 6 - (x / top) * (H - 16)]);
   const svg = svgEl('svg', {viewBox: '0 0 ' + W + ' ' + H, preserveAspectRatio: 'none', 'aria-hidden': 'true'});
   const grad = svgEl('linearGradient', {id, x1: 0, y1: 0, x2: 0, y2: 1}); grad.append(svgEl('stop', {offset: '0', 'stop-color': color, 'stop-opacity': .32}), svgEl('stop', {offset: '1', 'stop-color': color, 'stop-opacity': 0}));
@@ -530,12 +602,12 @@ function spark(values, color) {
   return svg;
 }
 
-function cell(label, value, chip, cap, values, color) {
+function cell(label, value, chip, cap, values, color, rel) {
   const c = el('div', 'cell');
   c.appendChild(el('div', 'lab', label));
   const n = el('div', 'num', value); if (chip) n.appendChild(el('span', 'chip ' + (chip.cls || ''), chip.text)); c.appendChild(n);
   c.appendChild(el('div', 'cap', cap || ''));
-  c.appendChild(spark(values && values.length ? values : [0, 0], color));
+  c.appendChild(spark(values && values.length > 1 ? values : [0, 0], color, rel));
   return c;
 }
 
@@ -554,312 +626,128 @@ function rankRows(host, items, cls, emptyText) {
   });
 }
 
-// Rulebook v1.7. Followers first: an ad with enough follows is judged on cost per follower. Visits are the fallback.
-function decide(d, eng) {
-  eng = eng || {};
-  // Cost per follow needs at least 30 follows credited to the ad before it is trusted.
-  const cpfOf = (id) => { const e = eng[id]; return e && e.follows_since >= 30 ? e.spend_since / e.follows_since : null; };
-  const tf = Object.values(eng).reduce((t, e) => t + (e.follows_since || 0), 0), ts = Object.values(eng).reduce((t, e) => t + (e.spend_since || 0), 0);
-  const avgCpf = tf >= 100 ? ts / tf : null;
-  const adsAll = d.ads_all, adsDaily = d.ads_daily, adsWeek = d.ads_week || [], adSets = d.adsets, budgetSpend = d.budget_spend;
-  const s = (rows, k) => rows.reduce((t, r) => t + r[k], 0);
-  const r2 = (v) => (v == null ? null : Math.round(v * 100) / 100);
-  const money = (v) => '₹' + v.toFixed(2);
-  const dates = Array.from(new Set(adsDaily.map((x) => x.date))).sort();
-  const last3 = dates.slice(-3), yday = dates[dates.length - 1];
-  const todayIST = new Date(Date.now() + 19800000).toISOString().slice(0, 10);
-  const daysLeft = Math.max(0, Math.round((Date.parse(RULES.end) - Date.parse(todayIST)) / 86400000) + 1);
-  const spent = budgetSpend.length ? budgetSpend[0].spend : 0;
-  const liveDaily = s(adSets.filter((x) => x.status === 'ACTIVE'), 'daily_budget');
-  const committed = spent + liveDaily * daysLeft >= RULES.budget * 0.98;
-  const cap = Math.round(liveDaily * RULES.capShare);
-  // Account alarm: if cost per visit across all ads doubled yesterday against the 3 days before, the cause is not one ad.
-  const hist = d.ads_hist && d.ads_hist.length ? d.ads_hist : adsDaily;
-  const fFrom = d.follows_from || (typeof V2 !== 'undefined' && V2 ? V2.follows_reported_from : null);
-  const cp = (rows) => { const v = s(rows, 'visits'); return v > 0 ? s(rows, 'spend') / v : null; };
-  const yRows = adsDaily.filter((x) => x.date === yday && x.spend > 0), pDates = dates.slice(-4, -1);
-  const acctY = cp(yRows), acctPrev = cp(adsDaily.filter((x) => pDates.includes(x.date)));
-  const accountJump = yRows.length >= 2 && pDates.length === 3 && acctY != null && acctPrev != null && acctY > RULES.volume.stop && acctY > acctPrev * RULES.jump;
-  const out = adsAll.filter((a) => a.status === 'ACTIVE').map((a) => {
-    const mine = adsDaily.filter((x) => x.id === a.id && x.spend > 0).sort((x, y) => (x.date < y.date ? -1 : 1));
-    const m3 = mine.filter((x) => last3.includes(x.date));
-    const s3 = s(m3, 'spend'), v3 = s(m3, 'visits'), i3 = s(m3, 'impressions');
-    const cpv3 = v3 > 0 ? s3 / v3 : null;
-    const y = mine.find((x) => x.date === yday);
-    const cpvY = y && y.visits > 0 ? y.spend / y.visits : null;
-    const lifeCpv = a.visits > 0 ? a.spend / a.visits : null;
-    const vr = a.impressions > 0 ? a.visits / a.impressions : null;
-    const vr3 = i3 > 0 ? v3 / i3 : null;
-    const wk = adsWeek.find((w) => w.id === a.id);
-    const freq = wk ? wk.frequency : 0;
-    const set = adSets.find((x) => x.id === a.adset_id);
-    const budget = set ? set.daily_budget : 0;
-    const setSpendY = s(adsDaily.filter((x) => x.date === yday && x.adset_id === a.adset_id), 'spend');
-    const mates = adsAll.filter((x) => x.status === 'ACTIVE' && x.adset_id === a.adset_id && x.id !== a.id).map((x) => x.name);
-    const usedTxt = 'Its ad set spent ₹' + Math.round(setSpendY) + ' of its ₹' + Math.round(budget) + ' budget yesterday' + (mates.length ? ', shared with ' + mates.join(' and ') + '. This ad spent ₹' + Math.round(y ? y.spend : 0) + ' of that' : '') + '.';
-    const quality = /quality/i.test(a.name + ' ' + a.adset_name);
-    const lim = quality ? RULES.quality : RULES.volume;
-    const gate = mine.length >= RULES.gateDays && (a.spend >= RULES.gateSpend || a.visits >= RULES.gateVisits || (eng[a.id] && eng[a.id].follows_since >= 100));
-    const dcp = mine.slice(-3).map((x) => (x.visits > 0 ? x.spend / x.visits : null));
-    const rising = dcp.length === 3 && dcp.every((v) => v != null) && dcp[0] < dcp[1] && dcp[1] < dcp[2] && cpv3 != null && cpv3 > lim.target;
-    const hint = vr != null && vr >= 0.02 && a.cpm > 30 ? ' The creative pulls well but this audience is expensive, so test the post in a cheaper audience.' : vr != null && vr < 0.012 && a.cpm < 20 ? ' The audience is cheap but few viewers visit the profile, so try a stronger hook.' : '';
-    const cpf = cpfOf(a.id);
-    const followsGood = cpf != null && avgCpf != null && cpf <= avgCpf;
-    const daysOver = m3.filter((x) => x.visits > 0 && x.spend / x.visits > lim.stop).length;
-    const fTxt = cpf != null && avgCpf != null ? ' It costs ' + money(cpf) + ' per follower against an average of ' + money(avgCpf) + '.' : '';
-    // The ad's own history: how many days it has run, its best 3-day run, and the 3 days before the last 3.
-    const all = hist.filter((x) => x.id === a.id && x.spend > 0).sort((x, y) => (x.date < y.date ? -1 : 1));
-    const daysRun = all.length;
-    const older = all.filter((x) => !last3.includes(x.date));
-    let best3 = null;
-    for (let i = 0; i + 3 <= older.length; i++) { const c = cp(older.slice(i, i + 3)); if (c != null && (best3 == null || c < best3)) best3 = c; }
-    const cpvPrev = older.length >= 3 ? cp(older.slice(-3)) : null;
-    const falling = cpvPrev != null && cpv3 != null && cpv3 <= cpvPrev * 0.9;
-    const over = cpv3 != null && cpv3 > lim.stop;
-    const proven = daysRun >= RULES.provenDays && best3 != null && best3 <= lim.stop;
-    const jump = proven && over && cpv3 > best3 * RULES.jump;
-    const badLine = best3 != null ? Math.max(lim.stop, best3 * 1.5) : lim.stop;
-    let badDays = 0;
-    for (let i = all.length - 1; i >= 0; i--) { const c = all[i].visits > 0 ? all[i].spend / all[i].visits : Infinity; if (c > badLine) badDays++; else break; }
-    const pct = (v) => (v * 100).toFixed(1) + '%';
-    const weakPull = vr != null && vr < RULES.pullWeak, goodPull = vr != null && vr >= RULES.pullGood;
-    // Follower view. Used when Meta has credited this ad at least 30 follows in the last 3 finished days.
-    const fDays = fFrom ? m3.filter((x) => x.date >= fFrom) : [];
-    const fol3 = s(fDays, 'follows'), fSp3 = s(fDays, 'spend'), fVis3 = s(fDays, 'visits');
-    const F = fol3 >= RULES.minFollows ? fSp3 / fol3 : null;
-    const yF = y && fFrom && y.date >= fFrom && y.follows > 0 ? y.spend / y.follows : null;
-    const R = F != null && fVis3 > 0 ? fol3 / fVis3 : null;
-    const eA = eng[a.id] || {spend_since: 0, follows_since: 0};
-    const lifeF = eA.follows_since >= RULES.minFollows ? eA.spend_since / eA.follows_since : null;
-    const raisedDays = set && set.raised ? Math.round((Date.parse(todayIST) - Date.parse(set.raised.date)) / 86400000) : null;
-    // Cheap followers with costly visits. Fine to hold while follower gains keep up.
-    const mixF = F != null ? F : lifeF, mixV = cpv3 != null ? cpv3 : lifeCpv;
-    const fRows = fFrom ? mine.filter((x) => x.date >= fFrom) : [];
-    const yFol = y && fFrom && y.date >= fFrom ? y.follows : 0;
-    const prevRows = fRows.filter((x) => x.date !== yday);
-    const prevFol = prevRows.length ? s(prevRows, 'follows') / prevRows.length : null;
-    const momentumOk = prevFol == null ? yFol >= 10 : yFol >= prevFol * RULES.momentum;
-    const followerCall = () => {
-      const fT = RULES.fTarget, fS = RULES.fStop;
-      const rTxt = R == null ? '' : R >= 1 ? ' It gets ' + R.toFixed(2) + ' follows for every profile visit, so a visit costs more than a follower. People follow straight from the ad, which is a strong sign.' : ' It gets ' + R.toFixed(2) + ' follows for every profile visit.';
-      const base = 'Followers cost ' + money(F) + ' each over the last 3 days';
-      if (freq > 4 || (freq > 2.5 && vr != null && vr3 != null && vr3 < vr * 0.75)) return ['STOP', 'The same people keep seeing this ad and fewer of them respond now.'];
-      if (F > fS) {
-        if (accountJump) return ['HOLD', 'Every ad got costlier on the same day, so this is not about one ad. Do not pause anything yet. Check the account first.'];
-        if (eA.spend_since < RULES.gateSpend) return ['HOLD', base + ', above the ' + money(fS) + ' stop line. It has spent ₹' + Math.round(eA.spend_since) + ' so far. A stop call needs ₹' + RULES.gateSpend + ', so give it ₹' + Math.round(RULES.gateSpend - eA.spend_since) + ' more. Do not raise it.' + rTxt];
-        if (fDays.length < 3) return ['HOLD', base + ', above the ' + money(fS) + ' stop line, but that is only ' + fDays.length + ' days of follower numbers. A stop call needs 3. Do not raise it.' + rTxt];
-        if (yF != null && yF <= fS) return ['HOLD', base + ', above the ' + money(fS) + ' stop line, but yesterday was back under it at ' + money(yF) + '. Give it one more day.' + rTxt];
-        if (lifeF != null && lifeF <= fT && eA.follows_since >= 100) return ['CUT', base + ', above the ' + money(fS) + ' stop line. Over its whole run it has done well at ' + money(lifeF) + ' a follower, so cut the budget first instead of stopping it.'];
-        return ['STOP', base + ', above the ' + money(fS) + ' stop line, and yesterday was no better' + (yF != null ? ' at ' + money(yF) : '') + '.' + rTxt + hint];
-      }
-      if (F <= fT) {
-        const blocks = [];
-        if (yF != null && yF > F * 1.15) blocks.push('yesterday was costlier at ' + money(yF));
-        if (freq >= 2) blocks.push('the same people are seeing it often');
-        if (raisedDays != null && raisedDays < 2) blocks.push('its budget was raised ' + (raisedDays <= 0 ? 'today' : 'yesterday') + ' from ₹' + Math.round(set.raised.from) + ' to ₹' + Math.round(set.raised.to) + ', and raises need 2 days between them');
-        else if (!(budget > 0 && setSpendY >= budget * 0.9)) blocks.push('its ad set spent ₹' + Math.round(setSpendY) + ' of its ₹' + Math.round(budget) + ' budget yesterday, so more budget would not be used');
-        if (!blocks.length) return ['SCALE', base + ', under the ' + money(fT) + ' scale line, and steady.' + rTxt + ' ' + usedTxt + (mates.length ? ' A raise goes to the whole ad set, and Meta decides how the ads share it.' : '')];
-        return ['HOLD', base + ', under the ' + money(fT) + ' scale line. It is not a raise today because ' + blocks.join(' and ') + '.' + rTxt];
-      }
-      return ['HOLD', base + ', between the ' + money(fT) + ' scale line and the ' + money(fS) + ' stop line.' + rTxt];
-    };
-    let verdict, why;
-    if (!(lifeF != null && lifeF <= RULES.fStop) && a.spend >= 150 && ((lifeCpv != null && lifeCpv > 4) || (a.impressions >= 2000 && vr != null && vr < 0.007))) { verdict = 'STOP'; why = 'Cost is far above the limit even on a small spend.'; }
-    // Day-3 check. From its 3rd day an ad must be getting results, and they must not cost more than ₹2.
-    // Follower cost decides when the ad has 30 follows. Visit cost decides only when it does not.
-    else if (daysRun >= RULES.day3 && accountJump && ((lifeF != null && lifeF > RULES.hardLine) || (lifeF == null && lifeCpv != null && lifeCpv > RULES.hardLine))) { verdict = 'HOLD'; why = 'Every ad got costlier on the same day, so this is not about one ad. Do not pause anything yet. Check the account first.'; }
-    else if (daysRun >= RULES.day3 && a.visits < RULES.day3Visits && eA.follows_since < RULES.minFollows) { verdict = 'STOP'; why = 'It has run ' + daysRun + ' days and has only ' + a.visits + ' profile visits and ' + eA.follows_since + ' follows from ₹' + Math.round(a.spend) + '. By day 3 an ad should have at least ' + RULES.day3Visits + ' visits or ' + RULES.minFollows + ' follows.' + (mates.length ? ' It shares its ad set with ' + mates.join(' and ') + ', and Meta is giving it little of the budget.' : ''); }
-    else if (daysRun >= RULES.day3 && lifeF != null && lifeF > RULES.hardLine && lifeF < RULES.hardStopF && lifeCpv != null && lifeCpv < RULES.cheapV) { verdict = 'HOLD'; why = 'It has run ' + daysRun + ' days. Visits are cheap at ' + money(lifeCpv) + ', but followers cost ' + money(lifeF) + ' each, above ' + money(RULES.hardLine) + '. People open the profile and few of them follow. Keep it at this budget and do not raise it. It turns to Stop if followers reach ' + money(RULES.hardStopF) + ' each.'; }
-    else if (daysRun >= RULES.day3 && lifeF != null && lifeF > RULES.hardLine) { verdict = 'STOP'; why = 'It has run ' + daysRun + ' days and its followers cost ' + money(lifeF) + ' each, above the ' + money(RULES.hardLine) + ' limit for an ad on day 3 or later.' + (lifeCpv != null ? ' Visits cost ' + money(lifeCpv) + '.' : ''); }
-    else if (daysRun >= RULES.day3 && lifeF == null && lifeCpv != null && lifeCpv > RULES.hardLine) { verdict = 'STOP'; why = 'It has run ' + daysRun + ' days, has fewer than ' + RULES.minFollows + ' follows, and its visits cost ' + money(lifeCpv) + ' each, above the ' + money(RULES.hardLine) + ' limit for an ad on day 3 or later.'; }
-    else if (!gate) { verdict = 'WAIT'; why = 'Needs 2 days with spend and ₹' + RULES.gateSpend + ' spent, 150 profile visits or 100 follows, before a fair call.'; }
-    else if (mixF != null && mixF < RULES.cheapF && mixV != null && mixV >= RULES.dearV && momentumOk) { verdict = 'HOLD'; why = 'Followers are cheap at ' + money(mixF) + ' each, but a profile visit costs ' + money(mixV) + '. Few people open the profile and many follow straight from the ad. Follower gains are holding up, with ' + yFol + ' yesterday' + (prevFol != null ? ' against ' + Math.round(prevFol) + ' a day before that' : '') + '. Keep it running at this budget. No raise while visits cost this much.'; }
-    else if (mixF != null && mixF < RULES.cheapF && mixV != null && mixV >= RULES.dearV) { verdict = 'STOP'; why = 'Followers cost ' + money(mixF) + ' each, but a profile visit costs ' + money(mixV) + ' and follower gains are slowing, with ' + yFol + ' yesterday against ' + Math.round(prevFol) + ' a day before that. Costly visits were fine only while followers kept coming.'; }
-    else if (F != null) { const fc = followerCall(); verdict = fc[0]; why = fc[1]; }
-    else if (over && accountJump) { verdict = 'HOLD'; why = 'Every ad got costlier on the same day, so this is not about one ad. Do not pause anything yet. Check the account first, then look again tomorrow.'; }
-    else if (over && followsGood) { verdict = 'HOLD'; why = 'Visits cost more than the ' + money(lim.stop) + ' stop line, but it brings followers cheaper than your average, so keep it.' + fTxt; }
-    else if (over && daysOver < 2) { verdict = 'HOLD'; why = '3-day cost is above the ' + money(lim.stop) + ' stop line, but only one day was over it. Watch one more day before pausing.'; }
-    else if (jump && badDays >= RULES.jumpStopDays) { verdict = 'STOP'; why = 'This ad used to run at ' + money(best3) + ' a visit. It has been far above that for ' + badDays + ' days in a row and has not come back.' + fTxt; }
-    else if (jump) { verdict = 'CUT'; why = 'This ad has done well before, with a best 3-day run of ' + money(best3) + ' a visit. The last 3 days cost ' + money(cpv3) + ', more than double. A proven ad often recovers, so cut the budget first instead of stopping it.'; }
-    else if (over && weakPull) { verdict = 'STOP'; why = 'Only ' + pct(vr) + ' of viewers visit the profile and visits cost more than the ' + money(lim.stop) + ' stop line. Ads with pull this weak have not recovered in this account.' + hint; }
-    else if (over && goodPull && daysRun < RULES.slowDays) { verdict = 'HOLD'; why = 'Slow starter. Visits are costly, but ' + pct(vr) + ' of viewers visit the profile, which is healthy. This is day ' + daysRun + ' of ' + RULES.slowDays + '. Keep it at its current budget and do not raise it.' + hint; }
-    else if (over && goodPull && falling) { verdict = 'HOLD'; why = 'Still above the ' + money(lim.stop) + ' stop line after ' + daysRun + ' days, but cost is falling, from ' + money(cpvPrev) + ' to ' + money(cpv3) + '. Keep it while it keeps falling.'; }
-    else if (over && goodPull) { verdict = 'STOP'; why = 'It has had ' + daysRun + ' days. Cost is still above the ' + money(lim.stop) + ' stop line and is no longer falling.' + fTxt + hint; }
-    else if (over) { verdict = 'STOP'; why = '3-day cost is above the ' + money(lim.stop) + ' stop line on ' + daysOver + ' of the last 3 days' + (cpf != null ? ', and followers are not cheap either.' + fTxt : '.') + hint; }
-    else if (rising) { verdict = 'HOLD'; why = 'Watch closely. Cost is above target and has risen 3 days in a row. It is not a stop yet, because daily moves can be noise.' + hint; }
-    else if (a.impressions >= 5000 && vr != null && vr < 0.01 && followsGood) { verdict = 'HOLD'; why = 'Fewer than 1 in 100 viewers visit the profile, but it still brings followers cheaper than your average.' + fTxt; }
-    else if (a.impressions >= 5000 && vr != null && vr < 0.01) { verdict = 'STOP'; why = 'Fewer than 1 in 100 viewers visit the profile.'; }
-    else if (freq > 4 || (freq > 2.5 && vr != null && vr3 != null && vr3 < vr * 0.75)) { verdict = 'STOP'; why = 'The same people keep seeing this ad and fewer of them visit now.'; }
-    else if (avgCpf != null && cpv3 != null && cpv3 <= lim.target) { verdict = 'HOLD'; why = 'Visits are cheap, but Meta has credited it fewer than ' + RULES.minFollows + ' follows in the last 3 days, so its follower cost cannot be judged yet. No raise until it can.' + (lifeF != null ? ' So far its followers cost ' + money(lifeF) + ' each.' : ''); }
-    else if (cpv3 != null && (cpv3 <= lim.target || (followsGood && cpv3 <= lim.stop)) && (cpvY == null || cpvY <= cpv3 * 1.15) && freq < 2 && budget > 0 && setSpendY >= budget * 0.9) { verdict = 'SCALE'; why = (cpv3 <= lim.target ? '3-day cost is at or under the ' + money(lim.target) + ' target and steady. ' : 'Visits cost a little more than the ' + money(lim.target) + ' target, but its followers are cheaper than your average and it is under the ' + money(lim.stop) + ' stop line.' + fTxt + ' ') + usedTxt + (mates.length ? ' A raise goes to the whole ad set, and Meta decides how the ads share it.' : ''); }
-    else if (cpv3 == null) { verdict = 'HOLD'; why = 'No profile visits in the last 3 days.'; }
-    else if (cpv3 <= lim.target) { verdict = 'HOLD'; why = 'Cost is on target, but ' + (freq >= 2 ? 'the same people are seeing it often.' : setSpendY < budget * 0.9 ? 'it is not using its full budget yet.' : 'yesterday was costlier than the 3-day figure.'); }
-    else { verdict = 'HOLD'; why = 'Cost is between the ' + money(lim.target) + ' target and the ' + money(lim.stop) + ' stop line.' + hint; }
-    // Follower cost used to rank Scale ads. It needs 100 follows credited to the ad before it is trusted for this.
-    const e = eng[a.id];
-    const cpfRank = e && e.follows_since >= RULES.rankFollows ? e.spend_since / e.follows_since : null;
-    return {id: a.id, ad: a.name, adset: a.adset_name, bucket: quality ? 'Quality' : 'Volume', verdict, action: '', why, cpv3: r2(cpv3), cpv_yday: r2(cpvY), budget: Math.round(budget), cpf, cpfRank: F != null ? F : cpfRank, f3: r2(F), fpv: r2(R), mates, days: daysRun, pull: vr};
-  });
-  // One raise a day. The ad to raise is the Scale ad with the cheapest followers. Ads without enough follows yet come after, by cost per visit.
-  const scalers = out.filter((o) => o.verdict === 'SCALE').sort((p, q) => (p.cpfRank != null && q.cpfRank != null ? p.cpfRank - q.cpfRank : p.cpfRank != null ? -1 : q.cpfRank != null ? 1 : p.cpv3 - q.cpv3));
-  const winner = scalers[0];
-  scalers.slice(1).forEach((o) => { o.verdict = 'HOLD'; o.queued = true; o.why = 'It passes the scale test, but only one ad is raised a day. ' + winner.ad + ' goes first because ' + (winner.cpfRank != null ? 'its followers are the cheapest at ' + money(winner.cpfRank) + (o.cpfRank != null ? ' against ' + money(o.cpfRank) + ' here.' : '. This ad does not have 100 follows yet to compare.') : 'its visits are cheaper and no ad has 100 follows yet to compare follower cost.'); });
-  if (winner && !winner.why.includes('per follower')) winner.why += winner.cpfRank != null ? ' Among the ads ready to scale it has the cheapest followers, at ' + money(winner.cpfRank) + ' each' + (avgCpf != null ? ' against an account average of ' + money(avgCpf) : '') + '.' : ' It does not have 100 follows yet, so it was picked on cost per visit.' + (winner.cpf != null && avgCpf != null && winner.cpf > avgCpf ? ' Be careful. So far its followers cost ' + money(winner.cpf) + ' each against an account average of ' + money(avgCpf) + '.' : '');
-  const ranked = out.filter((o) => o.f3 != null).sort((p, q) => p.f3 - q.f3);
-  ranked.forEach((o, i) => { o.rank = i + 1; if (ranked.length > 1) o.why += ' Rank ' + (i + 1) + ' of ' + ranked.length + ' on cost per follower.'; });
-  const stopMoney = out.filter((o) => o.verdict === 'STOP').reduce((t, o) => t + o.budget, 0);
-  const weakest = out.filter((o) => o.verdict === 'HOLD' && !o.queued && o.cpv3 != null).sort((p, q) => q.cpv3 - p.cpv3)[0];
-  // Balanced scaling: 50% steps while an ad set is under ₹500 a day, then 20%.
-  const nextBudget = (b) => Math.round(b * (1 + (b < RULES.smallBudget ? RULES.stepSmall : RULES.step)));
-  const scaleText = (o) => {
-    if (o.budget >= cap) return 'It is at the ₹' + cap + ' a day cap. Keep the budget as it is and use any spare money to test a new post.';
-    const first = Math.min(cap, nextBudget(o.budget));
-    const ladder = []; let b = first;
-    while (b < cap && ladder.length < 4) { b = Math.min(cap, nextBudget(b)); ladder.push('₹' + b); }
-    const pay = stopMoney > 0 ? ' The stopped ad’s budget covers it.' : committed ? (weakest ? ' Pay for it by lowering ' + weakest.ad + ' by ₹' + (first - o.budget) + ' a day.' : ' The plan is fully committed, so lower another ad by the same amount.') : ' The unspent budget covers it.';
-    return 'Raise the daily budget from ₹' + o.budget + ' to ₹' + first + '.' + pay + (ladder.length ? ' If cost holds, go to ' + ladder.join(', then ') + ', with 2 days between raises. ₹' + cap + ' is the cap.' : ' That is the cap.') + ' Go back a step if cost is 25% worse for 2 days.';
-  };
-  out.forEach((o) => {
-    if (o.verdict === 'STOP') o.action = 'Pause it. ' + (winner ? 'Raise ' + winner.ad + ' to ₹' + Math.min(cap, nextBudget(winner.budget)) + ' a day and use the rest of its ₹' + o.budget + ' a day for today’s new ad.' : 'Use its ₹' + o.budget + ' a day for today’s new ad.');
-    else if (o.verdict === 'CUT') o.action = 'Lower the daily budget from ₹' + o.budget + ' to ₹' + Math.round(o.budget * RULES.cutShare) + ' for 3 days' + (o.mates.length ? '. The budget sits on the ad set, so this also lowers ' + o.mates.join(' and ') : '') + '. If cost comes back, restore it. If it stays this high, the call turns to Stop.';
-    else if (o.verdict === 'SCALE') o.action = scaleText(o);
-    else if (o.queued) o.action = 'Keep the budget as it is. It is next in line for a raise.';
-    else if (o.verdict === 'HOLD') o.action = 'Keep the budget as it is. Check again tomorrow.';
-    else o.action = 'Let it run. No change yet.';
-  });
-  const order = {STOP: 0, CUT: 1, SCALE: 2, HOLD: 3, WAIT: 4};
-  const weakestLive = out.filter((o) => o.cpv3 != null && o.verdict !== 'SCALE').sort((p, q) => q.cpv3 - p.cpv3)[0];
-  return {calls: out.sort((p, q) => order[p.verdict] - order[q.verdict]), liveDaily, daysLeft, spent, cap, weakest: weakestLive ? weakestLive.ad : null, accountJump};
-}
-
-function actCard(c, eng) {
-  const a = el('div', 'act');
-  a.appendChild(el('span', 'pill ' + c.verdict, c.verdict));
-  const body = el('div');
-  body.appendChild(el('b', '', c.ad));
-  body.appendChild(el('p', '', c.action));
-  body.appendChild(el('p', 'why', c.why));
-  const meta = el('div', 'meta');
-  const e = eng[c.id];
-  const cpf = e && e.follows_since > 0 ? e.spend_since / e.follows_since : null;
-  [['Cost per visit, 3 days', inr2(c.cpv3)], ['Yesterday', inr2(c.cpv_yday)], ['Today so far', inr2(c.cpv_today)], ['Cost per follow', inr2(cpf)], ['Daily budget', inr(c.budget)], ['Ad set', c.adset + ', ' + c.bucket]].forEach(([k, v]) => { const sp = el('span', '', k + ' '); sp.appendChild(el('b', '', v)); meta.appendChild(sp); });
-  body.appendChild(meta);
-  a.appendChild(body);
-  return a;
-}
-
 let DATA = null, V2 = null, period = 'week', busy = false, note = '', loadError = '', folDays = 7;
+
+// Day helpers shared by every tab. Built once per draw.
+let DAYS = null;
+function buildDays() {
+  const today = V2.today, daily = V2.daily, from = V2.follows_reported_from;
+  const counts = {}; (V2.follower_counts || []).forEach((c) => { counts[c.date] = c.followers; });
+  const byDate = {}; daily.forEach((x) => { byDate[x.date] = x; });
+  const row = (dt) => byDate[dt] || {date: dt, spend: 0, visits: 0, paid_follows: 0, impressions: 0, new_followers: null};
+  // New followers on the page for one day. First choice is the change in the saved follower count, the same number the daily report uses.
+  // Instagram's own daily number is the fallback for days with no saved count.
+  const newOn = (dt) => {
+    const a = counts[dt], b = counts[addDays(dt, -1)];
+    if (a != null && b != null) return {v: a - b, src: dt === today ? 'Change in the follower count, today so far' : 'Change in the saved 11:59 pm count'};
+    const x = row(dt);
+    if (x.new_followers != null) return {v: x.new_followers, src: 'Instagram daily report'};
+    return null;
+  };
+  return {today, daily, from, counts, row, newOn, val: (dt) => { const t = newOn(dt); return t ? t.v : null; }, split: (dt) => !!from && dt >= from};
+}
+// The green and red lines for cost per ad follow. With a budget they come from this month's own numbers.
+function costLines() {
+  const P = V2.plan, now = V2.followers_now || 0, toGo = P.target != null ? Math.max(0, P.target - now) : null;
+  if (P.budget != null && toGo > 0) {
+    const left = Math.max(0, P.budget - P.spent), g = Math.max(0.01, left / toGo);
+    return {good: g, bad: g * 1.5, set: true, text: 'Green is ' + inr2(g) + ' or less. That is ' + inr(left) + ' of budget left divided by ' + num(toGo) + ' followers to go. Red starts at one and a half times that.'};
+  }
+  return {good: 1.2, bad: 2, set: false, text: P.budget == null ? 'The ₹1.20 and ₹2.00 lines are carried over from November. No ' + P.label + ' budget is set, so they are not worked out for this month.' : 'The target is reached, so the ₹1.20 and ₹2.00 lines are kept as they were.'};
+}
 
 function draw() {
   if (!DATA || !V2) return;
-  const d = DATA.datasets, eng = V2.ad_engagement || {};
-  const today = V2.today;
-  const monthStart = today.slice(0, 8) + '01';
-  const daily = V2.daily;
-  const month = daily.filter((x) => x.date >= monthStart);
-  const from = V2.follows_reported_from;
-  const paidCol = css('--paid'), orgCol = css('--organic'), blue = css('--blue'), violet = css('--violet');
-  const reported = daily.filter((x) => x.new_followers != null);
-  const last7r = reported.slice(-7);
-  const pace = last7r.length ? sum(last7r.map((x) => x.new_followers)) / last7r.length : null;
-  const last7 = daily.filter((x) => x.date <= today).slice(-7);
+  DAYS = buildDays();
+  const d = DATA.datasets, eng = V2.ad_engagement || {}, P = V2.plan;
+  const {today, counts, row, newOn, val, split, from} = DAYS;
+  const paidCol = css('--paid'), orgCol = css('--organic'), blue = css('--blue'), slate = css('--slate');
+  const now = V2.followers_now || 0;
+  const monthDates = []; for (let dt = P.start; dt <= today; dt = addDays(dt, 1)) monthDates.push(dt);
+  Object.assign(CMP, costLines());
+  $('eyebrow').textContent = P.target != null ? num(P.target) + ' followers by ' + dayLabel(P.end) : P.label + ' target not set';
 
-  // Total new followers per day. First choice is Instagram's own daily number. If that is not in yet, use the change in the saved follower count.
-  const counts = {}; (V2.follower_counts || []).forEach((c) => { counts[c.date] = c.followers; });
-  const prevDay = (dt) => new Date(Date.parse(dt + 'T00:00:00Z') - 86400000).toISOString().slice(0, 10);
-  const totalFor = (x) => {
-    if (x.new_followers != null) return {v: x.new_followers, src: 'Instagram daily report'};
-    const a = counts[x.date], b = counts[prevDay(x.date)];
-    if (a != null && b != null) return {v: Math.max(0, a - b), src: 'Change in follower count' + (x.date === today ? ', today so far' : '')};
-    return null;
-  };
-  const slate = css('--slate');
-  const split = (x) => from && x.date >= from; // Meta only credits follows to ads from this date
+  // Followers tab: new followers on the page by day.
   const folChart = (n, h) => {
-    const win = daily.filter((x) => x.date <= today).slice(-n);
-    const tot = win.map(totalFor);
-    const paidVals = win.map((x, i) => !split(x) ? 0 : tot[i] ? Math.min(x.paid_follows, tot[i].v) : x.paid_follows);
-    const otherVals = win.map((x, i) => split(x) && tot[i] ? Math.max(0, tot[i].v - x.paid_follows) : 0);
-    const unsplitVals = win.map((x, i) => !split(x) && tot[i] ? tot[i].v : 0);
-    return {labels: win.map((x) => dayLabel(x.date)), h, stack: true,
-      series: [{name: 'From ads', color: paidCol, values: paidVals}, {name: 'Not credited to an ad', color: orgCol, values: otherVals}, {name: 'Source not split', color: slate, values: unsplitVals}],
-      fmt: (v) => num(v), tip: (v) => num(v), label: 'Stacked bar chart of new followers for each day',
-      totals: (i) => tot[i] ? num(tot[i].v) : num(win[i].paid_follows) + '+',
-      hover: (i) => !tot[i] ? [{color: paidCol, text: 'From ads ' + num(win[i].paid_follows)}, {text: 'Instagram has not reported this day’s total yet'}]
-        : !split(win[i]) ? [{color: slate, text: 'Total new followers ' + num(tot[i].v)}, {text: 'Meta did not report ad follows yet, so no split'}]
-        : [{text: 'Total new followers ' + num(tot[i].v)}, {color: paidCol, text: 'From ads ' + num(win[i].paid_follows)}, {color: orgCol, text: 'Not credited to an ad ' + num(Math.max(0, tot[i].v - win[i].paid_follows))}, {text: 'Total source. ' + tot[i].src}],
-      pending: win.filter((x, i) => !tot[i]).map((x) => dayLabel(x.date)), unsplit: win.some((x, i) => !split(x) && tot[i])};
+    const win = []; for (let i = n - 1; i >= 0; i--) win.push(addDays(today, -i));
+    const tot = win.map(newOn), rows = win.map(row), bar = (i) => tot[i] ? Math.max(0, tot[i].v) : 0;
+    const paidVals = win.map((dt, i) => !split(dt) ? 0 : tot[i] ? Math.min(rows[i].paid_follows, bar(i)) : rows[i].paid_follows);
+    const otherVals = win.map((dt, i) => split(dt) && tot[i] ? Math.max(0, bar(i) - rows[i].paid_follows) : 0);
+    const unsplitVals = win.map((dt, i) => !split(dt) && tot[i] ? bar(i) : 0);
+    return {labels: win.map(dayLabel), h, stack: true, fadeLast: true,
+      series: [{name: N_ADS, color: paidCol, values: paidVals}, {name: 'Not credited to an ad', color: orgCol, values: otherVals}, {name: 'Before Meta reported ad follows', color: slate, values: unsplitVals}],
+      fmt: (v) => num(v), tip: (v) => num(v), label: 'Stacked bar chart of new followers on the page for each day',
+      totals: (i) => tot[i] ? sgn(tot[i].v) : num(rows[i].paid_follows) + '+',
+      hover: (i) => !tot[i] ? [{color: paidCol, text: N_ADS + ' ' + num(rows[i].paid_follows)}, {text: 'No page count saved for this day yet'}]
+        : !split(win[i]) ? [{color: slate, text: N_NEW + ' ' + sgn(tot[i].v)}, {text: 'Meta did not report ad follows yet'}]
+        : [{text: N_NEW + ' ' + sgn(tot[i].v) + (win[i] === today ? ', so far' : '')}, {color: paidCol, text: N_ADS + ' ' + num(rows[i].paid_follows)},
+           rows[i].paid_follows > tot[i].v ? {text: 'Meta credited ' + num(rows[i].paid_follows - tot[i].v) + ' more than the page gained'} : {color: orgCol, text: 'Not credited to an ad ' + num(tot[i].v - rows[i].paid_follows)}, {text: tot[i].src}],
+      pending: win.filter((dt, i) => !tot[i]).map(dayLabel), unsplit: win.some((dt, i) => !split(dt) && tot[i])};
   };
   const fBig = folChart(folDays, 280);
   chart($('c-fol'), fBig);
   document.querySelectorAll('#fol-seg button').forEach((b) => b.classList.toggle('on', Number(b.dataset.n) === folDays));
-  const srcNote = 'Total is from Instagram. From ads is what Meta Ads credits to an ad.';
-  const pendNote = (c) => c.pending.length ? ' Instagram reports a day’s total up to 2 days late, so ' + c.pending.join(', ') + ' show ads only for now and are marked with a plus.' : '';
-  const unsplitNote = (c) => c.unsplit ? ' Grey days are before ' + (from ? dayLabel(from) : 'Meta began reporting ad follows') + '. Meta did not report follows from ads then, so those days cannot be split and should not be read as organic.' : '';
-  $('fol-note').textContent = srcNote + unsplitNote(fBig) + pendNote(fBig);
+  $('fol-title').textContent = N_NEW + ' by day, last ' + folDays + ' days';
+  $('fol-lg-old').hidden = !fBig.unsplit;
+  $('fol-note').textContent = 'The faded bar is today so far.' + (fBig.unsplit ? ' Grey days are before ' + (from ? dayLabel(from) : 'Meta reported ad follows') + ' and cannot be split.' : '') + (fBig.pending.length ? ' No page count is saved yet for ' + fBig.pending.join(', ') + ', so those days show ad follows only, with a plus.' : '');
 
-  // Overview strip
-  const newMonth = sum(month.map((x) => x.new_followers));
-  const paidSince = from ? sum(daily.filter((x) => x.date >= from).map((x) => x.paid_follows)) : 0;
-  const todayRow = month.find((x) => x.date === today) || {spend: 0, paid_follows: 0};
-  // Goal
-  const now = V2.followers_now || 0, left = Math.max(0, V2.goal - now);
-  const daysTo = Math.max(0, Math.round((Date.parse(V2.launch) - Date.parse(today)) / 86400000));
-  const need = daysTo > 0 ? left / daysTo : null;
+  // Page count against Meta's ad credit, last 7 finished days.
+  const bdays = []; for (let i = 1; i <= 7; i++) bdays.push(addDays(today, -i));
+  $('fol-bridge').replaceChildren(...bdays.map((dt) => {
+    const a = counts[addDays(dt, -1)], b = counts[dt], ads = split(dt) ? row(dt).paid_follows : null, net = a != null && b != null ? b - a : null, other = net != null && ads != null ? net - ads : null;
+    const tr = el('tr'), n = (t) => el('td', 'n', t);
+    tr.append(el('td', '', cmpWeekday(dt) + ' ' + dayLabel(dt)), n(num(a)), n(ads == null ? 'not reported' : '+' + num(ads)), n(sgn(other)), n(num(b)), n(sgn(net)));
+    return tr;
+  }));
 
-  // The budget sums on the Spend tab still come from here. The Decision center itself is gone.
-  const dec = decide(d, eng);
-  const live = d.ads_all.filter((a) => a.status === 'ACTIVE').sort((a, b) => b.spend - a.spend);
+  // Followers strip.
+  const cnt21 = []; for (let i = 20; i >= 0; i--) { const c = counts[addDays(today, -i)]; if (c != null) cnt21.push(c); }
+  const monthNew = P.opening != null ? now - P.opening : null, monthAdF = sum(monthDates.map((dt) => row(dt).paid_follows));
+  $('strip-f').replaceChildren(
+    cell(N_PAGE, num(V2.followers_now), null, V2.followers_at ? 'As of ' + fmtTime(V2.followers_at) : 'Saved at every pull', cnt21, blue, true),
+    cell(N_NEW + ', ' + P.label + ' so far', sgn(monthNew), null, P.opening != null ? 'Since the count of ' + num(P.opening) + ' on ' + dayLabel(P.opening_day) : 'No opening count saved for the month', monthDates.map((dt) => Math.max(0, val(dt) || 0)), orgCol),
+    cell(N_ADS + ', ' + P.label + ' so far', num(monthAdF), null, 'What Meta credits to an ad', monthDates.map((dt) => row(dt).paid_follows), paidCol));
+
+  // Credited to ads or not, finished days of this month.
+  const finM = monthDates.filter((dt) => dt < today && split(dt) && newOn(dt));
+  const totS = sum(finM.map((dt) => Math.max(0, val(dt)))), paidS = sum(finM.map((dt) => Math.min(row(dt).paid_follows, Math.max(0, val(dt))))), orgS = Math.max(0, totS - paidS);
+  $('split-sub').textContent = finM.length ? P.label + ' so far, ' + finM.length + ' finished ' + (finM.length === 1 ? 'day' : 'days') + '. ' + num(totS) + ' new followers on the page.' : 'Shows after the first finished day of ' + P.label + '.';
+  $('sp-paid').style.width = (totS ? paidS / totS * 100 : 0) + '%'; $('sp-org').style.width = (totS ? orgS / totS * 100 : 0) + '%';
+  $('sp-paid-t').textContent = 'Credited to ads ' + num(paidS) + (totS ? ', ' + Math.round(paidS / totS * 100) + '%' : '');
+  $('sp-org-t').textContent = 'Not credited to an ad ' + num(orgS) + (totS ? ', ' + Math.round(orgS / totS * 100) + '%' : '');
+
   drawCompare();
 
-  // Paid rankings
+  // Follows credited to each ad, this month.
   const monthAds = d.month_ads.filter((a) => a.spend > 0);
-  const paidItems = monthAds.slice().sort((a, b) => b.follows - a.follows).filter((a) => a.follows > 0).map((a) => ({name: a.name, sub: inr(a.spend) + ' spent, ' + (a.visits ? inr2(a.spend / a.visits) + ' per visit' : 'no visits'), value: a.follows, text: num(a.follows) + ' follows'}));
-  rankRows($('gain-paid'), paidItems.slice(0, 8), '', 'No follows from ads reported yet.');
+  $('gain-paid-t').textContent = 'Follows credited to each ad, ' + P.label + ' so far';
+  const paidItems = monthAds.slice().sort((a, b) => b.follows - a.follows).filter((a) => a.follows > 0).map((a) => ({name: cmpName(a), sub: inr(a.spend) + ' spent, ' + inr2(a.spend / a.follows) + ' per ad follow', value: a.follows, text: num(a.follows) + ' follows'}));
+  rankRows($('gain-paid'), paidItems.slice(0, 8), '', 'No follows credited to ads yet this month.');
 
-  // Organic rankings
+  // Latest organic posts, shown on the Content tab.
   const media = V2.media || [];
   const title = (m) => (m.caption ? m.caption.slice(0, 46) + (m.caption.length > 46 ? '…' : '') : m.type + ' on ' + dayLabel(m.posted_at.slice(0, 10)));
-  const byReach = media.filter((m) => m.reach != null).sort((a, b) => b.reach - a.reach);
-  const orgItems = byReach.map((m) => ({name: title(m), link: m.link, sub: m.type + ', ' + dayLabel(m.posted_at.slice(0, 10)) + ', ' + num(m.likes) + ' likes, ' + num(m.saved) + ' saves, ' + num(m.shares) + ' shares', value: m.reach, text: num(m.reach) + ' reach'}));
-  const latest = media.slice(0, 10).map((m) => ({name: title(m), link: m.link, sub: m.type + ', ' + dayLabel(m.posted_at.slice(0, 10)) + ', ' + num(m.likes) + ' likes, ' + num(m.saved) + ' saves, ' + num(m.shares) + ' shares, ' + (m.follows != null ? num(m.follows) + ' followers gained' : 'followers gained not reported for Reels'), value: m.reach || 0, text: num(m.reach) + ' reach'}));
+  const latest = media.slice(0, 10).map((m) => ({name: title(m), link: m.link, sub: m.type + ', ' + dayLabel(m.posted_at.slice(0, 10)) + ', ' + num(m.likes) + ' likes, ' + num(m.saved) + ' saves, ' + num(m.shares) + ' shares' + (m.follows != null ? ', ' + num(m.follows) + ' followers gained' : ''), value: m.reach || 0, text: num(m.reach) + ' reach'}));
   rankRows($('gain-org'), latest, 'org', 'Organic posts load after the next pull from Meta.');
-  drawOverview({daily, today, totalFor, from, month});
+  drawOverview();
   drawContent();
-
-  // Spend
-  chart($('c-spend'), {labels: month.map((x) => dayLabel(x.date)), series: [{name: 'Spend', color: paidCol, values: month.map((x) => x.spend)}], fmt: (v) => '₹' + num(v), tip: (v) => inr(v), label: 'Bar chart of ad spend by day this month'});
-  chart($('c-cpv'), {labels: month.map((x) => dayLabel(x.date)), line: true, ref: 1, series: [{name: 'Cost per visit', color: blue, values: month.map((x) => x.visits > 0 ? x.spend / x.visits : null)}], fmt: (v) => '₹' + v.toFixed(2), tip: (v) => inr2(v) + ' per profile visit', label: 'Line chart of cost per profile visit by day with the one rupee target'});
-  const todaySpend = (month.find((x) => x.date === today) || {}).spend || 0;
-  const plan = V2.plan, proj = dec.spent + dec.liveDaily * dec.daysLeft - ((month.find((x) => x.date === today) || {}).spend || 0);
-  $('b-plan').textContent = inr(plan.budget); $('b-spent').textContent = inr(dec.spent); $('b-daily').textContent = inr(dec.liveDaily); $('b-proj').textContent = inr(proj);
-  $('b-bar').style.width = Math.min(100, dec.spent / plan.budget * 100).toFixed(1) + '%';
-  $('b-note').textContent = proj > plan.budget ? 'At today’s budgets you go over the plan by about ' + inr(proj - plan.budget) + '. A scale-up has to be paid for by stopping another ad.' : 'At today’s budgets about ' + inr(plan.budget - proj) + ' of the plan stays unspent. That is the room for scaling the best ad.';
-  $('t-ads').replaceChildren(...monthAds.slice().sort((a, b) => b.spend - a.spend).map((a) => { const e = eng[a.id] || {}; const tr = el('tr'); const td = el('td', '', a.name); td.appendChild(el('small', '', a.adset_name)); const st = el('td'); st.appendChild(el('span', 'tag' + (a.status === 'ACTIVE' ? ' live' : ''), a.status === 'ACTIVE' ? 'live' : 'paused')); tr.append(td, st, el('td', 'n', inr(a.spend)), el('td', 'n', num(a.visits)), el('td', 'n', a.visits ? inr2(a.spend / a.visits) : '—'), el('td', 'n', num(a.follows)), el('td', 'n', e.follows_since > 0 ? inr2(e.spend_since / e.follows_since) : '—'), el('td', 'n', num(e.reactions || 0)), el('td', 'n', num(e.saves || 0))); return tr; }));
-  $('cpf-note').textContent = from ? 'Cost per follow only counts days from ' + dayLabel(from) + ', when Meta began reporting follows from ads.' : '';
   drawPeriod();
 
-  // Followers view
-  const sinceDays = from ? reported.filter((x) => x.date >= from) : [];
-  const totSince = sum(sinceDays.map((x) => x.new_followers)), paidS = sum(sinceDays.map((x) => Math.min(x.paid_follows, x.new_followers))), orgS = Math.max(0, totSince - paidS);
-  $('strip-f').replaceChildren(
-    cell('Total followers', num(V2.followers_now), null, 'Saved every day from 16 Nov', reported.slice(-21).map((x) => x.new_followers), blue),
-    cell('New this month', num(newMonth), null, 'All sources, reported by Instagram', month.map((x) => x.new_followers), orgCol),
-    cell('From ads', num(paidSince), from ? {text: 'since ' + dayLabel(from)} : null, 'Follows Meta credits to an ad', daily.slice(-14).map((x) => x.paid_follows), paidCol),
-    cell('Unfollows, 7 days', num((V2.ig_account.week || {}).unfollows), null, 'People who left in the last 7 days', [0, 0], violet)
-  );
-  $('split-sub').textContent = sinceDays.length ? 'Days from ' + dayLabel(from) + ' that Instagram has fully reported. ' + sinceDays.length + ' so far.' : 'The split shows once Instagram reports a full day after follows from ads began.';
-  const tot = paidS + orgS;
-  $('sp-paid').style.width = (tot ? paidS / tot * 100 : 0) + '%'; $('sp-org').style.width = (tot ? orgS / tot * 100 : 0) + '%';
-  $('sp-paid-t').textContent = 'Ads ' + num(paidS) + (tot ? ', ' + Math.round(paidS / tot * 100) + '%' : '');
-  $('sp-org-t').textContent = 'Not credited to an ad ' + num(orgS) + (tot ? ', ' + Math.round(orgS / tot * 100) + '%' : '');
-
-  // Content view
+  // Spend tab: budget and every ad.
+  const liveDaily = V2.live_daily_budget || 0, spent = P.spent, bud = P.budget, proj = spent + liveDaily * P.days_left - row(today).spend;
+  $('b-title').textContent = P.label + ' budget';
+  $('b-plan').textContent = bud != null ? inr(bud) : 'Not set'; $('b-spent').textContent = inr(spent); $('b-daily').textContent = inr(liveDaily); $('b-proj').textContent = inr(proj);
+  $('b-proj-l').textContent = 'At today’s budgets, by ' + dayLabel(P.end);
+  $('b-track').hidden = bud == null; $('b-bar').style.width = bud ? Math.min(100, spent / bud * 100).toFixed(1) + '%' : '0';
+  const evenNow = bud != null ? bud * P.day_no / P.days : null;
+  $('b-note').textContent = bud == null ? 'No ' + P.label + ' budget is set yet.' + (P.prev && P.prev.spent ? ' ' + P.prev.label + ' ad spend was ' + inr(P.prev.spent) + '.' : '')
+    : (spent > evenNow * 1.05 ? 'Over pace by ' + inr(spent - evenNow) + '.' : spent < evenNow * 0.95 ? 'Under pace by ' + inr(evenNow - spent) + '.' : 'On pace.') + ' An even pace would have spent ' + inr(evenNow) + ' by tonight. ' + (proj > bud ? 'At today’s budgets the month ends about ' + inr(proj - bud) + ' over the budget.' : 'At today’s budgets about ' + inr(bud - proj) + ' stays unspent.');
+  $('t-ads-t').textContent = 'Every ad, ' + P.label + ' so far';
+  $('t-ads').replaceChildren(...monthAds.slice().sort((a, b) => b.spend - a.spend).map((a) => { const e = eng[a.id] || {}, on = a.status === 'ACTIVE'; const tr = el('tr'); const td = el('td', '', cmpName(a)); td.appendChild(el('small', '', a.adset_name)); const st = el('td'); st.appendChild(el('span', 'tag' + (on ? ' live' : ''), on ? 'Live' : 'Paused')); tr.append(td, st, el('td', 'n', inr(a.spend)), el('td', 'n', num(a.follows)), el('td', 'n', a.follows > 0 ? inr2(a.spend / a.follows) : '—'), el('td', 'n', num(a.visits)), el('td', 'n', a.visits ? inr2(a.spend / a.visits) : '—'), el('td', 'n', num(e.reactions || 0)), el('td', 'n', num(e.saves || 0))); return tr; }));
 
   // Header
   const lp = V2.last_pull;
-  const when = lp ? new Date((lp.finished_at || lp.started_at).replace(' ', 'T') + '+05:30').toLocaleString('en-IN', {timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit'}) : '';
-  $('updated').textContent = (lp ? 'Data pulled from Meta on ' + when + ' IST. It refreshes on its own every 3 hours.' : 'No data has been pulled from Meta yet.');
+  $('updated').textContent = (lp ? 'Data pulled from Meta on ' + fmtTime(lp.finished_at || lp.started_at) + ' IST. It refreshes every 3 hours.' : 'No data has been pulled from Meta yet.');
   let text = '';
   if (loadError) text = 'The page could not load fresh data. ' + loadError;
   else if (V2.has_token === false) text = 'Setup is not finished. The Meta token has not been saved on the server yet.';
@@ -870,12 +758,12 @@ function draw() {
 
 // ---------- Compare live ads ----------
 // One row per ad, all on one screen: cost per follower for each day, the trend, followers gained and spend.
-const CMP = {good: 1.2, bad: 2, steady: 10}; // rupees per follower for the colour lines, and percent either way that still counts as steady
+const CMP = {good: 1.2, bad: 2, steady: 10, set: false, text: ''}; // rupees per follower for the colour lines, and percent either way that still counts as steady
 const cmpDays = 7;
 let cmpSort = {k: 'avg', dir: 1}, cmpOpenId = null, cmpFrom = null;
 const cmpLevel = (v) => v <= CMP.good ? 'g' : v >= CMP.bad ? 'b' : 'm';
 const cmpName = (a) => (V2.ad_names && V2.ad_names[a.id]) || a.name;
-const cmpAddDays = (d, n) => { const x = new Date(d + 'T00:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+const cmpAddDays = addDays;
 const cmpWeekday = (d) => ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(d + 'T00:00:00Z').getUTCDay()];
 // Every day an ad ran, oldest first, with today's part day at the end.
 function cmpHistory(id) {
@@ -889,33 +777,37 @@ function cmpBuild() {
   const d = DATA.datasets, today = V2.today, from = V2.follows_reported_from || '2000-01-01';
   const dates = []; for (let i = cmpDays - 1; i >= 0; i--) dates.push(cmpAddDays(today, -i));
   const yday = cmpAddDays(today, -1);
-  const rows = [];
+  const rows = [], idle = [];
   d.ads_all.forEach((a) => {
     const live = a.status === 'ACTIVE', h = cmpHistory(a.id);
     const cells = dates.map((dt) => { const x = h[dt]; if (!x || x.spend < 1) return {date: dt, state: 'off'}; if (dt < from) return {date: dt, state: 'na', spend: x.spend}; return {date: dt, state: x.follows > 0 ? 'ok' : 'zero', spend: x.spend, follows: x.follows, cpf: x.follows > 0 ? x.spend / x.follows : null}; });
     const ran = cells.filter((c) => c.state !== 'off');
+    if (live && !ran.length) idle.push(cmpName(a));
     if (!live || !ran.length) return;
     const counted = cells.filter((c) => c.state === 'ok' || c.state === 'zero');
     const S = sum(counted.map((c) => c.spend)), F = sum(counted.map((c) => c.follows));
-    const fin = counted.filter((c) => c.date < today);
+    // The headline cost uses finished days only, so a half-done today cannot move it.
+    const fin = counted.filter((c) => c.date < today), Sf = sum(fin.map((c) => c.spend)), Ff = sum(fin.map((c) => c.follows));
     let trend = counted.length ? {k: 'new', label: 'Too new', sub: 'Under 2 finished days'} : {k: 'new', label: 'No follow data', sub: 'Ran before Meta credited follows to ads'};
     if (fin.length >= 2) {
-      const last = fin[fin.length - 1], prev = fin.slice(0, -1), pf = sum(prev.map((c) => c.follows));
-      if (last.follows > 0 && pf > 0) {
-        const l = last.spend / last.follows, p = sum(prev.map((c) => c.spend)) / pf, ch = (l - p) / p * 100;
+      // The last 2 finished days against the finished days before them. With only 2 finished days, the last against the first.
+      const cut = fin.length >= 3 ? 2 : 1, last = fin.slice(-cut), prev = fin.slice(0, -cut), lf = sum(last.map((c) => c.follows)), pf = sum(prev.map((c) => c.follows));
+      const lastWord = cut === 2 ? 'last 2 finished days' : 'last finished day';
+      if (lf > 0 && pf > 0) {
+        const l = sum(last.map((c) => c.spend)) / lf, p = sum(prev.map((c) => c.spend)) / pf, ch = (l - p) / p * 100;
         const k = ch <= -CMP.steady ? 'good' : ch >= CMP.steady ? 'bad' : 'flat';
-        trend = {k, label: k === 'good' ? 'Getting cheaper' : k === 'bad' ? 'Getting costlier' : 'Steady', sub: (ch >= 0 ? '+' : '') + Math.round(ch) + '% on ' + dayLabel(last.date), ch};
-      } else trend = {k: 'flat', label: 'No follows', sub: 'Meta credited no follows on ' + dayLabel(last.date)};
+        trend = {k, label: k === 'good' ? 'Getting cheaper' : k === 'bad' ? 'Getting costlier' : 'Steady', sub: (ch >= 0 ? '+' : '') + Math.round(ch) + '% in the ' + lastWord, ch};
+      } else trend = {k: 'flat', label: 'No follows', sub: lf > 0 ? 'No follows credited in the days before' : 'No follows credited in the ' + lastWord};
     }
     const set = d.adsets.find((x) => x.id === a.adset_id), mates = d.ads_all.filter((x) => x.status === 'ACTIVE' && x.adset_id === a.adset_id).length;
     const all = Object.keys(h).filter((k) => h[k].spend >= 1).sort();
-    rows.push({adsetId: a.adset_id, id: a.id, name: cmpName(a), raw: a.name, live, adset: a.adset_name || (set ? set.name : ''), budget: set ? set.daily_budget : 0, mates, cells, S, F, spendAll: sum(ran.map((c) => c.spend)), avg: F > 0 ? S / F : null, trend, yspend: (h[yday] || {spend: 0}).spend, tday: h[today] || {spend: 0, follows: 0, visits: 0}, first: all[0] || null, lastDay: all[all.length - 1] || null});
+    rows.push({adsetId: a.adset_id, id: a.id, name: cmpName(a), raw: a.name, live, tag: (V2.ad_tags || {})[a.id] || '', adset: a.adset_name || (set ? set.name : ''), budget: set ? set.daily_budget : 0, mates, cells, S, F, finDays: fin.length, spendAll: sum(ran.map((c) => c.spend)), avg: Ff > 0 ? Sf / Ff : null, trend, yspend: (h[yday] || {spend: 0}).spend, tday: h[today] || {spend: 0, follows: 0, visits: 0}, first: all[0] || null, lastDay: all[all.length - 1] || null});
   });
   const TS = sum(rows.map((r) => r.spendAll)), TF = sum(rows.map((r) => r.F));
   // Share of spend for the comparison counts only days that have follower numbers, so it is like for like.
   const TC = sum(rows.map((r) => r.S));
   rows.forEach((r) => { r.spShare = TS ? 100 * r.spendAll / TS : 0; r.sShare = TC ? 100 * r.S / TC : 0; r.fShare = TF ? 100 * r.F / TF : 0; });
-  return {rows, dates, today, TS, TF};
+  return {rows, dates, today, TS, TF, idle};
 }
 function cmpSorted(rows) {
   const k = cmpSort.k, val = (r) => k === 'name' ? r.name.toLowerCase() : k === 'fol' ? r.F : k === 'spend' ? r.spendAll : k === 'today' ? r.tday.spend : k === 'trend' ? (r.trend.ch == null ? 9999 : r.trend.ch) : (r.avg == null ? 9999 : r.avg);
@@ -924,99 +816,117 @@ function cmpSorted(rows) {
 function drawCompare() {
   if (!DATA || !V2) return;
   const B = cmpBuild(), rows = cmpSorted(B.rows), none = !rows.length;
-  $('cmp-none').hidden = !none; ['cmp-tiles', 'cmp-wrap', 'cmp-key', 'cmp-charts'].forEach((id) => { $(id).hidden = none; });
+  $('cmp-none').hidden = !none; ['cmp-tiles', 'cmp-wrap', 'cmp-cards', 'cmp-key', 'cmp-charts', 'cmp-lines-n'].forEach((id) => { $(id).hidden = none; });
+  const idle = $('cmp-idle'), ni = B.idle.length;
+  idle.hidden = !ni; idle.textContent = ni ? (ni === 1 ? '1 live ad had no spend in these 7 days and is not in the table. ' : ni + ' live ads had no spend in these 7 days and are not in the table. ') + B.idle.join(', ') + '.' : '';
   if (none) return;
-  // Three answers on top.
+  // Four answers on top.
   const ok = rows.filter((r) => r.avg != null && r.F >= 20), settled = ok.filter((r) => r.trend.k !== 'new');
   const cheap = ok.slice().sort((a, b) => a.avg - b.avg)[0], big = rows.slice().sort((a, b) => b.F - a.F)[0];
-  const drain = settled.slice().sort((a, b) => (b.sShare - b.fShare) - (a.sShare - a.fShare))[0];
+  const drain = settled.slice().sort((a, b) => (b.sShare - b.fShare) - (a.sShare - a.fShare))[0], drains = drain && drain.sShare - drain.fShare > 3;
   const tile = (k, v, sub) => { const x = el('div', 'kpi'); x.append(el('span', '', k), el('b', '', v), el('em', '', sub)); return x; };
-  const liveSets = {}; rows.forEach((r) => { if (r.budget > 0) liveSets[r.adsetId] = r.budget; });
-  const tSpend = sum(rows.map((r) => r.tday.spend)), tFol = sum(rows.map((r) => r.tday.follows)), tBud = sum(Object.values(liveSets));
-  const tt = tile('Spent today so far', inr(tSpend) + (tBud ? ' of ' + inr(tBud) : ''), num(tFol) + ' followers today' + (tFol ? ', ' + inr2(tSpend / tFol) + ' each' : '')); tt.classList.add('now');
+  const tSpend = sum(rows.map((r) => r.tday.spend)), tFol = sum(rows.map((r) => r.tday.follows)), tBud = V2.live_daily_budget || 0;
+  const tt = tile('Spent today so far', inr(tSpend) + (tBud ? ' of ' + inr(tBud) : ''), num(tFol) + ' follows credited to ads today' + (tFol ? ', ' + inr2(tSpend / tFol) + ' each' : '')); tt.classList.add('now');
   $('cmp-tiles').replaceChildren(tt,
-    tile('Cheapest followers', cheap ? cheap.name : 'Not enough data yet', cheap ? inr2(cheap.avg) + ' a follower over these days' : 'No ad has 20 follows yet'),
-    tile('Biggest follower source', big && big.F ? big.name : 'Not enough data yet', big && big.F ? num(big.F) + ' followers, ' + Math.round(big.fShare) + '% of the total' : ''),
-    tile('Takes more budget than it earns', drain && drain.sShare - drain.fShare > 3 ? drain.name : 'None right now', drain && drain.sShare - drain.fShare > 3 ? Math.round(drain.sShare) + '% of spend, ' + Math.round(drain.fShare) + '% of followers' : 'Every ad brings its share of followers'));
+    tile('Cheapest ad follows', cheap ? cheap.name : 'Not enough data yet', cheap ? inr2(cheap.avg) + ' per ad follow over the finished days' : 'No ad has 20 follows yet'),
+    tile('Biggest source of ad follows', big && big.F ? big.name : 'Not enough data yet', big && big.F ? num(big.F) + ' follows, ' + Math.round(big.fShare) + '% of the total' : ''),
+    tile('Takes more budget than it earns', drains ? drain.name : 'None right now', drains ? Math.round(drain.sShare) + '% of spend, ' + Math.round(drain.fShare) + '% of follows, ' + inr2(drain.avg) + ' per ad follow' : 'Every ad brings its share of follows'));
   // The board.
   const head = el('thead'), g = el('tr'), h = el('tr');
-  g.appendChild(el('th')); const gh = el('th', 'grp', 'Cost per follower, day by day'); gh.colSpan = B.dates.length; g.appendChild(gh); for (let i = 0; i < 5; i++) g.appendChild(el('th'));
+  g.appendChild(el('th')); const gh = el('th', 'grp', N_CPAF + ', day by day'); gh.colSpan = B.dates.length; g.appendChild(gh); for (let i = 0; i < 5; i++) g.appendChild(el('th'));
   const sortTh = (text, k) => { const th = el('th'), b = el('button', '', text); b.type = 'button'; b.addEventListener('click', () => { cmpSort = cmpSort.k === k ? {k, dir: -cmpSort.dir} : {k, dir: k === 'fol' || k === 'spend' || k === 'today' ? -1 : 1}; drawCompare(); }); th.appendChild(b); if (cmpSort.k === k) th.appendChild(el('span', 'ord', cmpSort.dir > 0 ? '▲' : '▼')); th.setAttribute('aria-sort', cmpSort.k === k ? (cmpSort.dir > 0 ? 'ascending' : 'descending') : 'none'); return th; };
   h.appendChild(sortTh('Ad', 'name'));
-  B.dates.forEach((dt) => { const th = el('th', 'd' + (dt === B.today ? ' t' : ''), cmpDays > 7 ? '' : cmpWeekday(dt)); th.appendChild(el('b', '', String(Number(dt.slice(8))))); th.title = dayLabel(dt) + (dt === B.today ? ', today so far' : ''); h.appendChild(th); });
-  h.append(sortTh(cmpDays + ' days', 'avg'), sortTh('Trend', 'trend'), sortTh('Followers gained', 'fol'), sortTh('Spent today', 'today'), sortTh('Spend, ' + cmpDays + ' days', 'spend'));
+  B.dates.forEach((dt) => { const th = el('th', 'd' + (dt === B.today ? ' t' : ''), cmpWeekday(dt)); th.appendChild(el('b', '', String(Number(dt.slice(8))))); th.setAttribute('data-tip', dayLabel(dt) + (dt === B.today ? ', today so far' : '')); h.appendChild(th); });
+  h.append(sortTh(N_CPAF, 'avg'), sortTh('Trend', 'trend'), sortTh('Follows credited (Meta)', 'fol'), sortTh('Spent today', 'today'), sortTh('Ad spend, ' + cmpDays + ' days', 'spend'));
   head.append(g, h);
   const maxF = Math.max(1, ...rows.map((r) => Math.max(...r.cells.map((c) => c.follows || 0))));
+  const arrow = {good: '↓ ', bad: '↑ ', flat: '→ ', new: ''};
   const body = el('tbody');
   rows.forEach((r) => {
     const tr = el('tr', r.live ? '' : 'off'); tr.tabIndex = 0; tr.setAttribute('role', 'button'); tr.setAttribute('aria-label', 'Open details for ' + r.name);
     const open = () => cmpOpen(r.id, tr);
     tr.addEventListener('click', open); tr.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
-    const ad = el('td', 'ad'); ad.appendChild(el('b', '', r.name)); ad.appendChild(el('small', '', r.first ? 'Running since ' + dayLabel(r.first) : ''));
+    const ad = el('td', 'ad'); ad.appendChild(el('b', '', r.name)); ad.appendChild(el('small', '', (r.first ? 'Running since ' + dayLabel(r.first) : '') + (r.tag ? ' · ' + r.tag : '')));
+    if (r.mates > 1 && r.budget > 0) ad.appendChild(el('small', '', 'Shares ' + inr(r.budget) + ' a day with ' + (r.mates - 1) + (r.mates === 2 ? ' other ad' : ' other ads')));
     tr.appendChild(ad);
     r.cells.forEach((c) => {
-      const td = el('td', 'c' + (c.date === B.today ? ' t' : ''));
-      const txt = c.state === 'ok' ? (cmpDays > 7 ? c.cpf.toFixed(2) : inr2(c.cpf)) : c.state === 'na' ? 'n/a' : c.state === 'zero' ? '0' : '·';
-      const sp = el('span', 'cc ' + (c.state === 'ok' ? cmpLevel(c.cpf) : 'x'), txt);
-      sp.title = dayLabel(c.date) + '. ' + (c.state === 'ok' ? inr2(c.cpf) + ' a follower. ' + inr(c.spend) + ' spent, ' + num(c.follows) + ' followers' : c.state === 'na' ? inr(c.spend) + ' spent. Meta was not crediting follows to ads yet' : c.state === 'zero' ? inr(c.spend) + ' spent, no followers credited' : 'The ad did not run');
+      const td = el('td', 'c' + (c.date === B.today ? ' t' : '')), lv = c.state === 'ok' ? cmpLevel(c.cpf) : 'x';
+      const txt = c.state === 'ok' ? MARK[lv].trim() + inr2(c.cpf) : c.state === 'na' ? 'none' : c.state === 'zero' ? '0' : '·';
+      const sp = el('span', 'cc ' + lv, txt);
+      sp.setAttribute('data-tip', dayLabel(c.date) + (c.date === B.today ? ', so far' : '') + '. ' + (c.state === 'ok' ? inr2(c.cpf) + ' per ad follow. ' + inr(c.spend) + ' spent, ' + num(c.follows) + ' follows credited' : c.state === 'na' ? inr(c.spend) + ' spent. Meta was not crediting follows to ads yet' : c.state === 'zero' ? inr(c.spend) + ' spent, no follows credited' : 'The ad did not run'));
       td.appendChild(sp); tr.appendChild(td);
     });
-    const avg = el('td', 'avg'); avg.appendChild(el('b', r.avg == null ? '' : 'lv-' + cmpLevel(r.avg), inr2(r.avg))); tr.appendChild(avg);
-    const t = el('td', 'tr'); t.appendChild(el('span', 'trend ' + r.trend.k, ({good: '↓ ', bad: '↑ ', flat: '→ ', new: ''})[r.trend.k] + r.trend.label)); t.appendChild(el('small', '', r.trend.sub)); tr.appendChild(t);
+    const avg = el('td', 'avg'); avg.appendChild(el('b', r.avg == null ? '' : 'lv-' + cmpLevel(r.avg), (r.avg == null ? '' : MARK[cmpLevel(r.avg)]) + inr2(r.avg))); avg.appendChild(el('small', '', r.finDays ? r.finDays + (r.finDays === 1 ? ' finished day' : ' finished days') : 'no finished day yet')); tr.appendChild(avg);
+    const t = el('td', 'tr'); t.appendChild(el('span', 'trend ' + r.trend.k, arrow[r.trend.k] + r.trend.label)); t.appendChild(el('small', '', r.trend.sub)); tr.appendChild(t);
     const f = el('td', 'fo'), fl = el('div', 'fl'), bars = el('span', 'minibars'); bars.setAttribute('aria-hidden', 'true');
     r.cells.forEach((c) => { const i = el('i', c.date === B.today ? 't' : ''); i.style.height = Math.max(2, Math.round(26 * (c.follows || 0) / maxF)) + 'px'; bars.appendChild(i); });
-    fl.append(el('b', '', num(r.F)), bars); f.append(fl, el('small', '', Math.round(r.fShare) + '% of all followers')); tr.appendChild(f);
+    fl.append(el('b', '', num(r.F)), bars); f.append(fl, el('small', '', Math.round(r.fShare) + '% of all ad follows')); tr.appendChild(f);
     const td2 = el('td', 'sp now'); td2.appendChild(el('b', '', inr(r.tday.spend)));
-    if (r.budget > 0) { const pct = Math.round(100 * r.tday.spend / r.budget), bud = el('div', 'bud'), bi = el('i', pct > 105 ? 'over' : ''); bi.style.width = Math.min(100, pct) + '%'; bud.appendChild(bi); td2.append(bud, el('small', '', 'of ' + inr(r.budget) + ' budget' + (r.mates > 1 ? ', ' + r.mates + ' ads share it' : ''))); }
-    td2.appendChild(el('small', '', num(r.tday.follows) + ' followers'));
+    if (r.budget > 0) { const pct = Math.round(100 * r.tday.spend / r.budget), bud = el('div', 'bud'), bi = el('i', pct > 105 ? 'over' : ''); bi.style.width = Math.min(100, pct) + '%'; bud.appendChild(bi); td2.append(bud, el('small', '', 'of ' + inr(r.budget) + (r.mates > 1 ? ' shared budget' : ' budget'))); }
+    td2.appendChild(el('small', '', num(r.tday.follows) + ' follows credited'));
     tr.appendChild(td2);
     const s = el('td', 'sp'); s.append(el('b', '', inr(r.spendAll)), el('small', '', Math.round(r.spShare) + '% of all spend'), el('small', '', 'Yesterday ' + inr(r.yspend)));
     tr.appendChild(s);
     body.appendChild(tr);
   });
   $('cmp-table').replaceChildren(head, body);
+  // The same ads as two-line cards, for a phone.
+  $('cmp-cards').replaceChildren(...rows.map((r) => {
+    const c = el('button', 'cmp-card'); c.type = 'button'; c.setAttribute('aria-label', 'Open details for ' + r.name); c.addEventListener('click', () => cmpOpen(r.id, c));
+    const l1 = el('div', 'l1'); l1.append(el('b', '', r.name), el('span', 'trend ' + r.trend.k, arrow[r.trend.k] + r.trend.label));
+    const l2 = el('div', 'l2'), fig = (k, v, cls) => { const x = el('div'); x.append(el('span', '', k), el('b', cls || '', v)); return x; };
+    l2.append(fig(N_CPAF, (r.avg == null ? '' : MARK[cmpLevel(r.avg)]) + inr2(r.avg), r.avg == null ? '' : 'lv-' + cmpLevel(r.avg)), fig('Follows, 7 days', num(r.F)), fig('Spent today', inr(r.tday.spend)));
+    c.append(l1, l2); return c;
+  }));
   const key = (bg, text, dashed) => { const sp = el('span'), i = el('i'); if (dashed) { i.style.outline = '1.5px dashed #8A8FA0'; i.style.outlineOffset = '-1.5px'; } else i.style.background = bg; sp.append(i, document.createTextNode(text)); return sp; };
-  const hint = el('span', '', 'Click a row to open that ad'); hint.style.marginLeft = 'auto';
-  $('cmp-key').replaceChildren(key('var(--good-bg)', '₹' + CMP.good.toFixed(2) + ' or less'), key('var(--warn-bg)', 'In between'), key('var(--bad-bg)', '₹' + CMP.bad.toFixed(2) + ' or more'), key('var(--soft)', 'Did not run, or Meta gave no follows'), key('', 'Today so far', true), hint);
-  $('cmp-key').appendChild(el('span', '', 'The bar under Spent today is today’s spend so far against the ad set’s daily budget. Trend compares yesterday with the finished days before it.'));
-  // Share of spend against share of followers.
+  const hint = el('span', 'hint', 'Click a row to open that ad'); hint.style.marginLeft = 'auto';
+  $('cmp-key').replaceChildren(key('var(--good-bg)', '✓ ' + inr2(CMP.good) + ' or less'), key('var(--warn-bg)', 'In between'), key('var(--bad-bg)', '✕ ' + inr2(CMP.bad) + ' or more'), key('var(--soft)', 'Did not run, or no follows credited'), key('', 'Today so far', true), hint);
+  $('cmp-lines-n').textContent = CMP.text + ' ' + N_CPAF + ' in the table uses finished days only. Trend compares the last 2 finished days with the finished days before them.';
+  // Share of spend against share of follows.
   $('cmp-share').replaceChildren(...rows.map((r) => {
     const x = el('div', 'sh'), n = el('div', 'shn', r.name);
     const k = r.trend.k === 'new' ? ['flat', 'Too new to say'] : r.fShare > r.sShare * 1.15 ? ['good', 'Earns more than it costs'] : r.sShare > r.fShare * 1.15 ? ['warn', 'Costs more than it earns'] : ['flat', 'Even'];
     n.appendChild(el('span', 'shp ' + k[0], k[1]));
     const bar = (label, cls, v, amt) => { const b = el('div', 'shb'), w = el('div'), i = el('i', cls); i.style.width = Math.max(0.5, v) * 0.62 + '%'; w.append(i, el('em', '', amt + ' · ' + Math.round(v) + '%')); b.append(el('span', '', label), w); return b; };
     if (r.budget > 0) { const bd = el('span', 'shd', 'Budget ' + inr(r.budget) + ' a day' + (r.mates > 1 ? ', shared by ' + r.mates + ' ads' : '')); n.appendChild(bd); }
-    x.append(n, bar('Spend', 's', r.sShare, inr(r.S)), bar('Followers', 'f', r.fShare, num(r.F)));
+    x.append(n, bar('Spend', 's', r.sShare, inr(r.S)), bar('Follows', 'f', r.fShare, num(r.F)));
     return x;
   }));
-  $('cmp-share-note').textContent = 'Each bar is the ad’s share across the live ads, for the same days as the table.' + (B.dates[0] < (V2.follows_reported_from || '') ? ' Only days from ' + dayLabel(V2.follows_reported_from) + ' count here, since Meta gave no follower numbers per ad before that.' : '');
+  $('cmp-share-note').textContent = 'Each bar is the ad’s share across the live ads, for the same 7 days as the table, today so far included.';
   cmpLines(rows, B);
   if (cmpOpenId) cmpFill(cmpOpenId);
 }
 // One line per ad, labelled at its end, so no legend is needed.
 function cmpLines(rows, B) {
-  const host = $('cmp-lines'); host.replaceChildren();
+  const host = $('cmp-lines'), lg = $('cmp-lines-lg'); host.replaceChildren(); lg.replaceChildren();
   const from = V2.follows_reported_from || '2000-01-01', dates = B.dates.filter((d) => d >= from);
   const series = rows.filter((r) => r.live).map((r) => ({r, pts: r.cells.filter((c) => c.state === 'ok' && c.date >= from)})).filter((s) => s.pts.length);
   if (dates.length < 2 || !series.length) { host.appendChild(el('p', 'empty', 'Not enough days to draw yet.')); return; }
-  const W = Math.max(520, Math.round(host.clientWidth) || 640), H = 300, m = {t: 14, r: 190, b: 30, l: 50};
+  // On a narrow screen the ad names move under the chart, so the lines get the full width.
+  const cw = Math.round(host.clientWidth) || 640, narrow = cw < 560;
+  const W = Math.max(narrow ? 300 : 520, cw), H = 300, m = {t: 14, r: narrow ? 14 : 190, b: 30, l: 50};
   const top = niceMax(Math.max(CMP.good * 1.2, ...series.map((s) => Math.max(...s.pts.map((p) => p.cpf)))));
   const x = (d) => m.l + dates.indexOf(d) * (W - m.l - m.r) / (dates.length - 1), y = (v) => H - m.b - (v / top) * (H - m.t - m.b);
-  const svg = svgEl('svg', {viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': 'Line chart of cost per follower by day for each live ad'});
+  const svg = svgEl('svg', {viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': 'Line chart of cost per ad follow by day for each live ad'});
   for (let g = 0; g <= 4; g++) { const v = top * g / 4; svg.appendChild(svgEl('line', {class: 'gl', x1: m.l, x2: W - m.r, y1: y(v), y2: y(v)})); svg.appendChild(svgEl('text', {x: m.l - 8, y: y(v) + 4, 'text-anchor': 'end'}, '₹' + v.toFixed(2))); }
-  const every = Math.max(1, Math.ceil(dates.length / 8));
-  dates.forEach((d, i) => { if (i % every === 0 || i === dates.length - 1) svg.appendChild(svgEl('text', {x: x(d), y: H - 8, 'text-anchor': 'middle'}, dayLabel(d))); });
-  svg.appendChild(svgEl('line', {x1: m.l, x2: W - m.r, y1: y(CMP.good), y2: y(CMP.good), stroke: css('--warn'), 'stroke-dasharray': '4 4'}));
-  const cols = [css('--blue'), css('--organic'), css('--paid'), css('--violet'), '#BE185D', '#475569', css('--good'), css('--warn')];
+  const every = Math.max(1, Math.ceil(dates.length / (narrow ? 4 : 8)));
+  dates.forEach((d, i) => { if (i % every === 0 || i === dates.length - 1) svg.appendChild(svgEl('text', {x: x(d), y: H - 8, 'text-anchor': i === dates.length - 1 && narrow ? 'end' : 'middle'}, dayLabel(d))); });
+  svg.appendChild(svgEl('line', {x1: m.l, x2: W - m.r, y1: y(CMP.good), y2: y(CMP.good), stroke: css('--ink'), 'stroke-width': 1.5, 'stroke-dasharray': '5 4'}));
+  svg.appendChild(svgEl('text', {class: 'r', x: m.l + 6, y: y(CMP.good) - 6}, 'Green line ' + inr2(CMP.good)));
+  // Green, amber and red are kept for good and bad. The ad lines use other colours.
+  const cols = [css('--blue'), css('--paid'), css('--violet'), '#0E7490', '#BE185D', '#475569', '#7C2D12', '#1E3A8A'];
   const ends = [];
   series.forEach((s, k) => {
-    const col = s.r.live ? cols[k % cols.length] : '#8A8FA0';
+    const col = cols[k % cols.length];
     if (s.pts.length > 1) svg.appendChild(svgEl('polyline', {fill: 'none', stroke: col, 'stroke-width': 2.2, 'stroke-linejoin': 'round', points: s.pts.map((p) => x(p.date).toFixed(1) + ',' + y(p.cpf).toFixed(1)).join(' ')}));
-    s.pts.forEach((p) => { const c = svgEl('circle', {cx: x(p.date), cy: y(p.cpf), r: 3.4, fill: p.date === B.today ? css('--panel') : col, stroke: col, 'stroke-width': 2}); c.appendChild(svgEl('title', {}, s.r.name + '. ' + dayLabel(p.date) + '. ' + inr2(p.cpf) + ' a follower, ' + num(p.follows) + ' followers')); svg.appendChild(c); });
+    s.pts.forEach((p) => { const c = svgEl('circle', {cx: x(p.date), cy: y(p.cpf), r: narrow ? 5 : 3.8, fill: p.date === B.today ? css('--panel') : col, stroke: col, 'stroke-width': 2, 'data-tip': s.r.name + '. ' + dayLabel(p.date) + (p.date === B.today ? ', so far' : '') + '. ' + inr2(p.cpf) + ' per ad follow, ' + num(p.follows) + ' follows credited'}); svg.appendChild(c); });
     const lastP = s.pts[s.pts.length - 1]; ends.push({y: y(lastP.cpf), x: x(lastP.date), name: s.r.name, col});
+    if (narrow) { const sp = el('span'), i = el('i'); i.style.background = col; sp.append(i, document.createTextNode(s.r.name)); lg.appendChild(sp); }
   });
-  ends.sort((a, b) => a.y - b.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 15) ends[i].y = ends[i - 1].y + 15;
-  ends.forEach((e) => { const t = svgEl('text', {class: 'lb', x: W - m.r + 12, y: e.y + 4, fill: e.col}, e.name.length > 26 ? e.name.slice(0, 25) + '…' : e.name); t.style.fill = e.col; svg.appendChild(t); });
+  if (!narrow) {
+    ends.sort((a, b) => a.y - b.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 15) ends[i].y = ends[i - 1].y + 15;
+    ends.forEach((e) => { const t = svgEl('text', {class: 'lb', x: W - m.r + 12, y: e.y + 4, fill: e.col}, e.name.length > 26 ? e.name.slice(0, 25) + '…' : e.name); t.style.fill = e.col; svg.appendChild(t); });
+  }
   host.appendChild(svg);
 }
 // The detail panel for one ad.
@@ -1027,30 +937,30 @@ function cmpFill(id) {
   const days = allDays.filter((k) => k >= since).map((k) => h[k]);
   const counted = days.filter((x) => x.date >= from), S = sum(counted.map((x) => x.spend)), F = sum(counted.map((x) => x.follows));
   const SA = sum(days.map((x) => x.spend)), V = sum(days.map((x) => x.visits)), live = a.status === 'ACTIVE';
-  const nameEl = $('cd-name'); nameEl.replaceChildren(document.createTextNode(cmpName(a)), el('span', 'tag' + (live ? ' live' : ''), live ? 'Live' : 'Stopped'));
+  const nameEl = $('cd-name'); nameEl.replaceChildren(document.createTextNode(cmpName(a)), el('span', 'tag' + (live ? ' live' : ''), live ? 'Live' : 'Paused'));
   $('cd-meta').textContent = (allDays.length ? 'Running since ' + dayLabel(allDays[0]) : 'No spend yet') + ' · Numbers below are the last ' + cmpDays + ' days' + ' · Ad set ' + (a.adset_name || '—') + ' · Name in Ads Manager ' + a.name;
   const tile = (k, v, sub, cls) => { const x = el('div'); x.append(el('span', '', k), el('b', cls || '', v), el('small', '', sub)); return x; };
   const t = h[V2.today] || {spend: 0, follows: 0, visits: 0}, now = $('cd-now'), fig = (v, label) => { const x = el('div'); x.append(el('b', '', v), document.createTextNode(label)); return x; };
   now.hidden = !live;
-  now.replaceChildren(el('span', '', 'Today so far, ' + dayLabel(V2.today)), fig(inr(t.spend), 'spent' + (set && set.daily_budget > 0 ? ' of ' + inr(set.daily_budget) + ' budget' : '')), fig(num(t.follows), 'followers'), fig(t.follows > 0 ? inr2(t.spend / t.follows) : '—', 'a follower'), fig(num(t.visits), 'profile visits'));
+  now.replaceChildren(el('span', '', 'Today so far, ' + dayLabel(V2.today)), fig(inr(t.spend), 'spent' + (set && set.daily_budget > 0 ? ' of ' + inr(set.daily_budget) + ' budget' : '')), fig(num(t.follows), 'follows credited'), fig(t.follows > 0 ? inr2(t.spend / t.follows) : '—', 'per ad follow'), fig(num(t.visits), 'profile visits'));
   $('cd-tiles').replaceChildren(
-    tile('Cost per follower', F ? inr2(S / F) : '—', F ? 'last ' + cmpDays + ' days' : 'no follows credited yet', F ? 'lv-' + cmpLevel(S / F) : ''),
-    tile('Followers gained', num(F), 'last ' + cmpDays + ' days, credited by Meta'),
-    tile('Spent', inr(SA), 'last ' + cmpDays + ' days' + (set && live ? ' · budget ' + inr(set.daily_budget) + ' a day' : '')),
+    tile(N_CPAF, F ? MARK[cmpLevel(S / F)] + inr2(S / F) : '—', F ? 'last ' + cmpDays + ' days, today so far included' : 'no follows credited yet', F ? 'lv-' + cmpLevel(S / F) : ''),
+    tile('Follows credited (Meta)', num(F), 'last ' + cmpDays + ' days'),
+    tile('Ad spend', inr(SA), 'last ' + cmpDays + ' days' + (set && live ? ' · budget ' + inr(set.daily_budget) + ' a day' : '')),
     tile('Profile visits', num(V), V ? inr2(SA / V) + ' a visit' : 'none yet'));
   const cd = days, host = $('cd-chart'); host.replaceChildren();
   if (!cd.length) host.appendChild(el('p', 'empty', 'No days with spend yet.'));
   else {
-    const W = Math.max(520, Math.round(host.clientWidth) || 760), H = 230, m = {t: 26, r: 16, b: 30, l: 50}, n = cd.length, bw = (W - m.l - m.r) / n;
+    const W = Math.max(minW(), Math.round(host.clientWidth) || 760), H = 230, m = {t: 26, r: 16, b: 30, l: 50}, n = cd.length, bw = (W - m.l - m.r) / n;
     const cp = cd.map((x) => x.date >= from && x.follows > 0 ? x.spend / x.follows : null), top = niceMax(Math.max(CMP.good, ...cp.filter((v) => v != null)));
     const fmax = Math.max(1, ...cd.map((x) => x.date >= from ? x.follows : 0)), x = (i) => m.l + bw * i + bw / 2, y = (v) => H - m.b - (v / top) * (H - m.t - m.b);
-    const svg = svgEl('svg', {viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': 'Cost per follower as a line and followers gained as bars, for each day this ad ran'});
+    const svg = svgEl('svg', {viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': 'Cost per ad follow as a line and follows credited as bars, for each day this ad ran'});
     for (let g = 0; g <= 2; g++) { const v = top * g / 2; svg.appendChild(svgEl('line', {class: 'gl', x1: m.l, x2: W - m.r, y1: y(v), y2: y(v)})); svg.appendChild(svgEl('text', {x: m.l - 8, y: y(v) + 4, 'text-anchor': 'end'}, '₹' + v.toFixed(2))); }
-    const dense = n > 8, good = css('--good');
+    const dense = n > 8 || W < 520, good = css('--violet');
     cd.forEach((r, i) => {
       const f = r.date >= from ? r.follows : 0, bh = (H - m.t - m.b) * f / fmax, w = Math.min(96, bw * 0.72);
-      const rect = svgEl('rect', {x: x(i) - w / 2, y: H - m.b - bh, width: w, height: Math.max(0, bh), rx: 4, fill: r.today ? '#C9D6F8' : css('--blue-soft')}); rect.appendChild(svgEl('title', {}, dayLabel(r.date) + '. ' + num(f) + ' followers, ' + inr(r.spend) + ' spent')); svg.appendChild(rect);
-      if (f > 0) { const t = svgEl('text', {x: x(i), y: H - m.b - 6, 'text-anchor': 'middle'}, dense ? num(f) : num(f) + ' followers'); t.style.fill = css('--blue'); svg.appendChild(t); }
+      const rect = svgEl('rect', {x: x(i) - w / 2, y: H - m.b - bh, width: w, height: Math.max(0, bh), rx: 4, fill: r.today ? '#C9D6F8' : css('--blue-soft')}); rect.setAttribute('data-tip', dayLabel(r.date) + (r.today ? ', so far' : '') + '. ' + num(f) + ' follows credited, ' + inr(r.spend) + ' spent'); svg.appendChild(rect);
+      if (f > 0) { const t = svgEl('text', {x: x(i), y: H - m.b - 6, 'text-anchor': 'middle'}, dense ? num(f) : num(f) + ' follows'); t.style.fill = css('--blue'); svg.appendChild(t); }
       if (!dense || i % 2 === 0 || i === n - 1) svg.appendChild(svgEl('text', {x: x(i), y: H - 8, 'text-anchor': 'middle'}, dayLabel(r.date)));
     });
     const pts = cp.map((v, i) => v == null ? null : [x(i), y(v), v, cd[i]]).filter(Boolean);
@@ -1060,11 +970,11 @@ function cmpFill(id) {
   }
   $('cd-days').replaceChildren(...days.slice().reverse().map((r) => {
     const tr = el('tr', r.today ? 't' : ''), n = (v) => el('td', 'n', v), cf = el('td', 'n');
-    if (r.date < from) cf.appendChild(el('span', 'cc x', 'n/a')); else if (r.follows > 0) cf.appendChild(el('span', 'cc ' + cmpLevel(r.spend / r.follows), inr2(r.spend / r.follows))); else cf.textContent = '—';
-    tr.append(el('td', '', cmpWeekday(r.date) + ' ' + dayLabel(r.date) + (r.today ? ' · so far' : '')), n(inr(r.spend)), n(r.date < from ? 'n/a' : num(r.follows)), cf, n(num(r.visits)), n(r.visits > 0 ? inr2(r.spend / r.visits) : '—'), n(r.shown == null ? '—' : num(r.shown)));
+    if (r.date < from) cf.appendChild(el('span', 'cc x', 'not reported')); else if (r.follows > 0) cf.appendChild(el('span', 'cc ' + cmpLevel(r.spend / r.follows), MARK[cmpLevel(r.spend / r.follows)] + inr2(r.spend / r.follows))); else cf.textContent = '—';
+    tr.append(el('td', '', cmpWeekday(r.date) + ' ' + dayLabel(r.date) + (r.today ? ' · so far' : '')), n(inr(r.spend)), n(r.date < from ? 'not reported' : num(r.follows)), cf, n(num(r.visits)), n(r.visits > 0 ? inr2(r.spend / r.visits) : '—'), n(r.shown == null ? '—' : num(r.shown)));
     return tr;
   }));
-  $('cd-note').textContent = 'Newest day first. Last ' + cmpDays + ' days only.' + (days.some((x) => x.date < from) ? ' Meta began crediting follows to ads on ' + dayLabel(from) + ', so earlier days show n/a.' : '');
+  $('cd-note').textContent = 'Newest day first. Last ' + cmpDays + ' days only.' + (days.some((x) => x.date < from) ? ' Meta began crediting follows to ads on ' + dayLabel(from) + '.' : '');
 }
 function cmpOpen(id, fromEl) { cmpOpenId = id; cmpFrom = fromEl || null; $('cmp-back').hidden = false; document.body.style.overflow = 'hidden'; cmpFill(id); $('cmp-drawer').scrollTop = 0; $('cd-close').focus(); }
 function cmpClose() { if (!cmpOpenId) return; cmpOpenId = null; $('cmp-back').hidden = true; document.body.style.overflow = ''; if (cmpFrom && document.body.contains(cmpFrom)) cmpFrom.focus(); cmpFrom = null; }
@@ -1078,14 +988,14 @@ function trend(host, o) {
   host.replaceChildren();
   const n = o.labels.length;
   if (!n) { host.appendChild(el('p', 'empty', 'No data yet.')); return; }
-  const W = Math.max(440, Math.round(host.clientWidth) || 620), H = o.h || 250, m = {t: 18, r: 14, b: 26, l: 54};
+  const W = Math.max(minW(), Math.round(host.clientWidth) || 620), H = o.h || 250, m = {t: 18, r: 14, b: 26, l: 54};
   const all = (o.bars || []).concat(...(o.lines || []).map((l) => l.values)).filter((v) => v != null);
   const nice = (v) => { if (!(v > 0)) return 1; const p = Math.pow(10, Math.floor(Math.log10(v))), k = v / p; return [1, 1.2, 1.6, 2, 2.4, 3, 4, 5, 6, 8, 10].find((t) => k <= t) * p; };
   const top = o.top || nice(Math.max(0, ...all, o.ref || 0) * 1.08), bw = (W - m.l - m.r) / n;
   const x = (i) => m.l + bw * i + bw / 2, y = (v) => H - m.b - (v / top) * (H - m.t - m.b);
   const svg = svgEl('svg', {viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': o.label});
   for (let g = 0; g <= 4; g++) { const v = top * g / 4; svg.appendChild(svgEl('line', {class: 'gl', x1: m.l, x2: W - m.r, y1: y(v), y2: y(v)})); svg.appendChild(svgEl('text', {x: m.l - 8, y: y(v) + 4, 'text-anchor': 'end'}, o.fmt(v))); }
-  const every = Math.max(1, Math.ceil(n / 8));
+  const every = Math.max(1, Math.ceil(n / (W < 420 ? 5 : 8)));
   o.labels.forEach((lab, i) => { if (i % every === 0) svg.appendChild(svgEl('text', {x: x(i), y: H - 8, 'text-anchor': 'middle'}, lab)); });
   if (o.bars) {
     const col = o.color || css('--blue'), w = Math.min(34, bw * 0.66), max = Math.max(...o.bars.map((v) => v || 0));
@@ -1103,7 +1013,7 @@ function trend(host, o) {
     const attrs = {fill: 'none', stroke: l.color, 'stroke-width': 2, 'stroke-linejoin': 'round', points: pts.map((p) => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ')};
     if (l.dash) attrs['stroke-dasharray'] = '6 5';
     svg.appendChild(svgEl('polyline', attrs));
-    if (!l.dash) { const e = pts[pts.length - 1]; svg.appendChild(svgEl('circle', {cx: e[0], cy: e[1], r: 4.5, fill: l.color, stroke: css('--panel'), 'stroke-width': 2})); svg.appendChild(svgEl('text', {class: 'v', x: e[0] - 8, y: e[1] - 10, 'text-anchor': 'end'}, o.fmt(e[2]))); }
+    if (!l.dash && !l.quiet) { const e = pts[pts.length - 1]; svg.appendChild(svgEl('circle', {cx: e[0], cy: e[1], r: 4.5, fill: l.color, stroke: css('--panel'), 'stroke-width': 2})); svg.appendChild(svgEl('text', {class: 'v', x: e[0] - 8, y: e[1] - 10, 'text-anchor': 'end'}, o.fmt(e[2]))); }
   });
   if (o.ref != null) { svg.appendChild(svgEl('line', {x1: m.l, x2: W - m.r, y1: y(o.ref), y2: y(o.ref), stroke: css('--ink'), 'stroke-width': 1.5, 'stroke-dasharray': '5 4'})); if (o.refLabel) svg.appendChild(svgEl('text', o.refRight ? {class: 'r', x: W - m.r - 4, y: y(o.ref) - 6, 'text-anchor': 'end'} : {class: 'r', x: m.l + 6, y: y(o.ref) - 6}, o.refLabel)); }
   host.appendChild(svg);
@@ -1116,67 +1026,87 @@ function trend(host, o) {
       const sx = svg.getBoundingClientRect().width / W;
       tip.style.left = Math.max(4, Math.min(host.clientWidth - tip.offsetWidth - 4, x(i) * sx - tip.offsetWidth / 2)) + 'px'; tip.style.top = '4px';
     });
-    hit.addEventListener('pointerleave', () => { tip.hidden = true; });
+    hit.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') tip.hidden = true; });
     svg.appendChild(hit);
   });
 }
 const kpiTile = (label, value, sub, cls) => { const x = el('div', 'kpi' + (cls ? ' ' + cls : '')); x.append(el('span', '', label), el('b', '', value)); if (sub) { const e = el('em'); if (typeof sub === 'string') e.textContent = sub; else e.append(...sub); x.appendChild(e); } return x; };
 
-// ---------- Overview: are we on track for the goal? ----------
-function drawOverview(c) {
-  const daily = c.daily, today = c.today, goal = V2.goal, now = V2.followers_now || 0, left = Math.max(0, goal - now);
-  const daysTo = Math.max(0, Math.round((Date.parse(V2.launch) - Date.parse(today)) / 86400000)), need = daysTo > 0 ? left / daysTo : null;
-  const launchLabel = dayLabel(V2.launch);
-  const row = (dt) => daily.find((x) => x.date === dt) || {date: dt, spend: 0, visits: 0, paid_follows: 0, new_followers: null};
-  const newOn = (dt) => { const t = c.totalFor(row(dt)); return t ? t.v : null; };
+// ---------- Overview: are we on track for this month's target? ----------
+function drawOverview() {
+  const {today, counts, row, val, split} = DAYS, P = V2.plan, pv = P.prev || {}, T = P.target, O = P.opening, now = V2.followers_now || 0;
+  const yday = addDays(today, -1), L = Math.max(1, P.days_left), D = P.days, dno = P.day_no, monthEnd = dayLabel(P.end);
+  const left = T != null ? Math.max(0, T - now) : null, reached = T != null && now >= T, need = left != null && !reached ? left / L : null;
   // Pace is the last 3 finished days, so a half-done today cannot pull it down.
-  const fin = [1, 2, 3].map((i) => newOn(cmpAddDays(today, -i))).filter((v) => v != null), pace = fin.length ? sum(fin) / fin.length : null;
-  const on = pace != null && need != null ? pace >= need : null;
-  const spent = sum(c.month.map((x) => x.spend)), plan = V2.plan.budget, bLeft = Math.max(0, plan - spent);
-  const bDays = Math.max(1, Math.round((Date.parse(V2.plan.end) - Date.parse(today)) / 86400000) + 1);
-  const t = row(today), tNew = newOn(today);
-  $('ov-title').textContent = 'Are we on track for ' + num(goal) + ' by ' + launchLabel + '?';
-  const fTile = kpiTile('Followers now', num(now), num(left) + ' to go · ' + daysTo + (daysTo === 1 ? ' day left' : ' days left')); const tr = el('div', 'track'), ti = el('i'); ti.style.width = Math.min(100, now / goal * 100).toFixed(1) + '%'; tr.appendChild(ti); fTile.appendChild(tr);
+  const fin = [1, 2, 3].map((i) => val(addDays(today, -i))).filter((v) => v != null), pace = fin.length ? sum(fin) / fin.length : null;
+  // Last night's saved count is the fixed point. The straight line and the landing number are both measured from it.
+  const base = counts[yday] != null ? counts[yday] : now;
+  const should = T != null && O != null ? O + (T - O) * (dno - 1) / D : null, gap = should != null ? base - should : null;
+  const lands = pace != null ? Math.round(base + pace * L) : null, short = lands != null && T != null ? T - lands : null;
+  const on = T == null ? null : reached ? true : short == null ? null : short <= 0;
+  $('ov-title').textContent = T != null ? 'Are we on track for ' + num(T) + ' by ' + monthEnd + '?' : P.label + ' has no follower target yet';
+  const vl = $('ov-verdict'), vs = $('ov-verdict-sub');
+  vl.className = 'verdict-line' + (on == null ? '' : on ? ' good' : ' warn');
+  vl.textContent = T == null ? 'No target to measure against. A count saved on the 1st sets it.' : reached ? 'Target reached. ' + num(now) + ' followers on the page.' : on == null ? 'Too early to judge the pace. No finished day has a count yet.' : on ? 'On track. At this pace the month ends near ' + num(lands) + '.' : 'Behind. At this pace the month ends ' + num(short) + ' short.';
+  vs.textContent = need != null ? 'Need ' + num(Math.ceil(need)) + ' new followers a day for the ' + L + (L === 1 ? ' day' : ' days') + ' left, today included.' + (pace != null ? ' Getting ' + num(pace) + ' a day over the last ' + fin.length + ' finished ' + (fin.length === 1 ? 'day' : 'days') + '.' : '') : '';
+  vs.hidden = !vs.textContent;
+  const fTile = kpiTile(N_PAGE, num(V2.followers_now), (V2.followers_at ? 'As of ' + fmtTime(V2.followers_at) : '') + (left != null && !reached ? (V2.followers_at ? ' · ' : '') + num(left) + ' to go' : ''), 'now');
+  if (T != null && O != null && T > O) { const tr = el('div', 'track'), ti = el('i'); ti.style.width = Math.max(0, Math.min(100, (now - O) / (T - O) * 100)).toFixed(1) + '%'; tr.appendChild(ti); fTile.appendChild(tr); }
   $('ov-tiles').replaceChildren(fTile,
-    kpiTile('Pace', left === 0 ? 'Goal reached' : on == null ? 'Not enough days yet' : on ? 'On track' : 'Behind', need != null && pace != null ? 'Need ' + num(need) + ' a day. Getting ' + num(pace) + ' a day over the last ' + fin.length + ' finished days.' : '', on == null ? '' : on || left === 0 ? 'good' : 'warn'),
-    kpiTile('November budget', inr(bLeft) + ' left', inr(spent) + ' spent of ' + inr(plan) + ' · ' + inr(bLeft / bDays) + ' a day for ' + bDays + (bDays === 1 ? ' day' : ' days')),
-    kpiTile('Today so far', inr(t.spend) + ' spent', (tNew != null ? '+' + num(tNew) + ' followers today · ' : '') + num(t.paid_follows) + ' credited to ads', 'now'));
-  // Road to the goal. Saved follower counts where they exist, and before that the count is worked backwards from Instagram's daily new followers.
-  const counts = {}; (V2.follower_counts || []).forEach((x) => { counts[x.date] = x.followers; });
-  const start = cmpAddDays(today, -13), firstSaved = Object.keys(counts).sort()[0];
-  if (firstSaved) { let cnt = counts[firstSaved], dt = firstSaved; while (dt > start) { const v = row(dt).new_followers; if (v == null) break; cnt -= v; dt = cmpAddDays(dt, -1); counts[dt] = cnt; } }
-  const span = []; for (let dt = start; dt <= V2.launch; dt = cmpAddDays(dt, 1)) span.push(dt);
-  const actual = span.map((dt) => dt <= today && counts[dt] != null ? counts[dt] : null);
-  const path = span.map((dt) => dt >= today && daysTo > 0 ? now + (goal - now) * Math.round((Date.parse(dt) - Date.parse(today)) / 86400000) / daysTo : null);
-  const k = (v) => v >= 1000 ? (v / 1000).toFixed(0) + 'k' : num(v);
-  $('ov-road-t').textContent = 'Road to ' + num(goal);
-  trend($('ov-road'), {labels: span.map(dayLabel), lines: [{values: path, color: css('--muted'), dash: true}, {values: actual, color: css('--blue')}], top: Math.ceil(goal * 1.05 / 4000) * 4000, ref: goal, refLabel: 'Goal ' + num(goal), fmt: (v) => v === actual.filter((x) => x != null).slice(-1)[0] ? num(v) : k(v), label: 'Line chart of the follower count by day with the path needed to reach the goal',
-    hover: (i) => actual[i] != null ? [num(actual[i]) + ' followers' + (span[i] < firstSaved ? ', worked back from daily new followers' : '')] : path[i] != null ? ['Path needed ' + num(path[i])] : null});
-  const eta = pace > 0 && left > 0 ? cmpAddDays(today, Math.ceil(left / pace)) : null;
-  $('ov-road-n').textContent = left === 0 ? 'The goal is reached.' : eta ? 'At the current pace the account reaches ' + num(goal) + ' around ' + dayLabel(eta) + '.' + (firstSaved > start ? ' The follower count is saved daily from ' + dayLabel(firstSaved) + '. Earlier points are worked back from Instagram’s daily new followers.' : '') : '';
-  // 14 day trends
-  const d14 = []; for (let i = 13; i >= 0; i--) d14.push(cmpAddDays(today, -i));
-  const nf = d14.map(newOn), sp = d14.map((dt) => row(dt).spend), lab = d14.map(dayLabel), cpf = d14.map((dt, i) => nf[i] > 0 ? sp[i] / nf[i] : null);
-  trend($('ov-new'), {labels: lab, bars: nf, ref: need, refLabel: need != null ? 'Needed ' + num(need) + ' a day' : '', fadeLast: true, fmt: num, label: 'Bar chart of new followers for each of the last 14 days with the number needed each day', hover: (i) => [nf[i] != null ? '+' + num(nf[i]) + ' followers' : 'Not reported yet', d14[i] >= (c.from || '9999') ? num(row(d14[i]).paid_follows) + ' credited to ads' : 'Ad credit not reported then']});
-  $('ov-new-n').textContent = 'The faded bar is today so far.' + (nf.some((v) => v == null) ? ' A missing bar means Instagram has not reported that day yet.' : '');
-  trend($('ov-spend'), {labels: lab, bars: sp, color: css('--paid'), fadeLast: true, fmt: inr, label: 'Bar chart of ad spend for each of the last 14 days', hover: (i) => [inr(sp[i]) + ' spent', num(row(d14[i]).visits) + ' profile visits from ads']});
-  trend($('ov-cpf'), {labels: lab, lines: [{values: cpf, color: css('--blue')}], fmt: inr2, label: 'Line chart of ad spend per new follower for each of the last 14 days', hover: (i) => cpf[i] != null ? [inr2(cpf[i]) + ' a new follower', inr(sp[i]) + ' spent, ' + num(nf[i]) + ' new followers'] : ['No follower number for this day']});
-  // Budget
-  const nov = []; for (let dt = V2.plan.start; dt <= V2.plan.end; dt = cmpAddDays(dt, 1)) nov.push(dt);
-  let run = 0; const cum = nov.map((dt) => { if (dt > today) return null; run += row(dt).spend; return run; }), even = nov.map((_, i) => plan * (i + 1) / nov.length);
-  $('ov-bud-l').textContent = 'Even pace to ' + inr(plan);
-  const rk = (v) => v >= 1000 ? '₹' + (v / 1000).toFixed(0) + 'k' : inr(v);
-  trend($('ov-bud'), {labels: nov.map(dayLabel), lines: [{values: even, color: css('--muted'), dash: true}, {values: cum, color: css('--paid')}], top: Math.ceil(plan * 1.05 / 4000) * 4000, fmt: (v) => v === run ? inr(v) : rk(v), label: 'Line chart of budget spent so far this month against an even pace', hover: (i) => [cum[i] != null ? inr(cum[i]) + ' spent so far' : 'Not reached yet', 'Even pace ' + inr(even[i])]});
-  // Last 7 days
-  const lvl = (v) => v == null || need == null ? 'x' : v >= need ? 'g' : v >= need * 0.8 ? 'm' : 'b';
+    kpiTile('Should be at, by last night', should != null ? num(should) : '—', gap == null ? 'Needs a count from the start of the month' : dno === 1 ? 'The month starts today from ' + num(O) : (gap >= 0 ? num(gap) + ' ahead of' : num(-gap) + ' behind') + ' the straight line. Last night was ' + num(base) + '.', gap == null || dno === 1 || reached ? '' : gap >= 0 ? 'good' : 'warn'),
+    kpiTile('Needed a day from today', need != null ? num(Math.ceil(need)) : '—', pace != null ? 'Getting ' + num(pace) + ' a day' : 'Pace not known yet', need == null || pace == null ? '' : pace >= need ? 'good' : 'warn'),
+    kpiTile('Month lands at', lands != null ? num(lands) : '—', short == null ? 'At the pace of the last 3 finished days' : short > 0 ? num(short) + ' short of ' + num(T) : num(-short) + ' above ' + num(T), on == null ? '' : on ? 'good' : 'warn'));
+  const pl = $('ov-prev');
+  pl.textContent = (pv.closing != null ? pv.label + ' closed at ' + num(pv.closing) + ' followers' + (pv.gained != null ? ', ' + sgn(pv.gained) + ' in the month' : '') + '. ' + pv.label + ' ad spend was ' + inr(pv.spent) + '.' : '')
+    + (O != null && !P.opening_exact ? ' No count was saved on the last night of ' + pv.label + ', so ' + P.label + ' opens from the count of ' + dayLabel(P.opening_day) + '.' : '')
+    + (!P.target_is_set && T != null ? ' The target is the opening count plus 1,00,000.' : '');
+  pl.hidden = !pl.textContent.trim();
+
+  // Road to the target. This month from the 1st to the last day, the straight line, and last month for the same day numbers.
+  const span = []; for (let dt = P.start; dt <= P.end; dt = addDays(dt, 1)) span.push(dt);
+  const actual = span.map((dt) => dt < today ? (counts[dt] != null ? counts[dt] : null) : dt === today ? (V2.followers_now != null ? now : null) : null);
+  const line = span.map((_, i) => T != null && O != null ? O + (T - O) * (i + 1) / D : null);
+  const prevC = span.map((_, i) => { if (!pv.start) return null; const pd = pv.start.slice(0, 8) + String(i + 1).padStart(2, '0'); return pd <= pv.end && counts[pd] != null ? counts[pd] : null; });
+  const hasPrev = prevC.some((v) => v != null), lastA = actual.filter((v) => v != null).slice(-1)[0];
+  $('ov-road-pl').hidden = !hasPrev; $('ov-road-pt').textContent = (pv.label || 'Last month') + ', same day of the month';
+  $('ov-road-t').textContent = T != null ? 'Road to ' + num(T) : N_PAGE + ', ' + P.label;
+  trend($('ov-road'), {labels: span.map(dayLabel), lines: [{values: prevC, color: css('--slate'), quiet: true}, {values: line, color: css('--muted'), dash: true}, {values: actual, color: css('--blue')}], ref: T, refLabel: T != null ? 'Target ' + num(T) : '', fmt: (v) => v === lastA ? num(v) : lakh(v), label: 'Line chart of followers on the page for each day of the month, with the straight line to the target',
+    hover: (i) => { const o = []; if (actual[i] != null) o.push(num(actual[i]) + ' followers on the page' + (span[i] === today ? ', so far' : '')); if (line[i] != null) o.push('Straight line ' + num(line[i])); if (prevC[i] != null) o.push(pv.label + ' ' + num(prevC[i])); return o.length ? o : null; }});
+  const eta = pace > 0 && left > 0 ? addDays(today, Math.ceil(left / pace)) : null;
+  $('ov-road-n').textContent = reached ? 'The target is reached.' : eta ? 'At the current pace the page reaches ' + num(T) + ' around ' + dayLabel(eta) + (eta.slice(0, 4) !== today.slice(0, 4) ? ' ' + eta.slice(0, 4) : '') + '.' : '';
+
+  // New followers on the page, last 14 days.
+  const d14 = []; for (let i = 13; i >= 0; i--) d14.push(addDays(today, -i));
+  const nfv = d14.map(val), lab = d14.map(dayLabel);
+  trend($('ov-new'), {labels: lab, bars: nfv.map((v) => v == null ? null : Math.max(0, v)), ref: need, refLabel: need != null ? 'Needed ' + num(Math.ceil(need)) + ' a day' : '', refRight: true, fadeLast: true, fmt: num, label: 'Bar chart of new followers on the page for each of the last 14 days, with the number needed each day', hover: (i) => [nfv[i] != null ? sgn(nfv[i]) + ' on the page' + (d14[i] === today ? ', so far' : '') : 'No count saved', split(d14[i]) ? num(row(d14[i]).paid_follows) + ' credited to ads by Meta' : 'Ad credit not reported then']});
+  $('ov-new-n').textContent = 'The faded bar is today so far.' + (nfv.some((v) => v == null) ? ' A missing bar means no count was saved for that day.' : '');
+
+  // Spend per new page follower, last 14 finished days. Shown on the Spend tab.
+  const f14 = []; for (let i = 14; i >= 1; i--) f14.push(addDays(today, -i));
+  const fv = f14.map(val), fsp = f14.map((dt) => row(dt).spend), spn = f14.map((dt, i) => fv[i] > 0 ? fsp[i] / fv[i] : null);
+  const okI = f14.map((_, i) => i).filter((i) => fv[i] > 0), avgSpn = okI.length ? sum(okI.map((i) => fsp[i])) / sum(okI.map((i) => fv[i])) : null;
+  trend($('ov-cpf'), {labels: f14.map(dayLabel), lines: [{values: spn, color: css('--blue')}], ref: avgSpn, refLabel: avgSpn != null ? 'Average ' + inr2(avgSpn) : '', fmt: inr2, label: 'Line chart of ad spend per new follower on the page for each of the last 14 finished days', hover: (i) => spn[i] != null ? [inr2(spn[i]) + ' per new page follower', inr(fsp[i]) + ' spent, ' + sgn(fv[i]) + ' on the page'] : ['No count, or no gain, on this day']});
+
+  // Budget. With a budget, spend so far against an even pace. Without one, spend so far on its own.
+  const bud = P.budget; let run = 0;
+  const cum = span.map((dt) => { if (dt > today) return null; run += row(dt).spend; return run; }), even = bud != null ? span.map((_, i) => bud * (i + 1) / D) : null;
+  $('ov-bud-t').textContent = bud != null ? P.label + ' budget used' : P.label + ' ad spend so far';
+  $('ov-bud-lw').hidden = bud == null; $('ov-bud-l').textContent = bud != null ? 'Even pace to ' + inr(bud) : '';
+  const rk = (v) => v >= 1000 ? '₹' + lakh(v) : inr(v);
+  trend($('ov-bud'), {labels: span.map(dayLabel), lines: (even ? [{values: even, color: css('--muted'), dash: true}] : []).concat([{values: cum, color: css('--paid')}]), fmt: (v) => v === run ? inr(v) : rk(v), label: 'Line chart of ad spend so far this month', hover: (i) => cum[i] == null ? (even ? ['Even pace ' + inr(even[i])] : null) : [inr(cum[i]) + ' spent so far'].concat(even ? ['Even pace ' + inr(even[i])] : [])});
+  const evenNow = bud != null ? bud * dno / D : null;
+  $('ov-bud-n').textContent = bud == null ? 'No ' + P.label + ' budget is set, so there is no pace line.' + (pv.spent ? ' ' + pv.label + ' ad spend was ' + inr(pv.spent) + '.' : '') : run > evenNow * 1.05 ? 'Over pace by ' + inr(run - evenNow) + '.' : run < evenNow * 0.95 ? 'Under pace by ' + inr(evenNow - run) + '.' : 'On pace.';
+
+  // Day by day, last 7 days.
+  const lvl = (v, dt) => v == null || need == null || dt === today ? 'x' : v >= need ? 'g' : v >= need * 0.8 ? 'm' : 'b';
   $('ov-days').replaceChildren(...d14.slice(-7).reverse().map((dt) => {
-    const r = row(dt), v = newOn(dt), trw = el('tr', dt === today ? 't' : ''), n = (text) => el('td', 'n', text), f = el('td', 'n');
-    f.appendChild(el('span', 'cc ' + lvl(v), v != null ? '+' + num(v) : 'n/a'));
-    trw.append(el('td', '', cmpWeekday(dt) + ' ' + dayLabel(dt) + (dt === today ? ' · so far' : '')), f, n(c.from && dt >= c.from ? num(r.paid_follows) : 'n/a'), n(inr(r.spend)), n(v > 0 ? inr2(r.spend / v) : '—'), n(num(r.visits)));
+    const r = row(dt), v = val(dt), trw = el('tr', dt === today ? 't' : ''), n = (text) => el('td', 'n', text), f = el('td', 'n');
+    f.appendChild(el('span', 'cc ' + lvl(v, dt), v != null ? MARK[lvl(v, dt)] + sgn(v) : 'no count'));
+    trw.append(el('td', '', cmpWeekday(dt) + ' ' + dayLabel(dt) + (dt === today ? ' · so far' : '')), f, n(split(dt) ? num(r.paid_follows) : 'not reported'), n(inr(r.spend)), n(v > 0 ? inr2(r.spend / v) : '—'));
     return trw;
   }));
   const key = (cls, text) => { const sp2 = el('span'), i = el('i'); i.className = 'cc ' + cls; i.style.padding = '0'; i.style.minWidth = '14px'; sp2.append(i, document.createTextNode(text)); return sp2; };
-  $('ov-key').replaceChildren(key('g', need != null ? 'At or above the ' + num(need) + ' a day needed' : 'At or above the pace needed'), key('m', 'Up to 20% short'), key('b', 'More than 20% short'));
+  $('ov-key').replaceChildren(...(need != null ? [key('g', '✓ At or above the ' + num(Math.ceil(need)) + ' a day needed'), key('m', 'Up to 20% short'), key('b', '✕ More than 20% short'), key('x', 'Today so far, not judged yet')] : []));
 }
 
 // ---------- Content: growth of organic posts ----------
@@ -1184,8 +1114,9 @@ let POSTS = [], ctDays = 7, ctSort = {k: 'date', dir: -1}, pdOpenId = null, pdFr
 const ctEng = (p) => (p.likes || 0) + (p.comments || 0) + (p.shares || 0) + (p.saved || 0);
 const ctName = (p) => { const w = (p.caption || '').replace(/\s+/g, ' ').trim().split(' ').filter((t) => t && t[0] !== '#' && t[0] !== '@'); return w.length ? w.slice(0, 6).join(' ').replace(/[,.!?:;]+$/, '') : p.type + ' of ' + dayLabel(p.date); };
 const ctMedian = (a) => { const s = a.slice().sort((x, y) => x - y), n = s.length; return n ? (n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2) : 0; };
+const ctGrowing = (p) => p.date > addDays(V2.today, -3);
 const ctLevel = (v, med) => med === 0 && v === 0 ? 'x' : v > med && v >= med * 1.25 ? 'g' : v < med && v <= med * 0.75 ? 'b' : 'm';
-const CT_COLS = [['name', 'Post', false, false], ['views', 'Views', true, true], ['reach', 'Reach', true, true], ['likes', 'Likes', true, true], ['shares', 'Shares', true, true], ['saved', 'Saves', true, true], ['comments', 'Comments', true, false], ['rate', 'Engagement rate', true, false], ['watch', 'Avg watch', true, false]];
+const CT_COLS = [['name', 'Post', false, false], ['views', 'Views', true, true], ['reach', 'Reach', true, true], ['likes', 'Likes', true, true], ['shares', 'Shares', true, true], ['saved', 'Saves', true, true], ['comments', 'Comments', true, false], ['rate', 'Engagement ÷ reach', true, false], ['watch', 'Avg watch', true, false]];
 function ctWindow() {
   const today = V2.today, since = cmpAddDays(today, -(ctDays - 1)), prev = cmpAddDays(today, -(2 * ctDays - 1));
   const all = POSTS.map((p) => Object.assign({}, p, {name: ctName(p), eng: ctEng(p), rate: p.reach ? ctEng(p) / p.reach * 100 : null, watch: p.avg_watch_ms != null ? p.avg_watch_ms / 1000 : null}));
@@ -1200,21 +1131,26 @@ function drawContent() {
   const w = ctWindow(), cur = w.cur, prv = w.prv, tot = (L, k) => sum(L.map((p) => p[k] || 0));
   document.querySelectorAll('#ct-seg button').forEach((b) => b.classList.toggle('on', Number(b.dataset.n) === ctDays));
   $('ct-title').textContent = 'Content growth, last ' + ctDays + ' days';
-  const chg = (a, b) => { if (!b) return 'Nothing in the ' + ctDays + ' days before'; const pc = (a - b) / b * 100, sp = el('span', pc >= 0 ? 'up' : 'dn', (pc >= 0 ? '▲ ' : '▼ ') + Math.abs(Math.round(pc)) + '%'); return [sp, document.createTextNode(' vs the ' + ctDays + ' days before (' + num(b) + ')')]; };
-  const tile = (label, k, cls) => kpiTile(label, num(tot(cur, k)), chg(tot(cur, k), tot(prv, k)), cls);
-  $('ct-tiles').replaceChildren(kpiTile('Posts published', String(cur.length), chg(cur.length, prv.length), 'now'), tile('Views', 'views'), tile('Reach', 'reach'), tile('Likes, comments, shares, saves', 'eng'), tile('Shares', 'shares'));
-  $('ct-note').textContent = 'Organic posts published ' + dayLabel(w.since) + ' to ' + dayLabel(w.today) + ', compared with posts published in the ' + ctDays + ' days before that. Each number is the post’s total so far, so the newest posts have had less time to grow. Ads are not counted here.';
+  const chg = (a, b, f) => { if (!b) return 'Nothing in the ' + ctDays + ' days before'; const pc = (a - b) / b * 100, sp = el('span', pc >= 0 ? 'up' : 'dn', (pc >= 0 ? '▲ ' : '▼ ') + Math.abs(Math.round(pc)) + '%'); return [sp, document.createTextNode(' vs the ' + ctDays + ' days before (' + (f || num)(b) + ')')]; };
+  // Each tile is the usual post, which is the middle post of the days shown. One big reel cannot bend it the way it bends a total.
+  const mid = (L, k) => ctMedian(L.filter((p) => p[k] != null).map((p) => p[k])), pct = (v) => v.toFixed(1) + '%';
+  const tile = (label, k, f) => kpiTile(label, (f || num)(mid(cur, k)), chg(mid(cur, k), mid(prv, k), f));
+  $('ct-tiles').replaceChildren(kpiTile('Posts published', String(cur.length), chg(cur.length, prv.length), 'now'), tile('Views, usual post', 'views'), tile('Reach, usual post', 'reach'), tile('Engagement ÷ reach, usual post', 'rate', pct), tile('Shares, usual post', 'shares'));
+  const growN = cur.filter(ctGrowing).length;
+  $('ct-note').textContent = 'The usual post is the middle post of the ' + cur.length + ' published ' + dayLabel(w.since) + ' to ' + dayLabel(w.today) + '.' + (growN ? ' ' + growN + (growN === 1 ? ' post is' : ' posts are') + ' under 3 days old and still growing.' : '') + ' Ads are not counted here.';
   $('ct-none').hidden = cur.length > 0; $('ct-body').hidden = !cur.length;
   if (!cur.length) return;
   const lab = cur.map((p) => dayLabel(p.date)), title = (i) => cur[i].name + ' · ' + dayLabel(cur[i].date);
-  trend($('ct-views'), {labels: lab, bars: cur.map((p) => p.views || 0), ref: w.med.views, refLabel: 'Typical ' + num(w.med.views), refRight: true, labelAll: true, fmt: num, tipTitle: title, label: 'Bar chart of views for each post in the order posted', hover: (i) => [num(cur[i].views) + ' views', num(cur[i].reach) + ' reached']});
-  trend($('ct-rate'), {labels: lab, lines: [{values: cur.map((p) => p.rate), color: css('--blue')}], fmt: (v) => v.toFixed(1) + '%', tipTitle: title, label: 'Line chart of engagement rate for each post in the order posted', hover: (i) => cur[i].rate != null ? [cur[i].rate.toFixed(1) + '% engagement rate', num(cur[i].eng) + ' likes, comments, shares and saves on ' + num(cur[i].reach) + ' reached'] : ['No reach reported']});
+  trend($('ct-views'), {labels: lab, bars: cur.map((p) => p.views || 0), ref: w.med.views, refLabel: 'Usual post ' + num(w.med.views), refRight: true, labelAll: true, fmt: num, tipTitle: title, label: 'Bar chart of views for each post in the order posted', hover: (i) => [num(cur[i].views) + ' views', num(cur[i].reach) + ' reached']});
+  const big = cur.filter((p) => w.med.views > 0 && (p.views || 0) >= w.med.views * 3);
+  $('ct-views-n').textContent = big.length ? big.map((p) => p.name + ' (' + dayLabel(p.date) + ', ' + num(p.views) + ' views)').join(' and ') + (big.length === 1 ? ' is' : ' are') + ' far above the usual post.' : '';
+  trend($('ct-rate'), {labels: lab, lines: [{values: cur.map((p) => p.rate), color: css('--blue')}], ref: w.med.rate || null, refLabel: w.med.rate ? 'Usual post ' + w.med.rate.toFixed(1) + '%' : '', refRight: true, fmt: (v) => v.toFixed(1) + '%', tipTitle: title, label: 'Line chart of engagement divided by reach for each post in the order posted', hover: (i) => cur[i].rate != null ? [cur[i].rate.toFixed(1) + '% engagement ÷ reach', num(cur[i].eng) + ' likes, comments, shares and saves on ' + num(cur[i].reach) + ' reached'] : ['No reach reported']});
   const reels = cur.filter((p) => p.watch != null);
-  trend($('ct-watch'), {labels: reels.map((p) => dayLabel(p.date)), bars: reels.map((p) => p.watch), labelAll: true, fmt: (v) => Math.round(v) + ' s', tipTitle: (i) => reels[i].name + ' · ' + dayLabel(reels[i].date), label: 'Bar chart of average watch time for each reel in the order posted', hover: (i) => [reels[i].watch.toFixed(1) + ' seconds average watch', num(reels[i].views) + ' views']});
+  trend($('ct-watch'), {labels: reels.map((p) => dayLabel(p.date)), bars: reels.map((p) => p.watch), ref: w.med.watch || null, refLabel: w.med.watch ? 'Usual reel ' + Math.round(w.med.watch) + ' s' : '', refRight: true, labelAll: true, fmt: (v) => Math.round(v) + ' s', tipTitle: (i) => reels[i].name + ' · ' + dayLabel(reels[i].date), label: 'Bar chart of average watch time for each reel in the order posted', hover: (i) => [reels[i].watch.toFixed(1) + ' seconds average watch', num(reels[i].views) + ' views']});
   const weeks = []; for (let i = 7; i >= 0; i--) { const a = cmpAddDays(w.today, -(7 * i + 6)), b = cmpAddDays(w.today, -7 * i), L = w.all.filter((p) => p.date >= a && p.date <= b); weeks.push({a, b, n: L.length, views: tot(L, 'views')}); }
   const kk = (v) => v >= 1000 ? (v / 1000).toFixed(1) + 'k' : num(v);
   trend($('ct-weeks'), {labels: weeks.map((x) => dayLabel(x.a)), bars: weeks.map((x) => x.views), labelAll: true, fmt: kk, tipTitle: (i) => dayLabel(weeks[i].a) + ' to ' + dayLabel(weeks[i].b), label: 'Bar chart of views by the week the posts were published, last 8 weeks', hover: (i) => [num(weeks[i].views) + ' views', weeks[i].n + (weeks[i].n === 1 ? ' post' : ' posts')]});
-  $('ct-weeks-n').textContent = 'Each bar is a week, labelled by its first day. This chart always shows 8 weeks, whatever the switch says. Posts each week: ' + weeks.map((x) => x.n).join(' · ') + '.';
+  $('ct-weeks-n').textContent = 'Each bar is a week, labelled by its first day. Posts each week: ' + weeks.map((x) => x.n).join(' · ') + '.';
   // Board
   $('ct-board-t').textContent = 'Every post in these ' + ctDays + ' days';
   $('ct-head').replaceChildren(...CT_COLS.map(([k, label, right]) => { const th = el('th', right ? 'n' : ''), b = el('button', '', label); b.type = 'button'; const sk = k === 'name' ? 'date' : k; b.addEventListener('click', () => { ctSort = ctSort.k === sk ? {k: sk, dir: -ctSort.dir} : {k: sk, dir: -1}; drawContent(); }); th.appendChild(b); if (ctSort.k === sk) th.appendChild(el('span', 'ord', ctSort.dir > 0 ? '↑' : '↓')); return th; }));
@@ -1224,16 +1160,16 @@ function drawContent() {
     const open = () => pdOpen(p.id, tr); tr.addEventListener('click', open); tr.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
     CT_COLS.forEach(([k, , right, coloured]) => {
       const td = el('td', right ? 'n' : '');
-      if (k === 'name') { td.append(el('b', '', p.name), el('small', '', p.type + ' · ' + cmpWeekday(p.date) + ' ' + dayLabel(p.date))); }
-      else if (coloured) td.appendChild(el('span', 'cc ' + ctLevel(p[k] || 0, w.med[k]), num(p[k] || 0)));
+      if (k === 'name') { const nb = el('b', '', p.name); if (ctGrowing(p)) { nb.style.display = 'inline'; td.append(nb, el('span', 'growing', 'still growing')); } else td.appendChild(nb); td.appendChild(el('small', '', p.type + ' · ' + cmpWeekday(p.date) + ' ' + dayLabel(p.date))); }
+      else if (coloured) { const lv = ctLevel(p[k] || 0, w.med[k]); td.appendChild(el('span', 'cc ' + lv, (lv === 'g' ? '▲ ' : lv === 'b' ? '▼ ' : '') + num(p[k] || 0))); }
       else td.textContent = k === 'rate' ? (p.rate != null ? p.rate.toFixed(1) + '%' : '—') : k === 'watch' ? (p.watch != null ? Math.round(p.watch) + ' s' : '—') : num(p[k] || 0);
       tr.appendChild(td);
     });
     return tr;
   }));
   const key = (cls, text) => { const sp = el('span'), i = el('i'); i.className = 'cc ' + cls; i.style.padding = '0'; i.style.minWidth = '14px'; sp.append(i, document.createTextNode(text)); return sp; };
-  const hint = el('span', '', 'Click a row to open that post'); hint.style.marginLeft = 'auto';
-  $('ct-key').replaceChildren(key('g', '25% or more above the typical post in these days'), key('m', 'Around typical'), key('b', '25% or more below'), hint);
+  const hint = el('span', 'hint', 'Click a row to open that post'); hint.style.marginLeft = 'auto';
+  $('ct-key').replaceChildren(key('g', '▲ 25% or more above the usual post in these days'), key('m', 'Around the usual post'), key('b', '▼ 25% or more below'), hint);
   if (pdOpenId) pdFill(pdOpenId);
 }
 // Post detail panel
@@ -1245,10 +1181,10 @@ function pdFill(id) {
   const tile = (k, v, sub) => { const x = el('div'); x.append(el('span', '', k), el('b', '', v), el('small', '', sub)); return x; };
   $('pd-tiles').replaceChildren(tile('Views', num(p.views), num(p.reach) + ' people reached'), tile('Engagement', num(p.eng), p.rate != null ? p.rate.toFixed(1) + '% of people reached' : 'no reach reported'), tile('Shares and saves', num((p.shares || 0) + (p.saved || 0)), num(p.shares || 0) + ' shares, ' + num(p.saved || 0) + ' saves'), tile('Average watch', p.watch != null ? Math.round(p.watch) + ' s' : '—', p.watch != null ? 'per view' : 'only reported for reels'));
   const inWin = w.cur.some((x) => x.id === id);
-  $('pd-cmp-t').textContent = 'Against the typical post, last ' + ctDays + ' days';
-  const rowsDef = [['Views', p.views, w.med.views, num], ['Reach', p.reach, w.med.reach, num], ['Likes', p.likes, w.med.likes, num], ['Comments', p.comments, w.med.comments, num], ['Shares', p.shares, w.med.shares, num], ['Saves', p.saved, w.med.saved, num], ['Engagement rate', p.rate, w.med.rate, (v) => v.toFixed(1) + '%'], ['Average watch', p.watch, w.med.watch, (v) => Math.round(v) + ' s']];
+  $('pd-cmp-t').textContent = 'Against the usual post, last ' + ctDays + ' days';
+  const rowsDef = [['Views', p.views, w.med.views, num], ['Reach', p.reach, w.med.reach, num], ['Likes', p.likes, w.med.likes, num], ['Comments', p.comments, w.med.comments, num], ['Shares', p.shares, w.med.shares, num], ['Saves', p.saved, w.med.saved, num], ['Engagement ÷ reach', p.rate, w.med.rate, (v) => v.toFixed(1) + '%'], ['Average watch', p.watch, w.med.watch, (v) => Math.round(v) + ' s']];
   $('pd-cmp').replaceChildren(...rowsDef.map(([label, v, med, f]) => { const tr = el('tr'), d = el('td', 'n'); if (v == null || !med) d.textContent = '—'; else { const pc = (v - med) / med * 100; if (Math.round(pc) === 0) d.textContent = 'Same'; else d.appendChild(el('span', pc >= 0 ? 'up' : 'dn', (pc >= 0 ? '▲ ' : '▼ ') + Math.abs(Math.round(pc)) + '%')); } tr.append(el('td', '', label), el('td', 'n', v == null ? '—' : f(v || 0)), el('td', 'n', f(med || 0)), d); return tr; }));
-  $('pd-cmp-n').textContent = 'Typical is the middle post of the ' + w.cur.length + ' published in the last ' + ctDays + ' days.' + (inWin ? '' : ' This post is older than that window.');
+  $('pd-cmp-n').textContent = 'The usual post is the middle post of the ' + w.cur.length + ' published in the last ' + ctDays + ' days.' + (inWin ? '' : ' This post is older than that window.');
   $('pd-cap').textContent = p.caption || 'No caption.';
 }
 function pdOpen(id, fromEl) { pdOpenId = id; pdFrom = fromEl || null; $('pd-back').hidden = false; document.body.style.overflow = 'hidden'; pdFill(id); $('pd-drawer').scrollTop = 0; $('pd-close').focus(); }
@@ -1259,22 +1195,33 @@ document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && pdOpenId
 document.querySelectorAll('#ct-seg button').forEach((b) => b.addEventListener('click', () => { ctDays = Number(b.dataset.n); drawContent(); }));
 $('ct-csv').addEventListener('click', () => {
   const w = ctWindow(), esc = (v) => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
-  const cols = [['Post', (p) => p.caption || p.name], ['Type', (p) => p.type], ['Posted', (p) => p.date], ['Views', (p) => p.views], ['Reach', (p) => p.reach], ['Likes', (p) => p.likes], ['Comments', (p) => p.comments], ['Shares', (p) => p.shares], ['Saves', (p) => p.saved], ['Engagement rate %', (p) => p.rate != null ? p.rate.toFixed(2) : ''], ['Avg watch seconds', (p) => p.watch != null ? p.watch.toFixed(1) : ''], ['Link', (p) => p.link]];
+  const cols = [['Post', (p) => p.caption || p.name], ['Type', (p) => p.type], ['Posted', (p) => p.date], ['Views', (p) => p.views], ['Reach', (p) => p.reach], ['Likes', (p) => p.likes], ['Comments', (p) => p.comments], ['Shares', (p) => p.shares], ['Saves', (p) => p.saved], ['Engagement / reach %', (p) => p.rate != null ? p.rate.toFixed(2) : ''], ['Avg watch seconds', (p) => p.watch != null ? p.watch.toFixed(1) : ''], ['Link', (p) => p.link]];
   const lines = [cols.map((c) => esc(c[0])).join(',')].concat(w.cur.map((p) => cols.map((c) => esc(c[1](p))).join(',')));
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['﻿' + lines.join('\n')], {type: 'text/csv'})); a.download = 'mysootra-organic-posts-last-' + ctDays + '-days.csv'; document.body.appendChild(a); a.click(); a.remove();
 });
 
 function drawPeriod() {
-  if (!V2) return;
-  const today = V2.today, monthStart = today.slice(0, 8) + '01', from = V2.follows_reported_from;
-  const all = V2.daily.filter((x) => x.date <= today);
-  const rows = period === 'today' ? all.filter((x) => x.date === today) : period === 'week' ? all.slice(-7) : all.filter((x) => x.date >= monthStart);
+  if (!V2 || !DAYS) return;
+  const {today, row, split} = DAYS, P = V2.plan;
+  // The switch sets the days for the tiles and for both charts under them. Today alone would be one bar, so the charts then show the last 7 days.
+  const dates = []; if (period === 'month') for (let dt = P.start; dt <= today; dt = addDays(dt, 1)) dates.push(dt); else for (let i = 6; i >= 0; i--) dates.push(addDays(today, -i));
+  const rows = (period === 'today' ? [today] : dates).map(row);
   const s = sum(rows.map((x) => x.spend)), v = sum(rows.map((x) => x.visits)), f = sum(rows.map((x) => x.paid_follows));
-  const fr = from ? rows.filter((x) => x.date >= from) : [];
-  const fs = sum(fr.map((x) => x.spend)), ff = sum(fr.map((x) => x.paid_follows));
+  const fr = rows.filter((x) => split(x.date)), fs = sum(fr.map((x) => x.spend)), ff = sum(fr.map((x) => x.paid_follows));
+  $('sp-title').textContent = 'Spend and what it bought, ' + (period === 'today' ? 'today so far' : period === 'week' ? 'last 7 days' : P.label + ' so far');
   $('k-spend').textContent = inr(s); $('k-visits').textContent = num(v); $('k-cpv').textContent = v ? inr2(s / v) : '—';
   $('k-follows').textContent = num(f); $('k-cpf').textContent = ff ? inr2(fs / ff) : '—';
+  $('cpf-note').textContent = N_CPAF + ' is ad spend divided by the follows Meta credits to ads, for the same days.' + (period !== 'today' ? ' Today so far is included.' : '');
   document.querySelectorAll('.seg button[data-p]').forEach((b) => b.classList.toggle('on', b.dataset.p === period));
+  const cl = period === 'month' ? P.label + ' so far' : 'last 7 days', lab = dates.map(dayLabel), cr = dates.map(row);
+  const fin = cr.filter((x) => x.date < today), avgSpend = fin.length ? sum(fin.map((x) => x.spend)) / fin.length : null;
+  $('c-spend-t').textContent = 'Ad spend by day, ' + cl;
+  chart($('c-spend'), {labels: lab, fadeLast: true, ref: avgSpend, refLabel: avgSpend ? 'Average ' + inr(avgSpend) + ' a day' : '', series: [{name: 'Ad spend', color: css('--paid'), values: cr.map((x) => x.spend)}], fmt: (x) => '₹' + num(x), tip: (x) => inr(x), label: 'Bar chart of ad spend by day'});
+  $('c-spend-n').textContent = 'The faded bar is today so far. The dashed line is the average of the finished days.';
+  const cpf = cr.map((x) => split(x.date) && x.paid_follows > 0 ? x.spend / x.paid_follows : null), fS = sum(fin.filter((x) => split(x.date)).map((x) => x.spend)), fF = sum(fin.filter((x) => split(x.date)).map((x) => x.paid_follows)), avgCpf = fF ? fS / fF : null;
+  $('c-cpf-t').textContent = N_CPAF + ' by day, ' + cl;
+  chart($('c-cpf'), {labels: lab, line: true, hollowLast: true, ref: avgCpf, refLabel: avgCpf ? 'Average ' + inr2(avgCpf) : '', series: [{name: N_CPAF, color: css('--blue'), values: cpf}], fmt: (x) => '₹' + x.toFixed(2), tip: (x) => inr2(x) + ' per ad follow', label: 'Line chart of cost per ad follow by day', hover: (i) => cpf[i] != null ? [{color: css('--blue'), text: inr2(cpf[i]) + ' per ad follow'}, {text: inr(cr[i].spend) + ' spent, ' + num(cr[i].paid_follows) + ' follows credited' + (cr[i].date === today ? ', so far' : '')}] : [{text: 'No follows credited that day'}]});
+  $('c-cpf-n').textContent = 'The hollow dot is today so far. The dashed line is the average of the finished days. Lower is better.';
 }
 document.querySelectorAll('.seg button[data-p]').forEach((b) => b.addEventListener('click', () => { period = b.dataset.p; drawPeriod(); }));
 document.querySelectorAll('#fol-seg button').forEach((b) => b.addEventListener('click', () => { folDays = Number(b.dataset.n); draw(); }));
@@ -1491,7 +1438,7 @@ const TITLES = {overview: 'Overview', spend: 'Spend', followers: 'Followers', co
 function route() {
   const v = TITLES[location.hash.slice(1)] ? location.hash.slice(1) : 'overview';
   Object.keys(TITLES).forEach((k) => { $('v-' + k).hidden = k !== v; });
-  document.querySelectorAll('.nav a').forEach((a) => a.classList.toggle('on', a.dataset.v === v));
+  document.querySelectorAll('.nav a').forEach((a) => { a.classList.toggle('on', a.dataset.v === v); if (a.dataset.v === v && a.scrollIntoView && window.innerWidth <= 900) a.scrollIntoView({inline: 'center', block: 'nearest'}); });
   $('view-title').textContent = TITLES[v];
   if (v === 'reports') rpLoadList();
   draw();

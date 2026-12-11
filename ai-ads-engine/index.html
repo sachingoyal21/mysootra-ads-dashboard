@@ -302,12 +302,14 @@ function draw() {
     $('headline').textContent = o.headline;
     $('summary').textContent = o.summary;
     // The server's total includes the suggested boosts. Show the ad calls on their own, and the boosts as an extra, so the tile matches the summary.
-    const m = o.money, boosts = o.boost_next.reduce((a, b) => a + b.daily_budget, 0), afterAds = m.budget_after - boosts, gap = afterAds - m.per_day_to_spend_it_all;
+    // A month with no budget decided has no daily plan. Say so instead of showing zero.
+    const m = o.money, boosts = o.boost_next.reduce((a, b) => a + b.daily_budget, 0), afterAds = m.budget_after - boosts, hasPlan = m.budget_is_set !== false && m.per_day_to_spend_it_all != null, gap = hasPlan ? afterAds - m.per_day_to_spend_it_all : 0;
+    const monthWord = m.month ? m.month.split(' ')[0] : 'This month', by = m.follower_goal_by ? new Date(m.follower_goal_by + 'T00:00:00Z').getUTCDate() + ' ' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][new Date(m.follower_goal_by + 'T00:00:00Z').getUTCMonth()] : '';
     $('kpis').replaceChildren(...tiles([
       ['Live budgets now', '₹' + nf.format(m.budget_now) + ' a day', 'across all live ad sets'],
-      ['After these calls', '₹' + nf.format(afterAds) + ' a day', (gap > 0 ? '₹' + nf.format(gap) + ' over the daily plan' : '₹' + nf.format(-gap) + ' under the daily plan') + (boosts ? '. Add ₹' + nf.format(boosts) + ' if every boost runs' : ''), gap > 0 ? 'over' : ''],
-      ['Plan allows', '₹' + nf.format(m.per_day_to_spend_it_all) + ' a day', '₹' + nf.format(Math.round(m.budget_left)) + ' left, ' + m.days_left + ' days'],
-      ['Followers to go', nf.format(m.followers_to_go), nf.format(m.followers_now) + ' now'],
+      ['After these calls', '₹' + nf.format(afterAds) + ' a day', (hasPlan ? (gap > 0 ? '₹' + nf.format(gap) + ' over the daily plan' : '₹' + nf.format(-gap) + ' under the daily plan') : 'No daily plan to compare with') + (boosts ? '. Add ₹' + nf.format(boosts) + ' if every boost runs' : ''), gap > 0 ? 'over' : ''],
+      hasPlan ? [monthWord + ' plan allows', '₹' + nf.format(m.per_day_to_spend_it_all) + ' a day', '₹' + nf.format(Math.round(m.budget_left)) + ' left, ' + m.days_left + (m.days_left === 1 ? ' day' : ' days')] : [monthWord + ' budget', 'Not set', m.days_left + (m.days_left === 1 ? ' day' : ' days') + ' left in the month'],
+      ['Followers to go', m.followers_to_go == null ? '—' : nf.format(m.followers_to_go), nf.format(m.followers_now) + ' now' + (m.follower_goal ? ' · target ' + nf.format(m.follower_goal) + (by ? ' by ' + by : '') : '') + (m.needed_per_day ? ' · ' + nf.format(m.needed_per_day) + ' a day needed' : '')],
     ]));
 
     // Actions. One line per ad. Open a line for the reasons, the numbers and the decision.
@@ -331,7 +333,7 @@ function draw() {
       const ul = el('ul'); c.reasons.forEach((r) => ul.appendChild(el('li', '', r))); left.appendChild(ul);
       if (c.watch) left.appendChild(el('p', '', 'This changes if. ' + c.watch));
       c.flags.forEach((f) => left.appendChild(el('div', 'flag', 'Check. ' + f)));
-      const right = el('div'); right.appendChild(el('h3', '', 'Cost per follower'));
+      const right = el('div'); right.appendChild(el('h3', '', 'Cost per ad follow'));
       const t = el('table', 'mini');
       [['Last ' + n.last_3_days.days + ' finished ' + (n.last_3_days.days === 1 ? 'day' : 'days'), money(n.last_3_days.cost_per_follower) + ' · ' + nf.format(n.last_3_days.follows) + ' follows'], ['Yesterday', money(n.yesterday.cost_per_follower) + ' · ₹' + nf.format(Math.round(n.yesterday.spend)) + ' spent'], ['Today so far', money(n.today.cost_per_follower)], ['Ad set', c.adset_name], ['Confidence', cap(c.confidence)]].forEach(([a, b]) => { const tr = el('tr'); tr.append(el('td', '', a), el('td', '', b)); t.appendChild(tr); });
       right.appendChild(t);

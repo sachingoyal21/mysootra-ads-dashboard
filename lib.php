@@ -12,10 +12,12 @@ const SCHEMA_VERSION = 3;
 const MEDIA_LIMIT = 60;
 // Monthly plan. The follower target and the ad budget roll over on the 1st of every month.
 // A month listed in MONTH_PLANS uses its own numbers. A month that is not listed adds MONTH_ADD followers to the count it opened with.
-// 'target' is the follower count to reach by the last day of the month. 'budget' is the ad budget in rupees, or null while it is not decided.
+// 'target' is the follower count to reach by the last day of the month. 'budget' is that month's ad budget in rupees, if it differs from MONTH_BUDGET.
 const MONTH_ADD = 100000;
+// The ad budget for every month, in rupees. Set by Sachin on 11 December 2026.
+const MONTH_BUDGET = 25000;
 const MONTH_PLANS = [
-    '2026-12' => ['target' => 100000, 'budget' => null],
+    '2026-12' => ['target' => 100000],
 ];
 // Extra Meta fields. results carries profile visits. instagram_profile_follow carries follows credited to ads.
 const OPTIONAL_FIELDS = ['results', 'instagram_profile_follow'];
@@ -65,7 +67,7 @@ function month_plan(?string $today = null): array {
         'days_left' => (int)round((strtotime($end) - strtotime($today)) / 86400) + 1,
         'opening' => $opening, 'opening_day' => $openingDay, 'opening_exact' => $exact,
         'target' => $target, 'target_is_set' => isset($own['target']),
-        'budget' => $own['budget'] ?? null, 'spent' => $spend($start, $end),
+        'budget' => $own['budget'] ?? MONTH_BUDGET, 'spent' => $spend($start, $end),
         'prev' => ['month' => substr($prevEnd, 0, 7), 'label' => date('F', strtotime($prevStart)), 'start' => $prevStart, 'end' => $prevEnd,
             'opening' => $prevOpen, 'closing' => $prevClose, 'gained' => ($prevOpen !== null && $prevClose !== null) ? $prevClose - $prevOpen : null,
             'spent' => $spend($prevStart, $prevEnd)],

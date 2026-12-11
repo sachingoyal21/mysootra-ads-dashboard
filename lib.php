@@ -10,12 +10,78 @@ const COLLECTOR_VERSION = 3;
 const SCHEMA_VERSION = 3;
 // How many recent Instagram posts are read and saved at every pull.
 const MEDIA_LIMIT = 60;
-// Ad budget plan. ₹25,000 for the whole of November 2026.
-const PLAN = ['start' => '2026-11-01', 'end' => '2026-11-30', 'budget' => 25000];
-// Follower target for launch day.
-const FOLLOWER_GOAL = 30000;
+// Monthly plan. The follower target and the ad budget roll over on the 1st of every month.
+// A month listed in MONTH_PLANS uses its own numbers. A month that is not listed adds MONTH_ADD followers to the count it opened with.
+// 'target' is the follower count to reach by the last day of the month. 'budget' is the ad budget in rupees, or null while it is not decided.
+const MONTH_ADD = 100000;
+const MONTH_PLANS = [
+    '2026-12' => ['target' => 100000, 'budget' => null],
+];
 // Extra Meta fields. results carries profile visits. instagram_profile_follow carries follows credited to ads.
 const OPTIONAL_FIELDS = ['results', 'instagram_profile_follow'];
+
+// Everything the pages need to know about one month: its dates, the follower count it opened with, the target, the budget and the spend so far.
+// Pass a date to get the plan of that date's month. The default is today.
+function month_plan(?string $today = null): array {
+    $today = $today ?: date('Y-m-d');
+    $ym = substr($today, 0, 7);
+    $start = $ym . '-01';
+    $end = date('Y-m-t', strtotime($start));
+    $prevEnd = date('Y-m-d', strtotime($start . ' -1 day'));
+    $prevStart = substr($prevEnd, 0, 7) . '-01';
+    $beforePrev = date('Y-m-d', strtotime($prevStart . ' -1 day'));
+    $pdo = db();
+    $count = function (string $day) use ($pdo): ?int {
+        $st = $pdo->prepare('SELECT followers FROM ig_followers WHERE day = ?');
+        $st->execute([$day]);
+        $v = $st->fetchColumn();
+        return $v === false ? null : (int)$v;
+    };
+    $spend = function (string $a, string $b) use ($pdo): float {
+        $st = $pdo->prepare('SELECT COALESCE(SUM(spend),0) FROM ad_daily WHERE day >= ? AND day <= ?');
+        $st->execute([$a, $b]);
+        return round((float)$st->fetchColumn(), 2);
+    };
+    // The month opens with the count saved on the last night of the month before.
+    $opening = $count($prevEnd);
+    $openingDay = $prevEnd;
+    $exact = true;
+    if ($opening === null) {
+        // No count was saved that night. Use the first count saved in this month and say so.
+        $st = $pdo->prepare('SELECT day, followers FROM ig_followers WHERE day >= ? AND day <= ? ORDER BY day LIMIT 1');
+        $st->execute([$start, $end]);
+        $r = $st->fetch();
+        $opening = $r ? (int)$r['followers'] : null;
+        $openingDay = $r ? $r['day'] : null;
+        $exact = false;
+    }
+    $own = MONTH_PLANS[$ym] ?? [];
+    $target = $own['target'] ?? ($opening !== null ? $opening + MONTH_ADD : null);
+    $prevOpen = $count($beforePrev);
+    $prevClose = $count($prevEnd);
+    return [
+        'month' => $ym, 'label' => date('F', strtotime($start)), 'start' => $start, 'end' => $end,
+        'days' => (int)date('t', strtotime($start)), 'day_no' => (int)substr($today, 8, 2),
+        'days_left' => (int)round((strtotime($end) - strtotime($today)) / 86400) + 1,
+        'opening' => $opening, 'opening_day' => $openingDay, 'opening_exact' => $exact,
+        'target' => $target, 'target_is_set' => isset($own['target']),
+        'budget' => $own['budget'] ?? null, 'spent' => $spend($start, $end),
+        'prev' => ['month' => substr($prevEnd, 0, 7), 'label' => date('F', strtotime($prevStart)), 'start' => $prevStart, 'end' => $prevEnd,
+            'opening' => $prevOpen, 'closing' => $prevClose, 'gained' => ($prevOpen !== null && $prevClose !== null) ? $prevClose - $prevOpen : null,
+            'spent' => $spend($prevStart, $prevEnd)],
+    ];
+}
+
+// The first day Meta credited follows to ads. Before it, follows per ad were close to zero and cannot be used.
+function follows_reported_from(): ?string {
+    $v = db()->query('SELECT day FROM ad_daily GROUP BY day HAVING SUM(follows) >= 50 ORDER BY day LIMIT 1')->fetchColumn();
+    return $v ?: null;
+}
+
+// Daily budgets of the ad sets that are on and have at least one ad that is on. Every page uses this one sum.
+function live_daily_budget(): float {
+    return (float)db()->query("SELECT COALESCE(SUM(s.daily_budget),0) FROM adsets s WHERE s.status = 'ACTIVE' AND EXISTS (SELECT 1 FROM ads a WHERE a.adset_id = s.adset_id AND a.status = 'ACTIVE')")->fetchColumn();
+}
 
 function cfg(): array {
     static $c = null;

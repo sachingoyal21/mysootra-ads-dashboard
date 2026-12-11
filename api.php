@@ -149,8 +149,7 @@ try {
             $days[$r['day']]['new_followers'] = (int)$r['new_followers'];
         }
         ksort($days);
-        $reportedFrom = null;
-        foreach ($days as $d) { if ($d['paid_follows'] >= 50) { $reportedFrom = $d['date']; break; } }
+        $reportedFrom = follows_reported_from();
         $map = ['post_reaction' => 'reactions', 'comment' => 'comments', 'onsite_conversion.post_save' => 'saves', 'video_view' => 'video_views', 'link_click' => 'link_clicks'];
         $zero = ['reactions' => 0, 'comments' => 0, 'saves' => 0, 'video_views' => 0, 'link_clicks' => 0];
         $eng = ['week' => $zero, 'month' => $zero];
@@ -171,18 +170,23 @@ try {
             }
         }
         $media = [];
-        foreach (db()->query('SELECT * FROM ig_media ORDER BY posted_at DESC LIMIT 40') as $r) {
+        foreach (db()->query('SELECT * FROM ig_media ORDER BY posted_at DESC LIMIT ' . MEDIA_LIMIT) as $r) {
             $n = fn($k) => $r[$k] === null ? null : (int)$r[$k];
             $media[] = ['id' => $r['media_id'], 'type' => $r['product_type'] === 'REELS' ? 'Reel' : ($r['media_type'] === 'CAROUSEL_ALBUM' ? 'Carousel' : ($r['media_type'] === 'VIDEO' ? 'Video' : 'Post')),
                 'link' => $r['permalink'], 'posted_at' => $r['posted_at'], 'caption' => $r['caption'], 'likes' => (int)$r['likes'], 'comments' => (int)$r['comments'],
                 'reach' => $n('reach'), 'views' => $n('views'), 'saved' => $n('saved'), 'shares' => $n('shares'), 'interactions' => $n('interactions'),
                 'follows' => $n('follows'), 'profile_visits' => $n('profile_visits'), 'avg_watch_ms' => $n('avg_watch_ms')];
         }
-        $f = db()->query('SELECT followers, username FROM ig_followers ORDER BY day DESC LIMIT 1')->fetch();
+        $f = db()->query('SELECT followers, username, updated_at FROM ig_followers ORDER BY day DESC LIMIT 1')->fetch();
+        $plan = month_plan($today);
+        // Content labels the AI engine has saved for each ad, so the compare view can show the kind of content.
+        $adTags = [];
+        foreach (db()->query("SELECT item_id, pillar FROM content_tags WHERE item_kind = 'ad'") as $r) { if ($r['pillar']) $adTags[(string)$r['item_id']] = (string)$r['pillar']; }
         json_out([
             'generated_at' => date('c'), 'today' => $today, 'last_pull' => last_pull(true), 'last_attempt' => last_pull(), 'has_token' => (bool)token(),
-            'followers_now' => $f ? (int)$f['followers'] : null, 'username' => $f ? $f['username'] : null,
-            'goal' => FOLLOWER_GOAL, 'launch' => '2026-12-01', 'plan' => PLAN,
+            'followers_now' => $f ? (int)$f['followers'] : null, 'followers_at' => $f ? $f['updated_at'] : null, 'username' => $f ? $f['username'] : null,
+            'goal' => $plan['target'], 'target_date' => $plan['end'], 'plan' => $plan,
+            'live_daily_budget' => live_daily_budget(), 'ad_tags' => $adTags,
             'follows_reported_from' => $reportedFrom,
             // Short, readable ad names for the compare view. Labels only.
             'ad_names' => (function () { $o = []; foreach (db()->query('SELECT ad_id, name FROM ads') as $r) $o[(string)$r['ad_id']] = short_ad_name((string)$r['ad_id'], (string)$r['name']); return $o; })(),
@@ -276,7 +280,7 @@ try {
     // Default: everything the dashboard needs, in the same row shape the page already understands.
     $today = date('Y-m-d');
     $monthStart = date('Y-m-01');
-    $plan = PLAN;
+    $plan = month_plan($today);
     $perAd = function (?string $from) {
         $where = $from ? 'WHERE day >= ?' : '';
         $q = "SELECT a.ad_id AS id, a.name, a.status, a.adset_id, COALESCE(s.name, t.adset_name, '') AS adset_name,
@@ -314,9 +318,7 @@ try {
     $monthDays = [];
     foreach ($st as $r) $monthDays[] = ['date' => $r['day'], 'spend' => (float)$r['spend'], 'visits' => (int)$r['visits'], 'follows' => (int)$r['follows'], 'impressions' => (int)$r['impressions']];
 
-    $st = db()->prepare('SELECT COALESCE(SUM(spend),0) FROM ad_daily WHERE day >= ? AND day <= ?');
-    $st->execute([$plan['start'], $plan['end']]);
-    $planSpend = (float)$st->fetchColumn();
+    $planSpend = (float)$plan['spent'];
 
     // When each ad set's budget was last raised, read from the budget saved at every pull. Needed for the 2-day wait between raises.
     $raisedOn = []; $prevBudget = [];
